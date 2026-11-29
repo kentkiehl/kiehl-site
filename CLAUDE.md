@@ -25,6 +25,18 @@ duplicating the Jakubzick Lab site (github.com/claudjak/Jakubzick_lab), itself a
   "currently at ..." statements about former trainees (may be stale), YouTube view counts.
 - No photos yet; initials placeholders are used. Do not download photos of people from the web; the owner supplies them.
 
+- Hero map additions (owner's requests, Nov 2026): a killer whale north of San Francisco links to `cetacean.html` and a beluga off
+  Connecticut links to `beluga.html` (both are our own cartoons); the truck runs at half its original speed; southern Canada
+  (to 60N) is drawn with Vancouver and Waypoint (the forensic hospital at Penetanguishene, Ontario). At Vancouver only, the
+  truck sends up little hares, a nod to Robert Hare, the owner's former advisor. The hare is our own drawing: the owner asked
+  for the Darkstone Research Group's hare logo, which was not used (a company's logo is not ours to publish); if Dr. Hare
+  gives permission and the owner supplies the file, it can replace the drawing.
+- Visit counter: GoatCounter, code `kkiehl` (`goatcounterCode` in config.js; counts only on kentkiehl.com).
+- Publications page: world map of citing papers (`data/citations_geo.json`, `scripts/citations_geo.py`, monthly) and a
+  counts-by-source table (`data/sources.json`: Scholar and Web of Science rows are entered by hand, OpenAlex refreshes monthly).
+- UNPUBLISHED in the working copy on purpose: the home-page lede draft in `site/index.html` and the footer blurb in
+  `site/assets/layout.js`. When publishing, patch the live files rather than copying these two.
+
 ## Working
 - `python3 -m pipeline.build_site`; preview with `python3 -m http.server 8765 --directory site`.
 - Site address lives in pipeline/config.py, site/assets/config.js and the page heads: change with `scripts/set_site_url.py`.
