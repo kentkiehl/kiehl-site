@@ -22,7 +22,11 @@
     [-67.8,45.7],[-67.8,47.1],[-68.2,47.35],[-69.2,47.45],[-70.4,46.2],[-71.5,45],[-75,45],[-76.3,44.2],[-77.5,43.95],[-79.4,43.65],[-79.8,43.3],[-79.05,43.25],[-79,42.9],[-80.2,42.6],[-81.5,42.6],[-82.5,42],[-83.1,42.2],[-82.5,43],[-81.7,43.4],[-81.7,44.4],[-81.3,45.2],[-80.9,44.6],[-80.1,44.5],[-79.9,44.8],[-80.4,45.4],[-81.5,46],[-83.5,46.2],[-84.5,46.5],
     [-84.8,47.5],[-85.9,47.9],[-86.5,48.7],[-88.2,48.9],[-89.3,48.4],[-89.6,48],[-90.8,48.2],[-92.9,48.6],[-94.6,48.7],[-95.15,49.35],[-95.2,49]],
     [[-123.5,48.4],[-125.2,48.8],[-126.6,49.6],[-128.3,50.8],[-127,50.7],[-125.4,50.2],[-124.6,49.5],[-123.5,48.8]]];   // mainland, Vancouver Island
-  const CITIES = [["Albuquerque",-106.65,35.08,1],["Vancouver",-123.12,49.28],["Waypoint",-79.93,44.77],["Seattle",-122.33,47.61],["San Francisco",-122.42,37.77],["Los Angeles",-118.24,34.05],["Denver",-104.99,39.74],["Dallas",-96.8,32.78],["Houston",-95.37,29.76],["Minneapolis",-93.27,44.98],["Madison",-89.4,43.07],["Chicago",-87.63,41.88],["Atlanta",-84.39,33.75],["Miami",-80.19,25.76],["Washington",-77.04,38.91],["New York",-74.01,40.71],["Boston",-71.06,42.36],["Hartford",-72.68,41.76]];
+  // [name, lon, lat, options]: home = home base; left = label to the left of the dot; dy = label nudge; minor = small dot, named in a tag only while it is the stop nearest the truck (used where stops crowd together); hares = Vancouver
+  const CITIES = [["Albuquerque",-106.65,35.08,{home:1,dy:11}],["Santa Fe",-105.94,35.69,{dy:-4}],["Grants",-107.85,35.15,{left:1}],["Vancouver",-123.12,49.28,{hares:1}],["Waypoint",-79.93,44.77,{left:1}],
+    ["Seattle",-122.33,47.61],["San Francisco",-122.42,37.77],["Los Angeles",-118.24,34.05,{left:1}],["Denver",-104.99,39.74],["Dallas",-96.8,32.78],["Houston",-95.37,29.76],["Minneapolis",-93.27,44.98,{left:1}],
+    ["Madison",-89.4,43.07],["MJTC, Madison",-89.52,43.2,{minor:1}],["Sand Ridge, Mauston",-90.08,43.8,{minor:1}],["Fox Lake",-88.91,43.57,{minor:1}],["Oshkosh",-88.54,44.02,{minor:1}],["Taycheedah",-88.39,43.81,{minor:1}],
+    ["Chicago",-87.63,41.88],["Atlanta",-84.39,33.75],["Miami",-80.19,25.76],["Washington",-77.04,38.91],["New York",-74.01,40.71],["Boston",-71.06,42.36],["Hartford",-72.68,41.76]];
 
   // Albers equal-area conic projection (standard parallels 29.5 and 45.5, centred on 96W 37.5N)
   const rad = d => d * Math.PI / 180, p1 = rad(29.5), p2 = rad(45.5), n = (Math.sin(p1) + Math.sin(p2)) / 2;
@@ -49,7 +53,7 @@
     outline = US.map(p => P(p[0], p[1]));
     path = new Path2D(); outline.forEach((p, i) => i ? path.lineTo(p[0], p[1]) : path.moveTo(p[0], p[1])); path.closePath();
     canPath = new Path2D(); CANADA.forEach(poly => { poly.forEach((p, i) => { const q = P(p[0], p[1]); i ? canPath.lineTo(q[0], q[1]) : canPath.moveTo(q[0], q[1]); }); canPath.closePath(); });
-    cities = CITIES.map(c => { const q = P(c[1], c[2]); return { name: c[0], x: q[0], y: q[1], home: !!c[3], hares: c[0] === "Vancouver", a: 0, cool: 0 }; });
+    cities = CITIES.map(c => { const q = P(c[1], c[2]); const o = c[3] || {}; return { name: c[0], x: q[0], y: q[1], home: !!o.home, hares: !!o.hares, left: !!o.left, dy: o.dy || 0, minor: !!o.minor, a: 0, cool: 0 }; });
     dots = []; canDots = []; const step = W < 420 ? 11 : 13;
     for (let y = step / 2; y < H; y += step) for (let x = (Math.round(y / step) % 2) * step / 2; x < W; x += step) { if (ctx.isPointInPath(path, x * dpr, y * dpr)) dots.push([x, y]); else if (ctx.isPointInPath(canPath, x * dpr, y * dpr)) canDots.push([x, y]); }
     const home = cities[0]; truck.x = home.x; truck.y = home.y;
@@ -81,7 +85,7 @@
         ctx.bezierCurveTo(15, -11.2, 12, -10.5, 9.4, -10.3); ctx.bezierCurveTo(12, -8.9, 14.8, -8.5, 15.8, -7.5);                                                        // open mouth: in to the corner, out along the lower jaw
         ctx.bezierCurveTo(13.6, -5.5, 10.6, -4.9, 8.6, -4.5); ctx.bezierCurveTo(8.4, -1, 9.4, 4, 10, 9); ctx.closePath(); };                                              // chin, throat and chest
       ctx.fillStyle = "#c3ccd5"; ctx.beginPath(); ctx.moveTo(-8.5, -1); ctx.bezierCurveTo(-13, 1.5, -16.8, 5.5, -17, 9.5); ctx.bezierCurveTo(-13.5, 9.5, -9, 7.5, -6.5, 4); ctx.closePath(); ctx.fill();   // flipper
-      ctx.fillStyle = "#e58f9b"; ctx.beginPath(); ctx.moveTo(9.2, -10.3); ctx.lineTo(17.3, -12.2); ctx.lineTo(15.7, -7.5); ctx.closePath(); ctx.fill();                   // inside of the mouth
+      ctx.fillStyle = "#8d98a5"; ctx.beginPath(); ctx.moveTo(9.2, -10.3); ctx.lineTo(17.3, -12.2); ctx.lineTo(15.7, -7.5); ctx.closePath(); ctx.fill();                   // inside of the open mouth, in grey (no pink)
       ctx.fillStyle = "#e2e7ec"; body(); ctx.fill();
       ctx.save(); body(); ctx.clip();
       ctx.fillStyle = "#c3ccd5"; ctx.beginPath(); ctx.moveTo(9.6, -10.2); ctx.bezierCurveTo(4, -9.6, -1, -6, -4.5, -1.5); ctx.bezierCurveTo(-8, 3, -12, 6, -13, 8); ctx.lineTo(-13, 14); ctx.lineTo(13, 14); ctx.lineTo(13, -6); ctx.lineTo(16.5, -7.4); ctx.closePath(); ctx.fill();   // darker underside, as in two-tone flat art
@@ -214,9 +218,9 @@
     for (const c of cities) {
       if (c.a > 0) { ctx.strokeStyle = `rgba(233,185,73,${c.a})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(c.x, c.y, 5 + (1 - c.a) * 22, 0, 6.283); ctx.stroke(); }
       ctx.fillStyle = c.a > 0.05 ? `rgb(${233 - 19 * c.a | 0},${185 - 73 * c.a | 0},${73 - 41 * c.a | 0})` : (c.home ? "#a3232f" : "rgb(110,117,128)");
-      ctx.beginPath(); ctx.arc(c.x, c.y, c.home ? 4.4 : 3.2, 0, 6.283); ctx.fill();
+      ctx.beginPath(); ctx.arc(c.x, c.y, c.home ? 4.4 : c.minor ? 2.3 : 3.2, 0, 6.283); ctx.fill();
       ctx.strokeStyle = "rgba(250,248,244,.9)"; ctx.lineWidth = 1; ctx.stroke();
-      if (W >= 360 || c.home) { ctx.fillStyle = c.home ? "#a3232f" : "rgba(100,107,117,.95)"; const right = c.x > W * 0.79 || c.name === "Waypoint"; ctx.textAlign = right ? "right" : "left"; ctx.fillText(c.name, c.x + (right ? -7 : 7), c.y - (c.home ? 9 : 0)); }
+      if ((W >= 360 || c.home) && !c.minor) { ctx.fillStyle = c.home ? "#a3232f" : "rgba(100,107,117,.95)"; const right = c.x > W * 0.79 || c.left; ctx.textAlign = right ? "right" : "left"; ctx.fillText(c.name, c.x + (right ? -7 : 7), c.y + c.dy); }
     }
     whales.forEach(w => drawWhale(w, t));
     drawTruck(truck.x, truck.y, truck.dir, t);
@@ -230,6 +234,11 @@
       ctx.fillStyle = "rgba(255,255,255,.5)"; ctx.beginPath(); ctx.ellipse(b.x - r * 0.42, b.y - r * 0.5, r * 0.2, r * 0.1, -0.7, 0, 6.283); ctx.fill();
       ctx.globalAlpha = 1;
     }
+    { let best = null, bd = 30; for (const c of cities) if (c.minor) { const d = Math.hypot(c.x - truck.x, c.y - truck.y); if (d < bd) { bd = d; best = c; } }   // name tag for the nearest of the crowded stops
+      if (best) { ctx.font = "600 10.5px Inter, system-ui, sans-serif"; const tw = ctx.measureText(best.name).width + 14, tx = Math.min(W - tw - 4, Math.max(4, best.x - tw / 2)), ty = Math.max(4, best.y - 46);
+        ctx.fillStyle = "rgba(26,35,50,.92)"; ctx.beginPath(); ctx.roundRect(tx, ty, tw, 19, 9.5); ctx.fill(); ctx.strokeStyle = "rgba(26,35,50,.6)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(best.x, ty + 19); ctx.lineTo(best.x, best.y - 4); ctx.stroke();
+        ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(best.name, tx + tw / 2, ty + 10);
+        ctx.fillStyle = "#e9b949"; ctx.beginPath(); ctx.arc(best.x, best.y, 3, 0, 6.283); ctx.fill(); } }
     whales.forEach(w => { if (w.t > 0) drawCard(w, t); });
     ctx.fillStyle = "rgba(100,107,117,.95)"; ctx.textAlign = "left"; ctx.textBaseline = "alphabetic"; ctx.font = "500 11px 'JetBrains Mono', ui-monospace, monospace";
     ctx.fillText(`scans collected: ${String(scans).padStart(4, "0")}`, 10, H - 6);
