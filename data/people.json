@@ -149,6 +149,150 @@
   ]
  },
  {
+  "id": "valerie-baeza",
+  "name": "Valerie Baeza",
+  "degree": "",
+  "role": "Administrator",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Administrator, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "lauren-behnk",
+  "name": "Lauren Behnk",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "taylor-budge",
+  "name": "Taylor Budge",
+  "degree": "",
+  "role": "MRI Technologist",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "MRI Technologist, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "mari-chavez",
+  "name": "Mari Chavez",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "jennifer-friberg",
+  "name": "Jennifer Friberg",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "keith-harenski",
+  "name": "Keith Harenski",
+  "degree": "",
+  "role": "Chief MRI Technologist",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Chief MRI Technologist, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "victoria-knebel",
+  "name": "Victoria Knebel",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "isaac-sanchez",
+  "name": "Isaac Sanchez",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "abby-santhanam",
+  "name": "Abby Santhanam",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "adyson-tarry",
+  "name": "Adyson Tarry",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "anna-tenaglia",
+  "name": "Anna Tenaglia",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
+  "id": "nicoletta-veracco",
+  "name": "Nicoletta Veracco",
+  "degree": "",
+  "role": "Research Assistant",
+  "section": "Research Staff",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Research Assistant, Kiehl Lab."
+  ]
+ },
+ {
   "id": "corey-allen",
   "name": "Corey Allen",
   "degree": "Ph.D.",

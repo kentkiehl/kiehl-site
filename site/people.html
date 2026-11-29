@@ -55,7 +55,7 @@
   const people = await CL.getJSON("data/people.json");
   const esc = CL.esc;
   const pi = people.find(p => p.section === "Principal Investigator");
-  const ORDER = ["Research Faculty and Scientists", "Postdoctoral Fellows", "Graduate Students", "Staff", "Former Trainees and Mentees"];
+  const ORDER = ["Research Faculty and Scientists", "Postdoctoral Fellows", "Research Staff", "Graduate Students", "Former Trainees and Mentees"];
   const secs = [...new Set(people.map(p => p.section))].filter(s => s !== "Principal Investigator").sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99));
   const sid = s => s.toLowerCase().replace(/[^a-z]+/g, "-").replace(/(^-|-$)/g, "");
   document.getElementById("secnav").innerHTML = [`<a href="#pi">Principal investigator</a>`].concat(secs.map(s => `<a href="#${sid(s)}">${esc(s)}</a>`)).join("");
