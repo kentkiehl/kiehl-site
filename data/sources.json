@@ -1,0 +1,37 @@
+{
+ "note": "Counts differ because each service indexes a different set of journals, books and other documents.",
+ "sources": [
+  {
+   "id": "scholar",
+   "name": "Google Scholar",
+   "url": "https://scholar.google.com/citations?user=JiyVnPcAAAAJ",
+   "publications": 393,
+   "citations": 40689,
+   "h_index": 102,
+   "i10_index": 253,
+   "retrieved": "2026-11-26",
+   "refresh": "manual"
+  },
+  {
+   "id": "openalex",
+   "name": "OpenAlex",
+   "url": "https://openalex.org/authors/A5015647568",
+   "publications": 361,
+   "citations": 32419,
+   "h_index": 92,
+   "i10_index": 239,
+   "retrieved": "2026-11-26",
+   "refresh": "monthly"
+  },
+  {
+   "id": "wos",
+   "name": "Web of Science",
+   "url": "https://www.webofscience.com/wos/author/record/AAK-3290-2020",
+   "publications": null,
+   "citations": 21180,
+   "h_index": 78,
+   "retrieved": "2026-11-01",
+   "refresh": "manual (from the CV)"
+  }
+ ]
+}

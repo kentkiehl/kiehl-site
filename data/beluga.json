@@ -1,0 +1,86 @@
+{
+ "lede": [
+  "The lab's whale research did not end with the killer whales. A decade after the recordings with Yaka and Vigga in California, Kent Kiehl's laboratory, then at the Olin Neuropsychiatry Research Center of the Institute of Living and Yale University in Connecticut, took its EEG equipment an hour down the road to Mystic Aquarium to record brain activity from beluga whales.",
+  "The question had moved on from hearing to thinking. The killer whale study measured the brainstem's response in the first hundredth of a second after a sound. With the belugas, the lab went looking for the later brain potentials that, in people, mark attention and the processing of meaning."
+ ],
+ "stats": [
+  [
+   "2004",
+   "project planned with Mystic Aquarium; first lecture to the aquarium's staff and researchers"
+  ],
+  [
+   "2005–2006",
+   "winter recording sessions on the deck of the aquarium's outdoor beluga habitat"
+  ],
+  [
+   "P300 · N400",
+   "the two brain potentials the project set out to look for"
+  ],
+  [
+   "0",
+   "anesthesia, restraint or surgery: the whales took part voluntarily, for fish"
+  ]
+ ],
+ "sections": [
+  [
+   "What the lab was looking for",
+   [
+    "When a person hears an unexpected sound in a series of ordinary ones, the brain produces a positive wave about 300 milliseconds later, the P300. When a sentence ends with a word that does not fit, it produces a negative wave at about 400 milliseconds, the N400. These are two of the most studied signals in human cognitive neuroscience, and the Kiehl Lab uses them routinely in its work on attention, language and psychopathy.",
+    "A P300 had been reported in the bottlenose dolphin in the 1980s, but not in belugas or other whales, and nobody had looked for an N400 in any cetacean. Whales and dolphins are among the strongest challenges to the idea that only humans have language-like abilities: dolphins can learn the word order of artificial languages taught by researchers. If a whale's brain responds to a violated expectation the way a human brain does, that says something about how it processes its world. The belugas were a first attempt to find out."
+   ]
+  ],
+  [
+   "How the recordings were made",
+   [
+    "The method was the one worked out with the killer whales: nothing invasive, and nothing the animal did not choose to do. Mystic Aquarium's trainers asked a beluga to station at the edge of the pool with its head out of the water. Soft suction cups with EEG electrodes inside them were pressed onto the skin of the head and back, a small battery-powered amplifier sat beside the trainer, and the signals ran to a cart of computers on the pool deck where the research team watched the traces come in.",
+    "While the whale held still, sounds were played, most of them the same and a few of them different, the standard design for bringing out the brain's response to something unexpected. After each short recording the cups came off, the whale was rewarded with fish and swam away, and then came back for the next one. The sessions ran in a Connecticut winter, with snow on the rocks and ice on the deck."
+   ]
+  ],
+  [
+   "What it showed, and what is left to do",
+   [
+    "The sessions showed that the approach is practical: with patient trainers and a cooperative whale, a university EEG laboratory can record from a beluga at the poolside, and students can be part of it. The recordings were pilot work and have not been published.",
+    "The equipment was the limit. A few channels, wires across a wet deck and a rack of desktop computers are a hard way to record a signal measured in millionths of a volt. With the wireless, multi-channel amplifiers available today, the same experiment could be done faster, on more animals and with far cleaner data. The lab would like to do it."
+   ]
+  ]
+ ],
+ "photos": [
+  [
+   "station",
+   "A beluga holds station at the pool edge while a researcher readies the amplifier; suction-cup electrodes wait on the deck.",
+   1
+  ],
+  [
+   "electrode",
+   "Placing a suction-cup electrode on the whale's head."
+  ],
+  [
+   "portrait",
+   "One of Mystic Aquarium's belugas, up close."
+  ],
+  [
+   "team-at-pool",
+   "Trainers and researchers attach electrodes; the recording cart is at left."
+  ],
+  [
+   "monitors",
+   "Watching the EEG come in. Spare suction-cup electrodes sit on top of the monitor."
+  ],
+  [
+   "group",
+   "The research team and Mystic Aquarium staff, with a beluga joining the photograph.",
+   2
+  ],
+  [
+   "trainer",
+   "A trainer rewards the whale between recordings."
+  ],
+  [
+   "openmouth",
+   "Belugas are highly vocal, which earned them the name \"canaries of the sea.\""
+  ]
+ ],
+ "photo_credit": "Photographs: Kiehl Lab, Mystic Aquarium, Mystic, Connecticut, winter 2005–2006.",
+ "thanks": "With thanks to the trainers, veterinary staff and researchers of Mystic Aquarium, whose skill with the whales made the recordings possible.",
+ "support": "The lab is looking for partners and donors to return to this work with modern equipment. If you care for whales or dolphins, or would like to help fund the research, Dr. Kiehl would like to hear from you."
+}

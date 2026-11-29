@@ -72,5 +72,20 @@ def main():
     json.dump(out, open(P, "w"), indent=1)
     print(f"citations_geo: {len(seen)} citing papers, {len(counts)} countries")
 
+def refresh_sources():
+    """Update the OpenAlex row of data/sources.json (the counts-by-source table on the Publications page).
+    Google Scholar and Web of Science rows are entered by hand and are not touched."""
+    S = config.DATA / "sources.json"
+    if not S.exists(): return
+    d = json.load(open(S)); a = get(f"/authors/{AUTHOR}", select="works_count,cited_by_count,summary_stats")
+    for row in d["sources"]:
+        if row["id"] == "openalex" and a.get("works_count", 0) >= row["publications"] * 0.8:
+            row.update(publications=a["works_count"], citations=a["cited_by_count"], h_index=a["summary_stats"]["h_index"], i10_index=a["summary_stats"]["i10_index"], retrieved=time.strftime("%Y-%m-%d"))
+    json.dump(d, open(S, "w"), indent=1, ensure_ascii=False)
+
 if __name__ == "__main__":
+    try:
+        refresh_sources()
+    except Exception as e:  # noqa: BLE001
+        print("sources: not refreshed:", e)
     main()

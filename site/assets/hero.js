@@ -1,8 +1,9 @@
 /* Hero graphic: the lab's mobile MRI drives around a map of the United States.
    The truck follows the cursor (or tours on its own when left alone). When it reaches a city, a few
    mid-sagittal brain "scans" pop out in bubbles and the scan counter goes up. An illustration, not a record
-   of where data were collected. A killer whale surfaces in the Pacific: drive the truck out to her and a card with
-   an auditory brainstem response (ABR) trace opens, then the visitor is taken to the killer whale research page. Colour rule shared with the CANlab design: grey at rest, amber when active. */
+   of where data were collected. Two whales surface offshore: a killer whale in the Pacific and a beluga
+   spy-hopping in the Atlantic. Drive the truck out to either one and a card with a brain-recording trace opens, then the
+   visitor is taken to that whale's research page (killer whale: cetacean.html; beluga: beluga.html). Colour rule shared with the CANlab design: grey at rest, amber when active. */
 (function () {
   const canvas = document.getElementById("hero-canvas");
   if (!canvas) return;
@@ -23,7 +24,10 @@
 
   let W = 0, H = 0, dpr = 1, k = 1, ox = 0, oy = 0, outline = [], cities = [], dots = [], path = null;
   const truck = { x: 0, y: 0, vx: 0, vy: 0, dir: 1, bob: 0 };
-  const orca = { x: 0, y: 0, t: 0, near: false, splash: 0, was: 0 }, ORCA_URL = "cetacean.html"; let going = false;
+  const mkWhale = (kind, url, lon, lat, sea) => ({ kind, url, lon, lat, sea, x: 0, y: 0, t: 0, near: false, splash: 0, was: 0 });
+  const whales = [mkWhale("orca", "cetacean.html", -124.2, 38.9, "Pacific Ocean"), mkWhale("beluga", "beluga.html", -70.9, 39.75, "Atlantic Ocean")];   // beluga: off Connecticut, between New York and Hartford
+  const BELUGA = [[148,418],[170,345],[200,290],[235,240],[270,198],[305,168],[345,147],[392,138],[428,148],[452,170],[462,186],[474,166],[500,155],[524,156],[533,175],[531,215],[524,255],[512,292],[560,298],[620,308],[672,322],[697,342],[700,362],[686,392],[650,420],[600,446],[545,468],[480,484],[400,492],[310,482],[215,458],[150,432]];   // beluga head outline, in the pixel coordinates of the source photograph
+  let going = null;
   let mouse = null, lastMove = 0, tour = 0, bubbles = [], trail = [], scans = 0, running = false, last = performance.now();
   const P = (lon, lat) => { const a = albers(lon, lat); return [ox + (a[0] - x0) * k, oy + (a[1] - y0) * k]; };
 
@@ -40,51 +44,65 @@
     dots = []; const step = W < 420 ? 11 : 13;
     for (let y = step / 2; y < H; y += step) for (let x = (Math.round(y / step) % 2) * step / 2; x < W; x += step) if (ctx.isPointInPath(path, x * dpr, y * dpr)) dots.push([x, y]);
     const home = cities[0]; truck.x = home.x; truck.y = home.y;
-    const oq = P(-123.6, 33.4); orca.x = Math.max(26, oq[0] - W * 0.04); orca.y = oq[1];
+    for (const w of whales) { const q = P(w.lon, w.lat); w.x = w.kind === "orca" ? Math.max(26, q[0] - W * 0.04) : Math.min(W - 24, q[0]); w.y = q[1]; }
   }
 
-  // The killer whale in the Pacific. j = 0 resting at the surface .. 1 top of a small jump.
-  function drawOrca(t) {
-    const s = Math.max(0.8, Math.min(1.25, W / 500)), cyc = orca.near ? 1.3 : 4.6, u = (t % cyc) / cyc, win = orca.near ? 0.75 : 0.26;
-    const j = reduce ? 0.35 : (u < win ? Math.sin(Math.PI * u / win) : 0), bob = reduce ? 0 : Math.sin(t * 2.2) * 1.2;
-    if (orca.was > 0.25 && j <= 0.25) orca.splash = 1; orca.was = j;
-    const x = orca.x, y = orca.y;
+  // A whale at the surface. Orca: j = 0 resting .. 1 top of a small jump. Beluga: rises straight up to look around (spy-hop).
+  function drawWhale(w, t) {
+    const orca = w.kind === "orca", s = Math.max(0.8, Math.min(1.25, W / 500)), cyc = w.near ? 1.3 : (orca ? 4.6 : 5.8), u = ((t + (orca ? 0 : 2.1)) % cyc) / cyc, win = w.near ? 0.75 : (orca ? 0.26 : 0.5);
+    const j = reduce ? 0.35 : (u < win ? Math.sin(Math.PI * u / win) : 0), bob = reduce ? 0 : Math.sin(t * 2.2 + (orca ? 0 : 1.7)) * 1.2;
+    if (w.was > 0.25 && j <= 0.25) w.splash = 1; w.was = j;
+    const x = w.x, y = w.y;
     ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
     ctx.strokeStyle = "rgba(111,143,176,.55)"; ctx.lineWidth = 1.1; ctx.lineCap = "round";                          // open water
-    [[-30, 13, 12], [14, 16, 10], [-12, 22, 14], [-40, -6, 8], [26, 2, 9]].forEach((w, i) => { const dx = Math.sin(t * 1.3 + i) * 2; ctx.beginPath(); ctx.moveTo(w[0] + dx, w[1]); ctx.quadraticCurveTo(w[0] + dx + w[2] / 2, w[1] - 3, w[0] + dx + w[2], w[1]); ctx.stroke(); });
+    (orca ? [[-30, 13, 12], [14, 16, 10], [-12, 22, 14], [-40, -6, 8], [26, 2, 9]] : [[-28, 12, 11], [12, 15, 10], [-8, 21, 13], [18, -4, 8]]).forEach((v, i) => { const dx = Math.sin(t * 1.3 + i) * 2; ctx.beginPath(); ctx.moveTo(v[0] + dx, v[1]); ctx.quadraticCurveTo(v[0] + dx + v[2] / 2, v[1] - 3, v[0] + dx + v[2], v[1]); ctx.stroke(); });
     ctx.save(); ctx.beginPath(); ctx.rect(-60, -80, 120, 83); ctx.clip();                                           // only what is above the water line shows
-    ctx.translate(-2, 9 + bob - j * 17); ctx.rotate(-1.0 + j * 0.3);
-    ctx.fillStyle = "#12161d"; ctx.beginPath(); ctx.moveTo(-9, -8); ctx.lineTo(-15, -23); ctx.quadraticCurveTo(-12, -24, -2, -8.5); ctx.closePath(); ctx.fill();   // dorsal fin
-    ctx.beginPath(); ctx.ellipse(0, 0, 27, 9.5, 0, 0, 6.283); ctx.fill();                                           // body
-    ctx.beginPath(); ctx.ellipse(7, 10, 7, 3.2, 0.9, 0, 6.283); ctx.fill();                                         // flipper
-    ctx.fillStyle = "#f4f4f1"; ctx.beginPath(); ctx.moveTo(26, 2); ctx.quadraticCurveTo(14, 10.5, -10, 8.6); ctx.quadraticCurveTo(6, 4, 26, 2); ctx.fill();          // chin and belly
-    ctx.beginPath(); ctx.ellipse(15, -3.2, 4.4, 1.9, -0.15, 0, 6.283); ctx.fill();                                  // eye patch
-    ctx.fillStyle = "rgba(200,205,212,.75)"; ctx.beginPath(); ctx.ellipse(-12, -6.2, 5, 1.6, 0.2, 0, 6.283); ctx.fill();  // saddle
+    if (orca) {
+      ctx.translate(-2, 9 + bob - j * 17); ctx.rotate(-1.0 + j * 0.3);
+      ctx.fillStyle = "#12161d"; ctx.beginPath(); ctx.moveTo(-9, -8); ctx.lineTo(-15, -23); ctx.quadraticCurveTo(-12, -24, -2, -8.5); ctx.closePath(); ctx.fill();   // dorsal fin
+      ctx.beginPath(); ctx.ellipse(0, 0, 27, 9.5, 0, 0, 6.283); ctx.fill();                                           // body
+      ctx.beginPath(); ctx.ellipse(7, 10, 7, 3.2, 0.9, 0, 6.283); ctx.fill();                                         // flipper
+      ctx.fillStyle = "#f4f4f1"; ctx.beginPath(); ctx.moveTo(26, 2); ctx.quadraticCurveTo(14, 10.5, -10, 8.6); ctx.quadraticCurveTo(6, 4, 26, 2); ctx.fill();          // chin and belly
+      ctx.beginPath(); ctx.ellipse(15, -3.2, 4.4, 1.9, -0.15, 0, 6.283); ctx.fill();                                  // eye patch
+      ctx.fillStyle = "rgba(200,205,212,.75)"; ctx.beginPath(); ctx.ellipse(-12, -6.2, 5, 1.6, 0.2, 0, 6.283); ctx.fill();  // saddle
+    } else {                                                                                                          // beluga: flat cartoon in the orca's style; the outline is traced from one of the lab's Mystic Aquarium photographs
+      const k = 21 / 552; ctx.translate(2, 5 + bob * 0.7 - j * 6); ctx.rotate(-0.06 + Math.sin(t * 0.9) * 0.04); ctx.scale(k, k); ctx.translate(-424, -492);
+      const smooth = pts => { const n = pts.length, mid = i => [(pts[i % n][0] + pts[(i + 1) % n][0]) / 2, (pts[i % n][1] + pts[(i + 1) % n][1]) / 2]; ctx.beginPath(); const m0 = mid(0); ctx.moveTo(m0[0], m0[1]); for (let i = 1; i <= n; i++) { const q = pts[i % n], m = mid(i); ctx.quadraticCurveTo(q[0], q[1], m[0], m[1]); } ctx.closePath(); };
+      ctx.fillStyle = "#f2f3f1"; ctx.strokeStyle = "#6f7a88"; ctx.lineWidth = 0.9 / k; ctx.lineJoin = "round"; ctx.lineCap = "round";
+      smooth(BELUGA); ctx.fill(); ctx.stroke();                                                                       // head, melon, beak and open lower jaw
+      ctx.fillStyle = "#e58f9b"; smooth([[506, 300], [560, 302], [622, 312], [672, 326], [688, 340], [640, 348], [560, 356], [498, 366], [468, 376], [488, 334]]); ctx.fill();   // inside of the mouth
+      ctx.fillStyle = "rgba(170,178,188,.45)"; smooth([[150, 428], [190, 400], [260, 440], [340, 468], [400, 490], [310, 482], [215, 458]]); ctx.fill();                          // shadow under the chin
+      ctx.strokeStyle = "#8f99a6"; ctx.lineWidth = 0.6 / k; ctx.beginPath(); ctx.moveTo(462, 188); ctx.bezierCurveTo(458, 250, 446, 320, 418, 372); ctx.stroke();             // crease between melon and beak
+      ctx.fillStyle = "#141a24"; ctx.beginPath(); ctx.arc(380, 448, 15, 0, 6.283); ctx.fill(); ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(385, 443, 4.5, 0, 6.283); ctx.fill();  // eye
+      ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.beginPath(); ctx.ellipse(398, 162, 22, 9, 0.35, 0, 6.283); ctx.fill();                                                    // light on the melon
+      ctx.fillStyle = "rgba(120,130,142,.6)"; [[340, 190], [372, 222], [305, 262], [348, 276], [282, 318], [410, 232], [318, 222]].forEach(c => { ctx.beginPath(); ctx.arc(c[0], c[1], 5, 0, 6.283); ctx.fill(); });   // freckles
+    }
     ctx.restore();
-    ctx.strokeStyle = "rgba(111,143,176,.9)"; ctx.lineWidth = 1.3;                                                  // rings where she breaks the surface
-    ctx.beginPath(); ctx.ellipse(-1, 4, 15 + j * 3, 3.4, 0, 0, 6.283); ctx.stroke();
-    if (orca.splash > 0) { const e = 1 - orca.splash; ctx.globalAlpha = orca.splash; ctx.beginPath(); ctx.ellipse(-1, 4, 16 + e * 18, 3.6 + e * 3, 0, 0, 6.283); ctx.stroke();
-      ctx.fillStyle = "rgba(111,143,176,.9)"; for (let i = 0; i < 6; i++) { const a = -2.6 + i * 0.42; ctx.beginPath(); ctx.arc(Math.cos(a) * (10 + e * 16), 2 + Math.sin(a) * (6 + e * 18) + e * e * 14, 1.3, 0, 6.283); ctx.fill(); } ctx.globalAlpha = 1; }
+    ctx.strokeStyle = "rgba(111,143,176,.9)"; ctx.lineWidth = 1.3;                                                  // rings where the whale breaks the surface
+    ctx.beginPath(); ctx.ellipse(orca ? -1 : 2, 4, (orca ? 15 : 11) + j * 3, 3.4, 0, 0, 6.283); ctx.stroke();
+    if (w.splash > 0) { const e = 1 - w.splash; ctx.globalAlpha = w.splash; ctx.beginPath(); ctx.ellipse(-1, 4, 16 + e * 18, 3.6 + e * 3, 0, 0, 6.283); ctx.stroke();
+      if (orca) { ctx.fillStyle = "rgba(111,143,176,.9)"; for (let i = 0; i < 6; i++) { const a = -2.6 + i * 0.42; ctx.beginPath(); ctx.arc(Math.cos(a) * (10 + e * 16), 2 + Math.sin(a) * (6 + e * 18) + e * e * 14, 1.3, 0, 6.283); ctx.fill(); } } ctx.globalAlpha = 1; }
     ctx.restore();
-    if (W >= 360) { ctx.fillStyle = "rgba(63,99,144,.9)"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = `italic ${W < 420 ? 8.5 : 10}px Inter, system-ui, sans-serif`; ctx.fillText("Pacific Ocean", Math.max(36, x), y + 36 * s); }
+    if (W >= 360) { ctx.fillStyle = "rgba(63,99,144,.9)"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = `italic ${W < 420 ? 8.5 : 10}px Inter, system-ui, sans-serif`; ctx.fillText(w.sea, Math.min(W - 38, Math.max(36, x)), y + (orca ? 36 : 62) * s); }
   }
   // Card that opens when the truck reaches the whale: an illustrative ABR trace and a short countdown to the page.
   const abr = ms => [[2.6, .22], [3.2, -.2], [3.9, .5], [4.5, -.32], [5.3, .95], [6.1, -1], [7.1, .28], [8, -.12]].reduce((v, g) => v + g[1] * Math.exp(-((ms - g[0]) ** 2) / 0.09), 0) + Math.sin(ms * 9) * 0.03;
-  function drawCard(t) {
-    const a = Math.min(1, orca.t / 0.25), cw = Math.min(190, W * 0.46), ch = cw * 0.56, cx = Math.min(W - cw - 6, Math.max(6, orca.x + 14)), cy = Math.max(6, orca.y - ch - 34);
+  const eeg = ms => Math.sin(ms * 1.9) * 0.34 + Math.sin(ms * 4.7 + 1) * 0.2 + Math.sin(ms * 9.3) * 0.1 + 0.75 * Math.exp(-((ms - 6.2) ** 2) / 1.1) - 0.35 * Math.exp(-((ms - 3.6) ** 2) / 0.5);
+  function drawCard(w, t) {
+    const orca = w.kind === "orca", a = Math.min(1, w.t / 0.25), cw = Math.min(190, W * 0.46), ch = cw * 0.56, cx = Math.min(W - cw - 6, Math.max(6, orca ? w.x + 14 : w.x - cw - 6)), cy = Math.max(6, w.y - ch - 34);
     ctx.save(); ctx.globalAlpha = a; ctx.translate(cx, cy + (1 - a) * 10);
     ctx.fillStyle = "#0b0d11"; ctx.strokeStyle = "rgba(233,185,73,.95)"; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.roundRect(0, 0, cw, ch, 8); ctx.fill(); ctx.stroke();
-    ctx.fillStyle = "#f4f4f1"; ctx.textAlign = "left"; ctx.textBaseline = "top"; ctx.font = `600 ${cw < 150 ? 8.5 : 10.5}px Inter, system-ui, sans-serif`; ctx.fillText("Killer whale brainstem response", 9, 8);
-    const gx = 9, gw = cw - 18, gy = ch * 0.56, gh = ch * 0.24;
+    ctx.fillStyle = "#f4f4f1"; ctx.textAlign = "left"; ctx.textBaseline = "top"; ctx.font = `600 ${cw < 150 ? 8.5 : 10.5}px Inter, system-ui, sans-serif`; ctx.fillText(orca ? "Killer whale brainstem response" : "Beluga whale brain potentials", 9, 8);
+    const gx = 9, gw = cw - 18, gy = ch * 0.56, gh = ch * 0.24, f = orca ? abr : eeg;
     ctx.strokeStyle = "rgba(255,255,255,.18)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(gx, gy); ctx.lineTo(gx + gw, gy); ctx.stroke();
-    const shown = reduce ? 1 : Math.min(1, orca.t / 1.1); ctx.strokeStyle = "#e9b949"; ctx.lineWidth = 1.5; ctx.lineJoin = "round"; ctx.beginPath();
-    for (let i = 0; i <= 120 * shown; i++) { const ms = i / 12, px = gx + gw * i / 120, py = gy - abr(ms) * gh; i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } ctx.stroke();
+    const shown = reduce ? 1 : Math.min(1, w.t / 1.1); ctx.strokeStyle = "#e9b949"; ctx.lineWidth = 1.5; ctx.lineJoin = "round"; ctx.beginPath();
+    for (let i = 0; i <= 120 * shown; i++) { const ms = i / 12, px = gx + gw * i / 120, py = gy - f(ms) * gh; i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } ctx.stroke();
     ctx.fillStyle = "rgba(244,244,241,.7)"; ctx.font = `${cw < 150 ? 7.5 : 9}px Inter, system-ui, sans-serif`; ctx.textBaseline = "bottom";
-    ctx.fillText(going || orca.t > 1.2 ? "Opening killer whale research…" : "10 ms · about 1 µV · Yaka, 1999", 9, ch - 9);
-    ctx.fillStyle = "rgba(233,185,73,.95)"; ctx.fillRect(0, ch - 3, cw * Math.min(1, orca.t / 2.2), 3);
+    ctx.fillText(going === w || w.t > 1.2 ? (orca ? "Opening killer whale research…" : "Opening beluga research…") : (orca ? "10 ms · about 1 µV · Yaka, 1999" : "Mystic Aquarium · 2005–2006"), 9, ch - 9);
+    ctx.fillStyle = "rgba(233,185,73,.95)"; ctx.fillRect(0, ch - 3, cw * Math.min(1, w.t / 2.2), 3);
     ctx.restore();
   }
-  function goOrca() { if (going) return; going = true; location.href = ORCA_URL; }
+  function goWhale(w) { if (going) return; going = w; location.href = w.url; }
 
   // One mid-sagittal slice, drawn once on an offscreen canvas and reused in every bubble
   const slice = document.createElement("canvas"); slice.width = slice.height = 96;
@@ -142,8 +160,8 @@
     let tx, ty;
     if (mouse && now - lastMove < 6000) { tx = mouse.x; ty = mouse.y; }
     else { const c = cities[tour % cities.length]; tx = c.x; ty = c.y; if (Math.hypot(tx - truck.x, ty - truck.y) < 6) tour = (tour + 1 + Math.floor(Math.random() * 4)) % cities.length; }
-    const dx = tx - truck.x, dy = ty - truck.y, d = Math.hypot(dx, dy), max = Math.max(90, W * 0.3);
-    const want = Math.min(max, d * 3.2), ax = d > 0.5 ? dx / d * want : 0, ay = d > 0.5 ? dy / d * want : 0;
+    const dx = tx - truck.x, dy = ty - truck.y, d = Math.hypot(dx, dy), max = Math.max(45, W * 0.15);   // half the original speed: a slow drive across the country
+    const want = Math.min(max, d * 1.6), ax = d > 0.5 ? dx / d * want : 0, ay = d > 0.5 ? dy / d * want : 0;
     truck.vx += (ax - truck.vx) * Math.min(1, dt * 5); truck.vy += (ay - truck.vy) * Math.min(1, dt * 5);
     truck.x += truck.vx * dt; truck.y += truck.vy * dt;
     if (Math.abs(truck.vx) > 6) truck.dir = truck.vx > 0 ? 1 : -1;
@@ -152,10 +170,9 @@
     trail.forEach(p => p.a -= dt * 0.45); trail = trail.filter(p => p.a > 0);
     for (const c of cities) { c.a = Math.max(0, c.a - dt * 0.5); c.cool = Math.max(0, c.cool - dt); if (!c.cool && Math.hypot(c.x - truck.x, c.y - truck.y) < 15) arrive(c); }
 
-    const dOrca = Math.hypot(orca.x - truck.x, orca.y - truck.y), driving = mouse && now - lastMove < 6000;
-    orca.near = !reduce && driving && dOrca < 34; orca.splash = Math.max(0, orca.splash - dt * 1.6);
-    orca.t = orca.near || going ? orca.t + dt : Math.max(0, orca.t - dt * 2.5);
-    if (orca.t >= 2.2) goOrca();
+    const driving = mouse && now - lastMove < 6000;
+    for (const w of whales) { w.near = !reduce && driving && Math.hypot(w.x - truck.x, w.y - truck.y) < 34; w.splash = Math.max(0, w.splash - dt * 1.6);
+      w.t = w.near || going === w ? w.t + dt : Math.max(0, w.t - dt * 2.5); if (w.t >= 2.2) goWhale(w); }
 
     ctx.clearRect(0, 0, W, H);
     ctx.fillStyle = "rgba(128,135,147,.34)"; for (const p of dots) { ctx.beginPath(); ctx.arc(p[0], p[1], 1.25, 0, 6.283); ctx.fill(); }
@@ -169,7 +186,7 @@
       ctx.strokeStyle = "rgba(250,248,244,.9)"; ctx.lineWidth = 1; ctx.stroke();
       if (W >= 360 || c.home) { ctx.fillStyle = c.home ? "#a3232f" : "rgba(100,107,117,.95)"; const right = c.x > W - 70; ctx.textAlign = right ? "right" : "left"; ctx.fillText(c.name, c.x + (right ? -7 : 7), c.y - (c.home ? 9 : 0)); }
     }
-    drawOrca(t);
+    whales.forEach(w => drawWhale(w, t));
     drawTruck(truck.x, truck.y, truck.dir, t);
     bubbles = bubbles.filter(b => b.t < b.life);
     for (const b of bubbles) {
@@ -181,7 +198,7 @@
       ctx.fillStyle = "rgba(255,255,255,.5)"; ctx.beginPath(); ctx.ellipse(b.x - r * 0.42, b.y - r * 0.5, r * 0.2, r * 0.1, -0.7, 0, 6.283); ctx.fill();
       ctx.globalAlpha = 1;
     }
-    if (orca.t > 0) drawCard(t);
+    whales.forEach(w => { if (w.t > 0) drawCard(w, t); });
     ctx.fillStyle = "rgba(100,107,117,.95)"; ctx.textAlign = "left"; ctx.textBaseline = "alphabetic"; ctx.font = "500 11px 'JetBrains Mono', ui-monospace, monospace";
     ctx.fillText(`scans collected: ${String(scans).padStart(4, "0")}`, 10, H - 6);
     if (running) requestAnimationFrame(frame);
@@ -194,10 +211,10 @@
   else if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? start() : stop())).observe(canvas);
   else start();
   const pos = e => { const r = canvas.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
-  const overOrca = m => Math.hypot(m.x - orca.x, m.y - orca.y) < 30;
-  canvas.addEventListener("pointermove", e => { mouse = pos(e); lastMove = performance.now(); canvas.style.cursor = overOrca(mouse) ? "pointer" : ""; });
-  canvas.addEventListener("click", e => { if (e.pointerType !== "touch" && overOrca(pos(e))) goOrca(); });   // a mouse click on the whale goes straight there; touch drives the truck over first
-  window.addEventListener("pageshow", () => { going = false; orca.t = 0; mouse = null; lastMove = 0; if (cities.length) { truck.x = cities[0].x; truck.y = cities[0].y; truck.vx = truck.vy = 0; } if (!reduce && !document.hidden) start(); });
+  const overWhale = m => whales.find(w => Math.hypot(m.x - w.x, m.y - w.y) < 30);
+  canvas.addEventListener("pointermove", e => { mouse = pos(e); lastMove = performance.now(); canvas.style.cursor = overWhale(mouse) ? "pointer" : ""; });
+  canvas.addEventListener("click", e => { const w = overWhale(pos(e)); if (e.pointerType !== "touch" && w) goWhale(w); });   // a mouse click on the whale goes straight there; touch drives the truck over first
+  window.addEventListener("pageshow", () => { going = null; whales.forEach(w => { w.t = 0; }); mouse = null; lastMove = 0; if (cities.length) { truck.x = cities[0].x; truck.y = cities[0].y; truck.vx = truck.vy = 0; } if (!reduce && !document.hidden) start(); });
   canvas.addEventListener("pointerdown", e => { mouse = pos(e); lastMove = performance.now(); });
   canvas.addEventListener("pointerleave", () => { lastMove = performance.now() - 4500; });
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { const s = scans; build(); scans = s; if (reduce) frame(performance.now()); }, 150); });

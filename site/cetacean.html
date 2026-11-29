@@ -87,7 +87,7 @@
   const p = c.paper;
   document.getElementById("body").innerHTML = c.sections.map((s, i) => `<section class="sec"><h2>${esc(s[0])}</h2>${s[1].map(x => `<p>${esc(x)}</p>`).join("")}${i === 1 ? figs : ""}</section>`).join("") +
     `<div class="callout" style="margin:1rem 0 0;max-width:80ch"><b>Help bring this research back.</b> ${esc(c.support)}
-      <p style="margin:.9rem 0 0"><a class="btn primary" href="contact.html">Contact Dr. Kiehl</a> <a class="btn" href="donate.html">Support the research</a></p></div>
+      <p style="margin:.9rem 0 0"><a class="btn primary" href="contact.html">Contact Dr. Kiehl</a> <a class="btn" href="donate.html">Support the research</a> <a class="btn" href="beluga.html">Beluga whales at Mystic Aquarium</a></p></div>
     <section class="sec" style="margin-top:2rem"><h2>The paper</h2><p class="cite">${esc(p.cite)}</p>
       <p><a class="btn" href="papers/${encodeURIComponent(p.id)}.html">Abstract and details</a> <a class="btn" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">Journal page ↗</a> <a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">PubMed ↗</a></p>
       <h3 style="font-size:1.05rem;margin:1.2rem 0 .4rem">The team</h3><ul class="team">${c.team.map(t => `<li>${esc(t)}</li>`).join("")}</ul></section>`;

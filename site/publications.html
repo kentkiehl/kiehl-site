@@ -47,6 +47,10 @@
   .reflist .books { margin: .3rem 0 1rem; }
   body.simple .layout { grid-template-columns: 1fr; }
   body.simple .filters, body.simple .paper-only { display: none !important; }
+  .srcs { margin: 1rem 0 0; max-width: 620px; } .srcs h2 { font-family: var(--sans, inherit); font-size: .76rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 .4rem; }
+  .srcs table { width: 100%; border-collapse: collapse; font-size: .9rem; } .srcs th, .srcs td { text-align: right; padding: .32rem .5rem; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+  .srcs th { font-weight: 600; font-size: .78rem; color: var(--ink-2); } .srcs th:first-child, .srcs td:first-child { text-align: left; padding-left: 0; } .srcs td:first-child a { color: var(--steel-deep); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+  .srcs p { font-size: .78rem; color: var(--muted); margin: .45rem 0 0; }
   .citemap { margin: 1.2rem 0 1.4rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: .9rem 1.1rem 1.1rem; }
   .citemap summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; list-style: none; } .citemap summary::-webkit-details-marker { display: none; }
   .citemap summary::after { content: "Hide map"; margin-left: auto; font-size: .82rem; color: var(--steel-deep); text-decoration: underline; text-underline-offset: 3px; } .citemap:not([open]) summary::after { content: "Show map"; }
@@ -70,6 +74,7 @@
         <p>Every peer-reviewed publication, book chapter and book from the Kiehl Lab and its principal investigator, Kent Kiehl, organized by year. Each entry links to PubMed, to free full text in PubMed Central where available, and to the publisher. Search titles, abstracts and keywords, or filter with the tags on the left (within an axis, any selected tag matches; axes combine with AND), and export the results to a reference manager.</p>
       </div>
       <div class="stat-row" id="stats"></div>
+      <div class="srcs" id="srcs" hidden></div>
     </div>
     <div class="hero-canvas-wrap" role="img" aria-label="An interactive illustration of the lab's mobile MRI truck driving around a map of the United States"><canvas id="hero-canvas"></canvas></div>
   </div>
@@ -113,7 +118,7 @@
 <script src="assets/config.js?v=6"></script>
 <script src="assets/app.js?v=3"></script>
 <script src="assets/layout.js?v=9"></script>
-<script src="assets/hero.js?v=5"></script>
+<script src="assets/hero.js?v=11"></script>
 <script>
 (async function () {
   const { state } = await CL.loadCore();
@@ -257,6 +262,15 @@
 })().catch(e => { document.getElementById("results").innerHTML = `<div class="empty">Could not load data (${CL.esc(e.message)}).</div>`; });
 </script>
 <script>
+// Publication and citation counts by indexing service (data/sources.json)
+(async function () {
+  let S; try { S = await CL.getJSON("data/sources.json"); } catch (e) { return; }
+  if (!S || !S.sources || !S.sources.length) return;
+  const esc = CL.esc, f = n => n == null ? "–" : n.toLocaleString(), el = document.getElementById("srcs");
+  el.innerHTML = `<h2>Counts by source</h2><table><thead><tr><th scope="col">Source</th><th scope="col">Publications</th><th scope="col">Citations</th><th scope="col">h-index</th><th scope="col">As of</th></tr></thead><tbody>` +
+    S.sources.map(r => `<tr><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)} ↗</a></td><td>${f(r.publications)}</td><td>${f(r.citations)}</td><td>${f(r.h_index)}</td><td>${esc(CL.fmtDate(r.retrieved))}</td></tr>`).join("") + `</tbody></table><p>${esc(S.note)}</p>`;
+  el.hidden = false;
+})();
 // World map of citing papers by corresponding author's country (data/citations_geo.json, refreshed monthly by scripts/citations_geo.py)
 (async function () {
   const box = document.getElementById("citemap"); let D, W;
