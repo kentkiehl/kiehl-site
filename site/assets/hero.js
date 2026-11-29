@@ -66,14 +66,14 @@
       ctx.beginPath(); ctx.ellipse(15, -3.2, 4.4, 1.9, -0.15, 0, 6.283); ctx.fill();                                  // eye patch
       ctx.fillStyle = "rgba(200,205,212,.75)"; ctx.beginPath(); ctx.ellipse(-12, -6.2, 5, 1.6, 0.2, 0, 6.283); ctx.fill();  // saddle
     } else {                                                                                                          // beluga: flat cartoon in the orca's style; the outline is traced from one of the lab's Mystic Aquarium photographs
-      const k = 21 / 552; ctx.translate(2, 5 + bob * 0.7 - j * 6); ctx.rotate(-0.06 + Math.sin(t * 0.9) * 0.04); ctx.scale(k, k); ctx.translate(-424, -492);
+      const k = 21 / 552; ctx.translate(2, 3 + bob * 0.7 - j * 6); ctx.rotate(-0.06 + Math.sin(t * 0.9) * 0.04); ctx.scale(k, k); ctx.translate(-424, -492);
       const smooth = pts => { const n = pts.length, mid = i => [(pts[i % n][0] + pts[(i + 1) % n][0]) / 2, (pts[i % n][1] + pts[(i + 1) % n][1]) / 2]; ctx.beginPath(); const m0 = mid(0); ctx.moveTo(m0[0], m0[1]); for (let i = 1; i <= n; i++) { const q = pts[i % n], m = mid(i); ctx.quadraticCurveTo(q[0], q[1], m[0], m[1]); } ctx.closePath(); };
       ctx.fillStyle = "#f2f3f1"; ctx.strokeStyle = "#6f7a88"; ctx.lineWidth = 0.9 / k; ctx.lineJoin = "round"; ctx.lineCap = "round";
       smooth(BELUGA); ctx.fill(); ctx.stroke();                                                                       // head, melon, beak and open lower jaw
       ctx.fillStyle = "#e58f9b"; smooth([[506, 300], [560, 302], [622, 312], [672, 326], [688, 340], [640, 348], [560, 356], [498, 366], [468, 376], [488, 334]]); ctx.fill();   // inside of the mouth
       ctx.fillStyle = "rgba(170,178,188,.45)"; smooth([[150, 428], [190, 400], [260, 440], [340, 468], [400, 490], [310, 482], [215, 458]]); ctx.fill();                          // shadow under the chin
       ctx.strokeStyle = "#8f99a6"; ctx.lineWidth = 0.6 / k; ctx.beginPath(); ctx.moveTo(462, 188); ctx.bezierCurveTo(458, 250, 446, 320, 418, 372); ctx.stroke();             // crease between melon and beak
-      ctx.fillStyle = "#141a24"; ctx.beginPath(); ctx.arc(380, 448, 15, 0, 6.283); ctx.fill(); ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(385, 443, 4.5, 0, 6.283); ctx.fill();  // eye
+      ctx.fillStyle = "#141a24"; ctx.beginPath(); ctx.arc(376, 418, 34, 0, 6.283); ctx.fill(); ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(387, 407, 10, 0, 6.283); ctx.fill();  // eye
       ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.beginPath(); ctx.ellipse(398, 162, 22, 9, 0.35, 0, 6.283); ctx.fill();                                                    // light on the melon
       ctx.fillStyle = "rgba(120,130,142,.6)"; [[340, 190], [372, 222], [305, 262], [348, 276], [282, 318], [410, 232], [318, 222]].forEach(c => { ctx.beginPath(); ctx.arc(c[0], c[1], 5, 0, 6.283); ctx.fill(); });   // freckles
     }
