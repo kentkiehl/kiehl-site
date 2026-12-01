@@ -171,7 +171,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "radecki2026cortical",
@@ -462,7 +462,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "maurer2025adolescents",
@@ -717,7 +717,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "maurer2025incarcerated",
@@ -943,7 +943,7 @@
   "openalex_id": null,
   "abstract": "Childhood trauma exposure is prevalent among incarcerated youth and associated with antisocial traits and behavior. It has been proposed as a risk factor for the development of sadistic traits, which has been shown to predict future violence in youth. Using regression analyses, we examined the association between self-report and expert-rated measures of childhood trauma, sadistic traits (i.e., verbal, physical, vicarious sadism), and violence (i.e., homicide and non-homicide violent acts) in 54 incarcerated juveniles. Expert-rated (but not self-report) severity of physical abuse was associated with physical and vicarious sadistic traits. Other trauma types (e.g., emotional or sexual abuse) were not significantly associated with sadistic traits. Physical abuse coupled with vicarious sadistic traits conferred the highest risk of non-homicide violence. The findings support and clarify links between childhood trauma, sadistic traits, and violent behavior in youth, and are distinct from those found in other antisocial profiles.",
   "abstract_source": "pubmed",
-  "cited_by_count": 9,
+  "cited_by_count": 11,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13718526/pdf/nihms-2216294.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/36881342/",
   "keywords": [
@@ -989,7 +989,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-27"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "anderson2024neurocriminological",
@@ -1047,7 +1047,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "maurer2024examining",
@@ -1310,7 +1310,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "brieman2024clarifying",
@@ -1391,7 +1391,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "allen2024utility",
@@ -1483,7 +1483,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "millilo2024association",
@@ -2380,7 +2380,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "cappelle2023traumatic",
@@ -2471,7 +2471,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "deming2023impaired",
@@ -2606,7 +2606,7 @@
   "openalex_id": null,
   "abstract": "Previous work in incarcerated boys and adult men and women suggest that individuals scoring high on psychopathic traits show altered resting-state limbic/paralimbic, and default mode functional network properties. However, it is unclear whether similar results extend to high-risk adolescent girls with elevated psychopathic traits. This study examined whether psychopathic traits [assessed via the Hare Psychopathy Checklist: Youth Version (PCL:YV)] were associated with altered inter-network connectivity, intra-network connectivity (i.e., functional coherence within a network), and amplitude of low-frequency fluctuations (ALFFs) across resting-state networks among high-risk incarcerated adolescent girls (n = 40). Resting-state networks were identified by applying group independent component analysis (ICA) to resting-state fMRI scans, and a priori regions of interest included limbic, paralimbic, and default mode network components. We tested the association of psychopathic traits (PCL:YV Factor 1 measuring affective/interpersonal traits and PCL:YV Factor 2 assessing antisocial/lifestyle traits) to these three resting-state measures. PCL:YV Factor 1 scores were associated with increased low-frequency and decreased high-frequency fluctuations in components corresponding to the default mode network, as well as increased intra-network FNC in components corresponding to cognitive control networks. PCL:YV Factor 2 scores were associated with increased low-frequency fluctuations in sensorimotor networks and decreased high-frequency fluctuations in default mode, sensorimotor, and visual networks. Consistent with previous analyses in incarcerated adult women, our results suggest that psychopathic traits among incarcerated adolescent girls are associated with altered intra-network ALFFs-primarily that of increased low-frequency and decreased high-frequency fluctuations-and connectivity across multiple networks including paralimbic regions. These results suggest stable neurobiological correlates of psychopathic traits among women across development.",
   "abstract_source": "pubmed",
-  "cited_by_count": 5,
+  "cited_by_count": 6,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnimg.2023.1216494/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/37554634/",
   "keywords": [
@@ -2653,7 +2653,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "shold2023psychometric",
@@ -2832,7 +2832,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-27"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "maurer2022psychopathic",
@@ -3566,7 +3566,7 @@
   "openalex_id": null,
   "abstract": "Previous work in incarcerated men suggests that individuals scoring high on psychopathy exhibit aberrant resting-state paralimbic functional network connectivity (FNC). However, it is unclear whether similar results extend to women scoring high on psychopathy. This study examined whether psychopathic traits [assessed via the Hare Psychopathy Checklist - Revised (PCL-R)] were associated with aberrant inter-network connectivity, intra-network connectivity (i.e., functional coherence within a network), and amplitude of fluctuations across limbic and surrounding paralimbic regions among incarcerated women (n = 297). Resting-state networks were identified by applying group Independent Component Analysis to resting-state fMRI scans. We tested the association of psychopathic traits (PCL-R Factor 1 measuring interpersonal/affective psychopathic traits and PCL-R Factor 2 assessing lifestyle/antisocial psychopathic traits) to the three FNC measures. PCL-R Factor 1 scores were associated with increased low-frequency fluctuations in executive control and attentional networks, decreased high-frequency fluctuations in executive control and visual networks, and decreased intra-network FNC in default mode network. PCL-R Factor 2 scores were associated with decreased high-frequency fluctuations and default mode networks, and both increased and decreased intra-network functional connectivity in visual networks. Similar to previous analyses in incarcerated men, our results suggest that psychopathic traits among incarcerated women are associated with aberrant intra-network amplitude fluctuations and connectivity across multiple networks including limbic and surrounding paralimbic regions.",
   "abstract_source": "pubmed",
-  "cited_by_count": 6,
+  "cited_by_count": 7,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnimg.2022.971201/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/37555166/",
   "keywords": [
@@ -3612,7 +3612,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "allen2022hemodynamic",
@@ -3702,7 +3702,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "edwards2021psychopathy",
@@ -3857,7 +3857,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "cazala2021neural",
@@ -3940,7 +3940,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "gullapalli2021blink",
@@ -5400,7 +5400,7 @@
   "openalex_id": null,
   "abstract": "The increasing visibility of neuroscience employed in legal contexts has rightfully prompted critical discourse regarding the boundaries of its utility. High profile debates include some extreme positions that either undermine the relevance of neuroscience or overstate its role in determining legal responsibility. Here we adopt a conciliatory attitude, reaffirming the current value of neuroscience in jurisprudence and addressing its role in shifting normative attitudes about culpability. Adopting a balanced perspective about the interaction between two dynamic fields (science and law) allows for more fruitful consideration of practical changes likely to improve the way we engage in legal decision-making. Neuroscience provides a useful platform for addressing nuanced and multifaceted deterministic factors promoting antisocial behavior. Ultimately, we suggest that shifting normative attitudes about culpability vis-à-vis advancing neuroscience are not likely to promote major changes in the way we assign legal responsibility. Rather, it helps us to shed our harshest retributivist instincts in favor of more pragmatic strategies for combating the most conspicuous patterns promoting mass incarceration and recidivism.",
   "abstract_source": "pubmed",
-  "cited_by_count": 11,
+  "cited_by_count": 12,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00390/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/32231619/",
   "keywords": [
@@ -5446,7 +5446,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "fede2020meta",
@@ -6236,7 +6236,7 @@
   "openalex_id": null,
   "abstract": "Differences between males and females have been extensively documented in biological, psychological, and behavioral domains. Among these, sex differences in the rate and typology of antisocial behavior remains one of the most conspicuous and enduring patterns among humans. However, the nature and extent of sexual dimorphism in the brain among antisocial populations remains mostly unexplored. Here, we seek to understand sex differences in brain structure between incarcerated males and females in a large sample (n = 1,300) using machine learning. We apply source-based morphometry, a contemporary multivariate approach for quantifying gray matter measured with magnetic resonance imaging, and carry these parcellations forward using machine learning to classify sex. Models using components of brain gray matter volume and concentration were able to differentiate between males and females with greater than 93% generalizable accuracy. Highly differentiated components include orbitofrontal and frontopolar regions, proportionally larger in females, and anterior medial temporal regions proportionally larger in males. We also provide a complimentary analysis of a nonforensic healthy control sample and replicate our 93% sex discrimination. These findings demonstrate that the brains of males and females are highly distinguishable. Understanding sex differences in the brain has implications for elucidating variability in the incidence and progression of disease, psychopathology, and differences in psychological traits and behavior. The reliability of these differences confirms the importance of sex as a moderator of individual differences in brain structure and suggests future research should consider sex specific models.",
   "abstract_source": "pubmed",
-  "cited_by_count": 108,
+  "cited_by_count": 109,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/30430711/",
   "keywords": [
@@ -6282,7 +6282,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "thomson2019violence",
@@ -6581,7 +6581,7 @@
   "source": "cv-2026",
   "note": "Senior author note: A data error was found and corrected by the team.",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "fryer2019should",
@@ -6796,7 +6796,7 @@
   "openalex_id": null,
   "abstract": "Youth with severe conduct problems impose a significant cost on society by engaging in high levels of antisocial and aggressive behavior. Within this group, adolescents with high levels of callous- unemotional traits have been found to exhibit more severe and persistent patterns of antisocial behavior than youth with severe conduct problems but normative levels of callous-unemotional traits. Existing neuroimaging studies, along with theoretical accounts of psychopathology, suggest that dysfunction within the paralimbic cortex and limbic system may underlie elevated levels of callous-unemotional traits. The present study examines this hypothesis by investigating gray matter correlates associated with callous-unemotional traits. A sample of incarcerated male adolescents (N = 269), were assessed using voxel-based morphometry. Callous-unemotional traits were assessed using the Inventory of Callous-Unemotional traits (Frick 2004). Total callous-unemotional traits were negatively correlated with anterior temporal lobe gray matter volume (GMV). Callous traits in particular exhibited a reliable negative correlation with gray matter volume in nearly every paralimbic brain region examined. Uncaring traits were positively correlated with GMV in the orbitofrontal and anterior cingulate cortices. These findings demonstrate specific neural features within the paralimbic cortex and limbic system that accompany elevated callous-unemotional traits and serves to expand our understanding of pathophysiological mechanisms that may give rise to severe conduct problems in youth.",
   "abstract_source": "pubmed",
-  "cited_by_count": 40,
+  "cited_by_count": 42,
   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2213158219300531/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/30738373/",
   "keywords": [
@@ -6843,7 +6843,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "arbabshirani2019autoconnectivity",
@@ -6895,7 +6895,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Autocorrelation (AC) in fMRI time-series is a well-known phenomenon, typically attributed to colored noise and therefore removed from the data. We hypothesize that AC reflects systematic and meaningful signal fluctuations that may be tied to neural activity and provide evidence to support this hypothesis. NEW METHOD: Each fMRI time-series is modeled as an autoregressive process from which the autocorrelation is quantified. Then, autocorrelation during resting-state fMRI and auditory oddball (AOD) task in schizophrenia and healthy volunteers is examined. RESULTS: During resting-state, AC was higher in the visual cortex while during AOD task, frontal part of the brain exhibited higher AC in both groups. AC values were significantly lower in specific brain regions in schizophrenia patients (such as thalamus during resting-state) compared to healthy controls in two independent datasets. Moreover, AC values had significant negative correlation with patients' symptoms. AC differences discriminated patients from healthy controls with high accuracy (resting-state). COMPARISON WITH EXISTING METHODS: Contrary to most prior works, the results suggest AC shows meaningful patterns that are discriminative between patients and controls. Our results are in line with recent works attributing autocorrelation to feedback loop of brain's regulatory circuit. CONCLUSIONS: Autoconnectivity is cognitive state dependent (resting-state vs. task) and mental state dependent (healthy vs. schizophrenia). The concept of autoconnectivity resembles a recurrent neural network and provides a new perspective of functional integration in the brain. These findings may have important implications for understanding of brain function in health and disease as well as for analysis of fMRI time-series.",
   "abstract_source": "pubmed",
-  "cited_by_count": 13,
+  "cited_by_count": 14,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13187698/pdf/nihms-2170811.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/31005575/",
   "keywords": [
@@ -6940,7 +6940,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "espinoza2019resting",
@@ -8158,7 +8158,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "kiehl2018age",
@@ -9117,7 +9117,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "korponay2017impulsive2",
@@ -9431,7 +9431,7 @@
   "openalex_id": null,
   "abstract": "Spatial normalization of brains to a standardized space is a widely used approach for group studies in functional magnetic resonance imaging (fMRI) data. Commonly used template-based approaches are complicated by signal dropout and distortions in echo planar imaging (EPI) data. The most widely used software packages implement two common template-based strategies: (1) affine transformation of the EPI data to an EPI template followed by nonlinear registration to an EPI template (EPInorm) and (2) affine transformation of the EPI data to the anatomic image for a given subject, followed by nonlinear registration of the anatomic data to an anatomic template, which produces a transformation that is applied to the EPI data (T1norm). EPI distortion correction can be used to adjust for geometric distortion of EPI relative to the T1 images. However, in practice, this EPI distortion correction step is often skipped. We compare these template-based strategies empirically in four large datasets. We find that the EPInorm approach consistently shows reduced variability across subjects, especially in the case when distortion correction is not applied. EPInorm also shows lower estimates for coregistration distances among subjects (i.e., within-dataset similarity is higher). Finally, the EPInorm approach shows higher T values in a task-based dataset. Thus, the EPInorm approach appears to amplify the power of the sample compared to the T1norm approach when not using distortion correction (i.e., the EPInorm boosts the effective sample size by 12-25%). In sum, these results argue for the use of EPInorm over the T1norm when no distortion correction is used. Hum Brain Mapp 38:5331-5342, 2017. © 2017 The Authors Human Brain Mapping Published by Wiley Periodicals, Inc.",
   "abstract_source": "pubmed",
-  "cited_by_count": 360,
+  "cited_by_count": 362,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.23737",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28745021/",
   "keywords": [
@@ -9474,7 +9474,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "korponay2017brain",
@@ -10405,7 +10405,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "fede2016abnormal",
@@ -10926,7 +10926,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "walters2015paralimbic",
@@ -11400,7 +11400,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "wolf2015interpersonal",
@@ -11818,7 +11818,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "saks2014impact",
@@ -11979,7 +11979,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-27"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "pujara2014neural",
@@ -12249,7 +12249,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "gaudet2014functional",
@@ -12514,7 +12514,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a mental disorder marked by deficient emotional responses, lack of empathy, and poor behavioral controls, commonly resulting in persistent antisocial deviance and criminal behavior. Accumulating research suggests that psychopathy follows a developmental trajectory with strong genetic influences, and which precipitates deleterious effects on widespread functional networks, particularly within paralimbic regions of the brain. While traditional therapeutic interventions commonly administered in prisons and forensic institutions have been notoriously ineffective at combating these outcomes, alternative strategies informed by an understanding of these specific neuropsychological obstacles to healthy development, and which target younger individuals with nascent symptoms of psychopathy are more promising. Here we review recent neurobehavioral and neuroimaging literature that informs our understanding of the brain systems compromised in psychopathy, and apply these data to a broader understanding of its developmental course, ultimately promoting more proactive intervention strategies profiting from adaptive neuroplasticity in youth.",
   "abstract_source": "pubmed",
-  "cited_by_count": 180,
+  "cited_by_count": 182,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23542910/",
   "keywords": [
@@ -12559,7 +12559,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "anderson2014psychopathy2",
@@ -12591,7 +12591,7 @@
   "openalex_id": null,
   "abstract": "Psychopaths can be alarmingly violent, both in the frequency with which they engage in violence and the gratuitous extent of their violent acts. Indeed, one principal utility of the clinical construct of psychopathy is in predicting future violent behavior in criminal offenders. Aggression is a complex construct that intersects psychopathy at many levels. This chapter provides a review of psychopathy as a clinical construct including the most prominent cognitive and neurobiological models, which serve to account for its pathophysiology. We then describe how the brain abnormalities implicated in psychopathy may lead to diverse behavioral outcomes, which can include aggression in its many forms.",
   "abstract_source": "pubmed",
-  "cited_by_count": 90,
+  "cited_by_count": 92,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24306955/",
   "keywords": [],
@@ -12630,7 +12630,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "decety2014neural",
@@ -13309,7 +13309,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "harenski2014neural",
@@ -13712,7 +13712,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "sui2013three",
@@ -13998,7 +13998,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "kiehl2013handbook",
@@ -14215,7 +14215,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-27"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "aharoni2013neuroprediction",
@@ -14574,7 +14574,7 @@
   "openalex_id": null,
   "abstract": "There is a growing interest in automatic classification of mental disorders based on neuroimaging data. Small training data sets (subjects) and very large amount of high dimensional data make it a challenging task to design robust and accurate classifiers for heterogeneous disorders such as schizophrenia. Most previous studies considered structural MRI, diffusion tensor imaging and task-based fMRI for this purpose. However, resting-state data has been rarely used in discrimination of schizophrenia patients from healthy controls. Resting data are of great interest, since they are relatively easy to collect, and not confounded by behavioral performance on a task. Several linear and non-linear classification methods were trained using a training dataset and evaluate with a separate testing dataset. Results show that classification with high accuracy is achievable using simple non-linear discriminative methods such as k-nearest neighbors (KNNs) which is very promising. We compare and report detailed results of each classifier as well as statistical analysis and evaluation of each single feature. To our knowledge our effects represent the first use of resting-state functional network connectivity (FNC) features to classify schizophrenia.",
   "abstract_source": "pubmed",
-  "cited_by_count": 196,
+  "cited_by_count": 198,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnins.2013.00133/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23966903/",
   "keywords": [
@@ -14619,7 +14619,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "fryer2013deficient",
@@ -15220,7 +15220,7 @@
   "openalex_id": null,
   "abstract": "Psychopaths commit a disproportionate amount of violent crime, and this places a substantial economic and emotional burden on society. Elucidation of the neural correlates of psychopathy may lead to improved management and treatment of the condition. Although some methodological issues remain, the neuroimaging literature is generally converging on a set of brain regions and circuits that are consistently implicated in the condition: the orbitofrontal cortex, amygdala, and the anterior and posterior cingulate and adjacent (para)limbic structures. We discuss these findings in the context of extant theories of psychopathy and highlight the potential legal and policy implications of this body of work.",
   "abstract_source": "pubmed",
-  "cited_by_count": 282,
+  "cited_by_count": 283,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22177031/",
   "keywords": [],
@@ -15259,7 +15259,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "harenski2012neural",
@@ -15743,7 +15743,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "du2012high",
@@ -16225,7 +16225,7 @@
   "openalex_id": null,
   "abstract": "As the size of functional and structural MRI datasets expands, it becomes increasingly important to establish a baseline from which diagnostic relevance may be determined, a processing strategy that efficiently prepares data for analysis, and a statistical approach that identifies important effects in a manner that is both robust and reproducible. In this paper, we introduce a multivariate analytic approach that optimizes sensitivity and reduces unnecessary testing. We demonstrate the utility of this mega-analytic approach by identifying the effects of age and gender on the resting-state networks (RSNs) of 603 healthy adolescents and adults (mean age: 23.4 years, range: 12-71 years). Data were collected on the same scanner, preprocessed using an automated analysis pipeline based in SPM, and studied using group independent component analysis. RSNs were identified and evaluated in terms of three primary outcome measures: time course spectral power, spatial map intensity, and functional network connectivity. Results revealed robust effects of age on all three outcome measures, largely indicating decreases in network coherence and connectivity with increasing age. Gender effects were of smaller magnitude but suggested stronger intra-network connectivity in females and more inter-network connectivity in males, particularly with regard to sensorimotor networks. These findings, along with the analysis approach and statistical framework described here, provide a useful baseline for future investigations of brain networks in health and disease.",
   "abstract_source": "pubmed",
-  "cited_by_count": 1412,
+  "cited_by_count": 1419,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnsys.2011.00002/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21442040/",
   "keywords": [
@@ -16269,7 +16269,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "swanson2011lateral",
@@ -16909,7 +16909,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "yu2011altered",
@@ -17334,7 +17334,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "yu2011modular",
@@ -17647,7 +17647,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "harenski2010neuroimaging",
@@ -17831,7 +17831,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "joshi2010anatomical",
@@ -18056,7 +18056,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "calhoun2010aberrant",
@@ -18132,7 +18132,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "ermer2010psychopaths",
@@ -18738,7 +18738,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "kim2008method",
@@ -19002,7 +19002,7 @@
   "openalex_id": null,
   "abstract": "Brain regions which exhibit temporally coherent fluctuations, have been increasingly studied using functional magnetic resonance imaging (fMRI). Such networks are often identified in the context of an fMRI scan collected during rest (and thus are called \"resting state networks\"); however, they are also present during (and modulated by) the performance of a cognitive task. In this article, we will refer to such networks as temporally coherent networks (TCNs). Although there is still some debate over the physiological source of these fluctuations, TCNs are being studied in a variety of ways. Recent studies have examined ways TCNs can be used to identify patterns associated with various brain disorders (e.g. schizophrenia, autism or Alzheimer's disease). Independent component analysis (ICA) is one method being used to identify TCNs. ICA is a data driven approach which is especially useful for decomposing activation during complex cognitive tasks where multiple operations occur simultaneously. In this article we review recent TCN studies with emphasis on those that use ICA. We also present new results showing that TCNs are robust, and can be consistently identified at rest and during performance of a cognitive task in healthy individuals and in patients with schizophrenia. In addition, multiple TCNs show temporal and spatial modulation during the cognitive task versus rest. In summary, TCNs show considerable promise as potential imaging biological markers of brain diseases, though each network needs to be studied in more detail.",
   "abstract_source": "pubmed",
-  "cited_by_count": 595,
+  "cited_by_count": 597,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18438867/",
   "keywords": [],
@@ -19040,7 +19040,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "dien2008fmri",
@@ -19460,7 +19460,7 @@
   "openalex_id": null,
   "abstract": "Schizophrenia and bipolar disorder are currently diagnosed on the basis of psychiatric symptoms and longitudinal course. The determination of a reliable, biologically-based diagnostic indicator of these diseases (a biomarker) could provide the groundwork for developing more rigorous tools for differential diagnosis and treatment assignment. Recently, methods have been used to identify distinct sets of brain regions or \"spatial modes\" exhibiting temporally coherent brain activity. Using functional magnetic resonance imaging (fMRI) data and a multivariate analysis method, independent component analysis, we combined the temporal lobe and the default modes to discriminate subjects with bipolar disorder, chronic schizophrenia, and healthy controls. Temporal lobe and default mode networks were reliably identified in all participants. Classification results on an independent set of individuals revealed an average sensitivity and specificity of 90 and 95%, respectively. The use of coherent brain networks such as the temporal lobe and default mode networks may provide a more reliable measure of disease state than task-correlated fMRI activity. A combination of two such hemodynamic brain networks shows promise as a biomarker for schizophrenia and bipolar disorder.",
   "abstract_source": "pubmed",
-  "cited_by_count": 359,
+  "cited_by_count": 362,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/17894392/",
   "keywords": [],
@@ -19500,7 +19500,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "kiehl2007reply",
@@ -20279,7 +20279,7 @@
   "openalex_id": null,
   "abstract": "Event-related potential (ERP) studies of the brain's response to infrequent, target (oddball) stimuli elicit a sequence of physiological events, the most prominent and well studied being a complex, the P300 (or P3) peaking approximately 300 ms post-stimulus for simple stimuli and slightly later for more complex stimuli. Localization of the neural generators of the human oddball response remains challenging due to the lack of a single imaging technique with good spatial and temporal resolution. Here, we use independent component analyses to fuse ERP and fMRI modalities in order to examine the dynamics of the auditory oddball response with high spatiotemporal resolution across the entire brain. Initial activations in auditory and motor planning regions are followed by auditory association cortex and motor execution regions. The P3 response is associated with brainstem, temporal lobe, and medial frontal activity and finally a late temporal lobe \"evaluative\" response. We show that fusing imaging modalities with different advantages can provide new information about the brain.",
   "abstract_source": "pubmed",
-  "cited_by_count": 223,
+  "cited_by_count": 227,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16246587/",
   "keywords": [],
@@ -20314,7 +20314,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "kiehl2006psychopathy",
@@ -20417,7 +20417,7 @@
   "openalex_id": null,
   "abstract": "The acquisition of both structural MRI (sMRI) and functional MRI (fMRI) data for a given study is a very common practice. However, these data are typically examined in separate analyses, rather than in a combined model. We propose a novel methodology to perform independent component analysis across image modalities, specifically, gray matter images and fMRI activation images as well as a joint histogram visualization technique. Joint independent component analysis (jICA) is used to decompose a matrix with a given row consisting of an fMRI activation image resulting from auditory oddball target stimuli and an sMRI gray matter segmentation image, collected from the same individual. We analyzed data collected on a group of schizophrenia patients and healthy controls using the jICA approach. Spatially independent joint-components are estimated and resulting components were further analyzed only if they showed a significant difference between patients and controls. The main finding was that group differences in bilateral parietal and frontal as well as posterior temporal regions in gray matter were associated with bilateral temporal regions activated by the auditory oddball target stimuli. A finding of less patient gray matter and less hemodynamic activity for target detection in these bilateral anterior temporal lobe regions was consistent with previous work. An unexpected corollary to this finding was that, in the regions showing the largest group differences, gray matter concentrations were larger in patients vs. controls, suggesting that more gray matter may be related to less functional connectivity in the auditory oddball fMRI task.",
   "abstract_source": "pubmed",
-  "cited_by_count": 274,
+  "cited_by_count": 276,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.20166?download=true",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16108017/",
   "keywords": [],
@@ -20457,7 +20457,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "most2006attentional",
@@ -20815,7 +20815,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "kiehl2006brain",
@@ -21244,7 +21244,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "stevens2005hemispheric",
@@ -21572,7 +21572,7 @@
   "openalex_id": null,
   "abstract": "The aim of this study was to determine if error negativity/error-related negativity (N(e)/ERN), error positivity (P(e)), correct response negativity (CRN) or correct response positivity (P(c)) amplitude are influenced by state changes in schizophrenia. Event-related potentials (ERPs) were recorded from nine schizophrenic patients while they performed a simple go/no-go task during the early stages of an acute episode and again following 6 weeks of treatment with antipsychotics. ERPs were also recorded from nine healthy participants while they performed the same task. Response-locked potentials were computed for errors of commission and for correct responses. Scores for reality distortion syndrome, psychomotor poverty syndrome and disorganization syndrome were determined for the schizophrenic participants before and after treatment using the Signs and Symptoms of Psychotic Illness (SSPI) Scale. N(e)/ERN amplitude was significantly reduced, compared with that in healthy participants, in the schizophrenic patients when acutely ill, and increased significantly following treatment. N(e)/ERN amplitude remained significantly larger in the healthy group than in the patients with schizophrenia after treatment. This study suggests that N(e)/ERN and CRN amplitude are modulated by clinical state in schizophrenia and provides further support to findings that decreased N(e)/ERN amplitude is a potentially useful trait marker for schizophrenia, while P(c) and P(e) amplitude are not abnormal.",
   "abstract_source": "pubmed",
-  "cited_by_count": 127,
+  "cited_by_count": 128,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15003441/",
   "keywords": [],
@@ -21606,7 +21606,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "bolla2004prefrontal",
@@ -21656,7 +21656,7 @@
   "openalex_id": null,
   "abstract": "The anterior cingulate cortex (ACC) and lateral prefrontal (LPFC) cortex are brain regions important to executive cognitive functions (ECF). We determined ACC and LPFC function in 23-day abstinent cocaine abusers using positron emission tomography (PET H(2)(15)O) during performance of a modified version of the Stroop Task. Cocaine abusers showed less activation than non-drug-using comparison subjects in the left ACC and the right LPFC and greater activation in the right ACC. Average amount of cocaine used per week was negatively correlated with activity in the rostral ACC and right LPFC. Disruption of ECF in substance abusers could interfere with attempts to stop drug use and undermine treatment. Since impairment in ECF may be a common feature of various neuropsychiatric disorders, these findings have applicability beyond the neurobiology of addiction.",
   "abstract_source": "pubmed",
-  "cited_by_count": 292,
+  "cited_by_count": 294,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15616172/",
   "keywords": [],
@@ -21695,7 +21695,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "kiehl2004temporal",
@@ -21842,7 +21842,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "calhoun2004fmri",
@@ -21879,7 +21879,7 @@
   "openalex_id": null,
   "abstract": "Functional magnetic resonance imaging (fMRI) data are often analyzed using the general linear model employing a hypothesized neural model convolved with a hemodynamic response function. Mismatches between this hemodynamic model and the data can be induced by spatially varying delays or slice-timing differences. It is common practice to desensitize the analysis to such delays by incorporation of the hemodynamic model plus its temporal derivative. The rationale often used is that additional variance will be captured and regressed out from the data. Though this is true, it ignores the potential for amplitude bias induced by small model mismatches due to, for example, variable hemodynamic delays and is not helpful for \"random effects\" analyses which typically do not account for the first level variance at all. Amplitude bias is due to the use of only the nonderivative portion of the model in the final test for significant amplitudes. We propose instead testing an amplitude value that is a function of both the nonderivative and the derivative terms of the model. Using simulations, we show that the proposed amplitude test does not suffer from delay-induced bias and that a model incorporating temporal derivatives is a more natural test for amplitude differences. The proposed test is applied in a random-effects analysis of 100 subjects. It reveals increased amplitudes in areas consistent with the task, with the largest increases in regions with greater hemodynamic delays.",
   "abstract_source": "pubmed",
-  "cited_by_count": 233,
+  "cited_by_count": 237,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15110015/",
   "keywords": [],
@@ -21914,7 +21914,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "mendrek2004changes",
@@ -22178,7 +22178,7 @@
   "openalex_id": null,
   "abstract": "Cocaine abusers demonstrate faulty decision-making as manifested by their inability to discontinue self-destructive drug-seeking behaviors. The orbitofrontal cortex (OFC) plays an important role in decision-making. In this preliminary study we tested whether 25-day-abstinent cocaine abusers show alterations in normalized cerebral blood flow (rCBF) in the OFC using PET with (15)O during the Iowa Gambling Task (a decision-making task). This task measures the ability to weigh short-term rewards against long-term losses. A control task matched the sensorimotor aspects of the task but did not require decision-making. Cocaine abusers (N = 13) showed greater activation during performance of the Iowa Gambling Task in the right OFC and less activation in the right dorsolateral prefrontal cortex (DLPFC) and left medial prefrontal cortex (MPFC) compared to a control group (N = 13). Better Iowa Gambling Task performance was associated with greater activation in the right OFC in both groups. Also, the amount of cocaine used (grams/week) prior to the 25 days of enforced abstinence was negatively correlated with activation in the left OFC. Greater activation in the OFC in cocaine abusers compared to a control group may reflect differences in the anticipation of reward while less activation in the DLPFC and MPFC may reflect differences in planning and working memory. These findings suggest that cocaine abusers show persistent functional abnormalities in prefrontal neural networks involved in decision-making and these effects are related to cocaine abuse. Compromised decision-making could contribute to the development of addiction and undermine attempts at abstinence.",
   "abstract_source": "pubmed",
-  "cited_by_count": 658,
+  "cited_by_count": 659,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/12880834/",
   "keywords": [],
@@ -22218,7 +22218,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "bates2002increased",
@@ -22281,7 +22281,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "ngan2002decreased",
@@ -22452,7 +22452,7 @@
   "openalex_id": null,
   "abstract": "OBJECTIVES: To examine error-related negativity (ERN) and correct response negativity (CRN) in schizophrenia in light of two previous conflicting reports, and to determine their relation to disorganization, psychomotor poverty and reality distortion. METHODS: Event-related potentials were recorded from 21 schizophrenic and 21 control participants who performed a simple go/no-go task. Response-locked potentials were computed for errors of commission and for correct-hits. Scores for reality distortion syndrome, psychomotor poverty syndrome and disorganization syndrome were determined for each schizophrenic participant using the Signs and Symptoms of Psychotic Illness (SSPI) scale. RESULTS: ERN produced during error trials and CRN produced during correct trials were significantly larger in the control participant group than in the schizophrenic participant group. In the schizophrenic patients, ERN amplitude was negatively correlated with psychomotor poverty syndrome score and CRN amplitude was negatively correlated with disorganization syndrome score. CONCLUSIONS: Decreased ERN and CRN in the schizophrenic participant group suggests abnormal internal behavior monitoring in schizophrenic patients. Patients with high disorganization symptoms may employ an abnormal strategy for comparing actual response outcome with desired response outcome, while patients with psychomotor poverty may be less emotionally responsive to errors.",
   "abstract_source": "pubmed",
-  "cited_by_count": 194,
+  "cited_by_count": 196,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/12169328/",
   "keywords": [],
@@ -22486,7 +22486,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-26"
+  "citations_refreshed": "2026-12-01"
  },
  {
   "id": "kiehl2002reading",
