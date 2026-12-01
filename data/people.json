@@ -51,7 +51,7 @@
   "role": "Graduate student",
   "section": "Graduate Students",
   "current": true,
-  "img": null,
+  "img": "people/michaela-milillo.jpg",
   "years": "2023-present",
   "bio": [
    "Clinical psychology graduate student, University of New Mexico. Dr. Kiehl’s role: Primary mentor."
@@ -64,7 +64,7 @@
   "role": "Graduate student",
   "section": "Graduate Students",
   "current": true,
-  "img": null,
+  "img": "people/samantha-rodriguez.jpg",
   "years": "2020-present",
   "bio": [
    "Received B.A., University of Delaware, 2019. Graduate student at UNM. Dr. Kiehl’s role: Primary mentor."
@@ -77,7 +77,7 @@
   "role": "Research faculty",
   "section": "Research Faculty and Scientists",
   "current": true,
-  "img": null,
+  "img": "people/michael-maurer.jpg",
   "years": "2020-present",
   "bio": [
    "Post-doctoral fellow. Received B.A. Psychology 2012, University of California-Davis. Ph.D. University of New Mexico. Dr. Kiehl’s role: Primary graduate mentor and NRSA mentor; postdoc mentor; Dr. Kiehl’s laboratory."
@@ -94,7 +94,7 @@
   "role": "Research faculty",
   "section": "Research Faculty and Scientists",
   "current": true,
-  "img": null,
+  "img": "people/bethany-edwards.jpg",
   "years": "2017-present",
   "bio": [
    "Received B.A. Purdue University, 2007, MA Psychology, University of South Florida 2017; Dr. Kiehl’s role: Primary graduate mentor. NRSA Graduate Fellowship Recipient. Clinical Psychology. Dr. Edwards is research faculty in Dr. Kiehl’s laboratory."
@@ -107,7 +107,7 @@
   "role": "Research faculty",
   "section": "Research Faculty and Scientists",
   "current": true,
-  "img": null,
+  "img": "people/carla-harenski.jpg",
   "years": "2006-present",
   "bio": [
    "Ph.D., Psychology, Emory University. NRSA Post-Doctoral Fellowship 2007-2010. Dr. Kiehl’s role: NRSA mentor and primary post-doctoral supervisor. Dr. Harenski is research faculty in Dr. Kiehl’s laboratory."
@@ -120,7 +120,7 @@
   "role": "Research faculty",
   "section": "Research Faculty and Scientists",
   "current": true,
-  "img": null,
+  "img": "people/david-stephenson.jpg",
   "years": "2020-present",
   "bio": [
    "Ph.D., Psychology, University of New Orleans. Dr. Stephenson is research faculty in Dr. Kiehl’s laboratory."
@@ -133,7 +133,7 @@
   "role": "Research faculty",
   "section": "Research Faculty and Scientists",
   "current": true,
-  "img": null,
+  "img": "people/aparna-gullapalli.jpg",
   "years": "2019-present",
   "bio": [
    "Ph.D. Electrical Engineering, The Pennsylvania State University. Dr. Gullapalli is research faculty in Dr. Kiehl’s laboratory."
@@ -146,7 +146,7 @@
   "role": "Research faculty",
   "section": "Research Faculty and Scientists",
   "current": true,
-  "img": null,
+  "img": "people/jenna-parrish-shold.jpg",
   "years": "2019-present",
   "bio": [
    "Ph.D., Neuroscience, University of Pittsburgh. Dr. Shold is research faculty in Dr. Kiehl’s laboratory."
@@ -171,7 +171,7 @@
   "role": "Research Assistant",
   "section": "Research Staff",
   "current": true,
-  "img": null,
+  "img": "people/lauren-behnk.jpg",
   "bio": [
    "Research Assistant, Kiehl Lab."
   ]
@@ -195,7 +195,7 @@
   "role": "Research Assistant",
   "section": "Research Staff",
   "current": true,
-  "img": null,
+  "img": "people/mari-chavez.jpg",
   "bio": [
    "Research Assistant, Kiehl Lab."
   ]
@@ -231,7 +231,7 @@
   "role": "Research Assistant",
   "section": "Research Staff",
   "current": true,
-  "img": null,
+  "img": "people/victoria-knebel.jpg",
   "bio": [
    "Research Assistant, Kiehl Lab."
   ]
@@ -243,7 +243,7 @@
   "role": "Research Assistant",
   "section": "Research Staff",
   "current": true,
-  "img": null,
+  "img": "people/isaac-sanchez.jpg",
   "bio": [
    "Research Assistant, Kiehl Lab."
   ]
@@ -279,7 +279,7 @@
   "role": "Research Assistant",
   "section": "Research Staff",
   "current": true,
-  "img": null,
+  "img": "people/nicoletta-veracco.jpg",
   "bio": [
    "Research Assistant, Kiehl Lab."
   ]

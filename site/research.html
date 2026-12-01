@@ -25,6 +25,8 @@
   .head-hero .hero-canvas-wrap { aspect-ratio: 1 / 1; width: 100%; max-width: 520px; margin: 0 auto; }
   @media (max-width: 860px) { .head-hero { grid-template-columns: 1fr; } .head-hero .hero-canvas-wrap { max-width: 380px; } }
   .keyp { padding-left: 1.3rem; margin: 0 0 1rem; font-size: .93rem; } .keyp li { margin: 0 0 .65rem; } .keyp li span { display: block; color: var(--muted); font-size: .88rem; }
+  .img-note { margin: .7rem 0 0; padding: .7rem .9rem; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: .92rem; color: var(--ink); }
+  .img-note a { font-weight: 600; color: var(--accent-deep); white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -70,7 +72,7 @@
         ${t.papers ? `<h3 style="margin:1.1rem 0 .4rem;font-size:1.1rem">${esc(t.papers_title || "Key papers")}</h3><ol class="keyp">${t.papers.map(k => `<li><a href="papers/${encodeURIComponent(k.id)}.html"><b>${esc(k.cite)}</b>. ${esc(k.title)}.</a> <i>${esc(k.journal || "")}</i>.<span>${esc(k.note)}</span></li>`).join("")}</ol>` : ""}
         ${t.more ? `<a class="papers-link" href="${esc(t.more[0])}" style="margin-right:1.2rem">${esc(t.more[1])} →</a>` : ""}${TAGS[t.id] ? `<a class="papers-link" href="publications.html?${TAGS[t.id]}">Related publications →</a>` : ""}
       </div>
-      ${t.image ? `<figure><a href="assets/img/${esc(t.image)}" target="_blank" rel="noopener"><img src="assets/img/${esc(t.image)}" alt="Figure illustrating ${esc(t.title)}" loading="lazy"></a>${t.image_caption ? `<figcaption class="small muted">${esc(t.image_caption)}</figcaption>` : ""}</figure>` : `<figure class="placeholder" style="border:none;box-shadow:none;background:none"></figure>`}
+      ${t.image ? `<figure><a href="assets/img/${esc(t.image)}" target="_blank" rel="noopener"><img src="assets/img/${esc(t.image)}" alt="Figure illustrating ${esc(t.title)}" loading="lazy"></a>${t.image_caption ? `<figcaption class="small muted">${esc(t.image_caption)}</figcaption>` : ""}${t.image_note ? `<p class="img-note">${esc(t.image_note[0])} <a href="${esc(t.image_note[1])}">${esc(t.image_note[2])} →</a></p>` : ""}</figure>` : `<figure class="placeholder" style="border:none;box-shadow:none;background:none"></figure>`}
     </section>`).join("");
   CL.sideNav(document.getElementById("sidenav"), [{ id: "overview", label: "Background" }].concat(r.themes.map(t => ({ id: t.id, label: t.title }))), "On this page");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
