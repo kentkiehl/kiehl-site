@@ -224,6 +224,54 @@ def rss(items):
     return "\n".join(out)
 
 
+def apa(r):
+    """APA-style reference: the CV's own wording where we have it, otherwise assembled from the record."""
+    c = (r.get("citation_original") or "").strip()
+    if c:
+        return re.sub(r"\s*(PMID|PMCID)\b.*$", "", c).strip()
+    au = r.get("authors") or []
+    names = au[0] if len(au) == 1 else (", ".join(au[:-1]) + ", & " + au[-1] if au else "")
+    out = f"{names} ({r.get('year') or 'in press'}). {(r.get('title') or '').rstrip('.')}."
+    if r.get("journal"):
+        out += f" {r['journal']}" + (f", {r['volume']}" if r.get("volume") else "") + (f"({r['issue']})" if r.get("issue") else "") + (f", {r['pages']}" if r.get("pages") else "") + "."
+    if r.get("doi"):
+        out += f" https://doi.org/{r['doi']}"
+    return out
+
+
+def staff_pubs(papers, site):
+    """site/data/staff_pubs.json: for everyone on the People page (other than the PI) who is an author on a lab paper, the number of
+    papers and the three most recent references. Matched on surname + first initial; names listed under "not_authors"
+    in data/alumni_staff.json are skipped (a different person with the same name is the author)."""
+    import unicodedata
+    norm = lambda t: re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower())
+    alumni_p = config.DATA / "alumni_staff.json"
+    alumni = json.load(open(alumni_p)) if alumni_p.exists() else {"groups": []}
+    people = json.load(open(config.DATA / "people.json"))
+    names = [p["name"] for p in people if p.get("section") != "Principal Investigator"] + [x["name"] for g in alumni["groups"] for x in g["people"]]
+    extra = {p["name"]: p["author_initials"] for p in people if p.get("author_initials")}   # e.g. someone who publishes under a first initial other than the name shown
+    skip = set(alumni.get("not_authors", []))
+    index = {}
+    for r in papers:
+        for a in r.get("authors") or []:
+            if "," in a:
+                sur, ini = a.split(",", 1)
+                index.setdefault((norm(sur), re.sub(r"[^A-Z]", "", ini)[:1]), {})[r["id"]] = r
+    out = {}
+    for n in names:
+        if n in skip:
+            continue
+        parts = re.sub(r"\(.*?\)", "", n).split()
+        hits = {}
+        for ini in extra.get(n, [parts[0][0].upper()]):
+            hits.update(index.get((norm(" ".join(parts[1:])), ini)) or index.get((norm(parts[-1]), ini)) or {})
+        if hits:
+            rs = sorted(hits.values(), key=lambda r: (r.get("date") or str(r.get("year") or ""), r["id"]), reverse=True)
+            out[n] = {"n": len(rs), "recent": [apa(r) for r in rs[:3]], "ids": [r["id"] for r in rs[:3]]}
+    json.dump(out, open(site / "staff_pubs.json", "w"), ensure_ascii=False, separators=(",", ":"))
+    return len(out)
+
+
 def main():
     papers = json.load(open(config.PAPERS))
     papers.sort(key=lambda r: (-(r.get("year") or 0), r.get("date") or "", r["id"]))
@@ -238,7 +286,8 @@ def main():
     json.dump([{"id": r["id"], "t": r["title"], "ab": r.get("abstract") or "", "kw": " ".join((r.get("keywords") or []) + (r.get("free_keywords") or [])), "au": " ".join(r["authors"]), "j": r.get("journal") or ""} for r in papers],
               open(site / "text.json", "w"), ensure_ascii=False, separators=(",", ":"))
     shutil.copy(config.ROOT / "pipeline" / "taxonomy.json", site / "taxonomy.json")
-    for name in ("people.json", "research.json", "resources.json", "books.json", "media.json", "cv.json", "highlights.json", "treatment.json", "lsrp.json", "cetacean.json", "beluga.json", "citations_geo.json", "sources.json", "news_posts.json", "news.json", "candidates.json"):
+    print("staff with papers:", staff_pubs(papers, site))
+    for name in ("people.json", "alumni_staff.json", "research.json", "resources.json", "books.json", "media.json", "cv.json", "highlights.json", "treatment.json", "lsrp.json", "cetacean.json", "beluga.json", "citations_geo.json", "sources.json", "news_posts.json", "news.json", "candidates.json"):
         src = config.DATA / name
         if src.exists():
             shutil.copy(src, site / name)

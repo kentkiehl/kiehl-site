@@ -81,6 +81,10 @@
   "years": "2020-present",
   "bio": [
    "Post-doctoral fellow. Received B.A. Psychology 2012, University of California-Davis. Ph.D. University of New Mexico. Dr. Kiehl’s role: Primary graduate mentor and NRSA mentor; postdoc mentor; Dr. Kiehl’s laboratory."
+  ],
+  "author_initials": [
+   "J",
+   "M"
   ]
  },
  {
@@ -257,18 +261,6 @@
   ]
  },
  {
-  "id": "adyson-tarry",
-  "name": "Adyson Tarry",
-  "degree": "",
-  "role": "Research Assistant",
-  "section": "Research Staff",
-  "current": true,
-  "img": null,
-  "bio": [
-   "Research Assistant, Kiehl Lab."
-  ]
- },
- {
   "id": "anna-tenaglia",
   "name": "Anna Tenaglia",
   "degree": "",
@@ -296,8 +288,8 @@
   "id": "corey-allen",
   "name": "Corey Allen",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2020-2026",
-  "section": "Former Trainees and Mentees",
+  "role": "Postdoctoral fellow · 2020-2026",
+  "section": "Former Postdoctoral Fellows",
   "current": false,
   "img": null,
   "years": "2020-2026",
@@ -309,13 +301,13 @@
   "id": "nathaniel-anderson",
   "name": "Nathaniel Anderson",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2011-2026",
-  "section": "Former Trainees and Mentees",
+  "role": "NRSA postdoctoral fellow · 2011-2014; Assistant Professor · 2014-2026",
+  "section": "Former Postdoctoral Fellows",
   "current": false,
   "img": null,
   "years": "2011-2026",
   "bio": [
-   "Psychology, Baylor College. Dr. Kiehl’s role: Primary postdoctoral mentor."
+   "Psychology, Baylor College. NRSA postdoctoral fellow, 2011-2014, then Assistant Professor until 2026. Dr. Kiehl’s role: Primary postdoctoral mentor."
   ]
  },
  {
@@ -329,19 +321,6 @@
   "years": "2020-2022",
   "bio": [
    "Received B.A., University of Florida, 2019; Graduate student at UNM. Dr. Kiehl’s role: Primary mentor."
-  ]
- },
- {
-  "id": "sandra-wiley-de-navarro",
-  "name": "Sandra Wiley de Navarro",
-  "degree": "",
-  "role": "Former trainee · 2019-2021",
-  "section": "Former Trainees and Mentees",
-  "current": false,
-  "img": null,
-  "years": "2019-2021",
-  "bio": [
-   "Undergraduate student researcher at UNM. Dr. Kiehl’s role: Primary mentor."
   ]
  },
  {
@@ -400,8 +379,8 @@
   "id": "eyal-aharoni",
   "name": "Eyal Aharoni",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2012-2015",
-  "section": "Former Trainees and Mentees",
+  "role": "NRSA postdoctoral fellow · 2012-2015",
+  "section": "Former Postdoctoral Fellows",
   "current": false,
   "img": null,
   "years": "2012-2015",
@@ -413,8 +392,8 @@
   "id": "vaughn-steele",
   "name": "Vaughn Steele",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2011-2015",
-  "section": "Former Trainees and Mentees",
+  "role": "Postdoctoral fellow · 2011-2015",
+  "section": "Former Postdoctoral Fellows",
   "current": false,
   "img": null,
   "years": "2011-2015",
@@ -439,8 +418,8 @@
   "id": "simone-viljoen",
   "name": "Simone Viljoen",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2014-2015",
-  "section": "Former Trainees and Mentees",
+  "role": "Postdoctoral fellow · 2014-2015",
+  "section": "Former Postdoctoral Fellows",
   "current": false,
   "img": null,
   "years": "2014-2015",
@@ -452,8 +431,8 @@
   "id": "edward-bernat",
   "name": "Edward Bernat",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2010-2012",
-  "section": "Former Trainees and Mentees",
+  "role": "K-awardee · 2010-2012",
+  "section": "Former K-Awardees",
   "current": false,
   "img": null,
   "years": "2010-2012",
@@ -465,8 +444,8 @@
   "id": "gina-vincent",
   "name": "Gina Vincent",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2010-2014",
-  "section": "Former Trainees and Mentees",
+  "role": "K-awardee · 2010-2014",
+  "section": "Former K-Awardees",
   "current": false,
   "img": null,
   "years": "2010-2014",
@@ -491,8 +470,8 @@
   "id": "elsa-ermer",
   "name": "Elsa Ermer",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2008-2012",
-  "section": "Former Trainees and Mentees",
+  "role": "NRSA postdoctoral fellow · 2008-2012",
+  "section": "Former Postdoctoral Fellows",
   "current": false,
   "img": null,
   "years": "2008-2012",
@@ -517,8 +496,8 @@
   "id": "mathew-shane",
   "name": "Mathew Shane",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2006-2009",
-  "section": "Former Trainees and Mentees",
+  "role": "Postdoctoral fellow · 2006-2009",
+  "section": "Former Postdoctoral Fellows",
   "current": false,
   "img": null,
   "years": "2006-2009",
@@ -543,8 +522,8 @@
   "id": "michael-stevens",
   "name": "Michael Stevens",
   "degree": "Ph.D.",
-  "role": "Former trainee · 2002-2009",
-  "section": "Former Trainees and Mentees",
+  "role": "K-awardee · 2002-2009",
+  "section": "Former K-Awardees",
   "current": false,
   "img": null,
   "years": "2002-2009",

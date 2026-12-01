@@ -1,0 +1,425 @@
+{
+ "title": "Former Research Staff",
+ "intro": "Postdoctoral fellows, program managers, programmers and research assistants who have worked in the lab in Connecticut, Wisconsin and New Mexico. The number beside a name is how many papers that person has published with the lab; point to the name to see the most recent.",
+ "groups": [
+  {
+   "title": "Postdoctoral fellows",
+   "people": [
+    {
+     "name": "Jessica Carre",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Fadwa Cazala",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Xiadao Zhou",
+     "site": "New Mexico"
+    }
+   ]
+  },
+  {
+   "title": "Program managers",
+   "people": [
+    {
+     "name": "Paige Briggs",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Ebany Martinez-Finley",
+     "site": "New Mexico"
+    }
+   ]
+  },
+  {
+   "title": "Programmers",
+   "people": [
+    {
+     "name": "Prashanth Nyalakanti",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Sandeep Panta",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Subhadip Paul",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Vikram Rao",
+     "site": "New Mexico"
+    }
+   ]
+  },
+  {
+   "title": "Research assistants",
+   "people": [
+    {
+     "name": "Hanna Alley",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Olga Antonenko",
+     "site": "Connecticut and New Mexico"
+    },
+    {
+     "name": "Kevin Bache",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Mitchell Beard",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Emily Bell",
+     "site": "Connecticut and New Mexico"
+    },
+    {
+     "name": "Miranda Bliss",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Greg Book",
+     "site": "Connecticut"
+    },
+    {
+     "name": "Kimberly Brandhagen",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Allison Brown",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Dylan Buys",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Stacey Byard",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Amy Byrd",
+     "site": "Connecticut and New Mexico"
+    },
+    {
+     "name": "Brendan Caldwell",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Alek Chakroff",
+     "site": "Connecticut and New Mexico"
+    },
+    {
+     "name": "Alison Chmiel",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Gerard Clarke",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Amanda Cook",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Michelle Coyazo",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Daniel Crotwell",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Christopher Cushing",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Monika Dargis",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Mike Davenport",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Heather Dowdican",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Alex Eckhardt",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Leah Efferson",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Chloe Gehl",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Meghan Gonsalves",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Dani Greenfield",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Lauren Hay",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Michael Hipolito",
+     "site": "Connecticut"
+    },
+    {
+     "name": "Chloe Hughes",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Alisa Illescas",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Patrick Illescas",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Adwoa Imbeah",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Maya Irvin-Vitela",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Kari Irwin",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Arielle Jensen",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Justin Jobelius",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Rachel Kahn",
+     "site": "Connecticut and New Mexico"
+    },
+    {
+     "name": "Radha Karthik",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Kristin Kepler",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Nicole Kim",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Diana King",
+     "site": "Connecticut"
+    },
+    {
+     "name": "Jill Klotzman",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Kailey Knop",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Julia Kreger",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Elizabeth Krusemark",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Chris Lee",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Maggie Mannell",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Alex Mattern",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Cassidy McBee",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Sydney McElroy",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Eden Medway",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Abigail Meier",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Michael Miller",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Arielle Mitchell",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Erin Moderow",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Louis Monette",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Tamara Movsesova",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Ashley Nunez",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Carly Olson",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Mary Onorati",
+     "site": "Connecticut and New Mexico"
+    },
+    {
+     "name": "Kathy Pappas",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Rachel Rapier",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Justin Reber",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Brooke Reynolds",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Kristy Rikkonen",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Alex Rittel",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Aleija Rodriguez",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Breckyn Ryg",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Nanda Sankarasubramanian",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Tomas Segovia",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Carlie Servais",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Armani Shepherd",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Anna Sidz",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Miranda Sitney",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Kara Sniegowski",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Jenna Snowden",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Mykala Sobiek",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Adam Tant",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Adyson Tarry",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Qawi Telesford",
+     "site": "Connecticut and New Mexico"
+    },
+    {
+     "name": "Kate Tremba",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Michelle Tsonis",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Mollie Ulm",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Daniel Valenti",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Gaeli Weiss",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Angela Whicher",
+     "site": "Wisconsin"
+    },
+    {
+     "name": "Matt Widdows",
+     "site": "New Mexico"
+    },
+    {
+     "name": "Sandra Wiley de Navarro",
+     "site": "New Mexico"
+    }
+   ]
+  }
+ ],
+ "not_authors": [
+  "Michael Miller"
+ ]
+}
