@@ -85,7 +85,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "allen2026incarcerated",
@@ -4315,7 +4315,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "irvinvitela2021reduced",
@@ -4405,7 +4405,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "maurer2021dimensions",
@@ -4747,7 +4747,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "panta2021classifying",
@@ -5286,7 +5286,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "maurer2020youth",
@@ -7473,7 +7473,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "maurer2018investigating",
@@ -8214,7 +8214,7 @@
   "openalex_id": null,
   "abstract": "Age is one of the best predictors of antisocial behavior. Risk models of recidivism often combine chronological age with demographic, social and psychological features to aid in judicial decision-making. Here we use independent component analyses (ICA) and machine learning techniques to demonstrate the utility of using brain-based measures of cerebral aging to predict recidivism. First, we developed a brain-age model that predicts chronological age based on structural MRI data from incarcerated males (n = 1332). We then test the model's ability to predict recidivism in a new sample of offenders with longitudinal outcome data (n = 93). Consistent with hypotheses, inclusion of brain-age measures of the inferior frontal cortex and anterior-medial temporal lobes (i.e., amygdala) improved prediction models when compared with models using chronological age; and models that combined psychological, behavioral, and neuroimaging measures provided the most robust prediction of recidivism. These results verify the utility of brain measures in predicting future behavior, and suggest that brain-based data may more precisely account for important variation when compared with traditional proxy measures such as chronological age. This work also identifies new brain systems that contribute to recidivism which has clinical implications for treatment development.",
   "abstract_source": "pubmed",
-  "cited_by_count": 71,
+  "cited_by_count": 72,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/30013925/",
   "keywords": [
@@ -8259,7 +8259,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "miskovich2018abnormal",
@@ -8519,7 +8519,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "steele2017machine",
@@ -8856,7 +8856,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "korponay2017impulsive",
@@ -8947,7 +8947,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "thijssen2017functional",
@@ -9161,7 +9161,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a personality disorder characterized by callous lack of empathy, impulsive antisocial behavior, and criminal recidivism. Studies of brain structure and function in psychopathy have frequently identified abnormalities in the prefrontal cortex. However, findings have not yet converged to yield a clear relationship between specific subregions of prefrontal cortex and particular psychopathic traits. We performed a multimodal neuroimaging study of prefrontal cortex volume and functional connectivity in psychopathy, using a sample of adult male prison inmates (N = 124). We conducted volumetric analyses in prefrontal subregions, and subsequently assessed resting-state functional connectivity in areas where volume was related to psychopathy severity. We found that overall psychopathy severity and Factor 2 scores (which index the impulsive/antisocial traits of psychopathy) were associated with larger prefrontal subregion volumes, particularly in the medial orbitofrontal cortex and dorsolateral prefrontal cortex. Furthermore, Factor 2 scores were also positively correlated with functional connectivity between several areas of the prefrontal cortex. The results were not attributable to age, race, IQ, substance use history, or brain volume. Collectively, these findings provide evidence for co-localized increases in prefrontal cortex volume and intra-prefrontal functional connectivity in relation to impulsive/antisocial psychopathic traits.",
   "abstract_source": "pubmed",
-  "cited_by_count": 92,
+  "cited_by_count": 94,
   "oa_url": "https://academic.oup.com/scan/article-pdf/12/7/1169/27104823/nsx042.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28402565/",
   "keywords": [
@@ -9209,7 +9209,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "hosking2017disrupted",
@@ -9302,7 +9302,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "thijssen2017regular",
@@ -9558,7 +9558,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "reidy2017development",
@@ -10583,7 +10583,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "fede2016distinct",
@@ -10760,7 +10760,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "freeman2015posteromedial",
@@ -12420,7 +12420,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl2014psychopathy",
@@ -12482,7 +12482,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "anderson2014psychopathy",
@@ -13391,7 +13391,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "harenski2014neuroimaging",
@@ -13475,7 +13475,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "aharoni2014what",
@@ -13632,7 +13632,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "arbabshirani2013functional",
@@ -13941,7 +13941,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "anderson2013functional",
@@ -14060,7 +14060,7 @@
   "source": "cv-2026",
   "editors": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "ermer2013aberrant",
@@ -14963,7 +14963,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "aharoni2012can",
@@ -14997,7 +14997,7 @@
   "openalex_id": null,
   "abstract": "A prominent view of psychopathic moral reasoning suggests that psychopathic individuals cannot properly distinguish between moral wrongs and other types of wrongs. The present study evaluated this view by examining the extent to which 109 incarcerated offenders with varying degrees of psychopathy could distinguish between moral and conventional transgressions relative to each other and to nonincarcerated healthy controls. Using a modified version of the classic Moral/Conventional Transgressions task that uses a forced-choice format to minimize strategic responding, the present study found that total psychopathy score did not predict performance on the task. Task performance was explained by some individual subfacets of psychopathy and by other variables unrelated to psychopathy, such as IQ. The authors conclude that, contrary to earlier claims, insufficient data exist to infer that psychopathic individuals cannot know what is morally wrong.",
   "abstract_source": "pubmed",
-  "cited_by_count": 244,
+  "cited_by_count": 245,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21842959/",
   "keywords": [],
@@ -15037,7 +15037,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "edwards2012joint",
@@ -15335,7 +15335,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "ermer2012emotional",
@@ -15487,7 +15487,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "segall2012correspondence",
@@ -16131,7 +16131,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "allen2011baseline",
@@ -16579,7 +16579,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "schaichborg2011neural",
@@ -17081,7 +17081,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "motzkin2011reduced",
@@ -17760,7 +17760,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "brody2010white",
@@ -17907,7 +17907,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "sakoglu2010method",
@@ -18817,7 +18817,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "shane2008neural",
@@ -18932,7 +18932,7 @@
   "openalex_id": null,
   "abstract": "We utilized a discrete dynamic Bayesian network (dDBN) approach (Burge, J., Lane, T., Link, H., Qiu, S., Clark, V.P., 2007. Discrete dynamic Bayesian network analysis of fMRI data. Hum Brain Mapp.) to determine differences in brain regions between patients with schizophrenia and healthy controls on a measure of effective connectivity, termed the approximate conditional likelihood score (ACL) (Burge, J., Lane, T., 2005. Learning Class-Discriminative Dynamic Bayesian Networks. Proceedings of the International Conference on Machine Learning, Bonn, Germany, pp. 97-104.). The ACL score represents a class-discriminative measure of effective connectivity by measuring the relative likelihood of the correlation between brain regions in one group versus another. The algorithm is capable of finding non-linear relationships between brain regions because it uses discrete rather than continuous values and attempts to model temporal relationships with a first-order Markov and stationary assumption constraint (Papoulis, A., 1991. Probability, random variables, and stochastic processes. McGraw-Hill, New York.). Since Bayesian networks are overly sensitive to noisy data, we introduced an independent component analysis (ICA) filtering approach that attempted to reduce the noise found in fMRI data by unmixing the raw datasets into a set of independent spatial component maps. Components that represented noise were removed and the remaining components reconstructed into the dimensions of the original fMRI datasets. We applied the dDBN algorithm to a group of 35 patients with schizophrenia and 35 matched healthy controls using an ICA filtered and unfiltered approach. We determined that filtering the data significantly improved the magnitude of the ACL score. Patients showed the greatest ACL scores in several regions, most markedly the cerebellar vermis and hemispheres. Our findings suggest that schizophrenia patients exhibit weaker connectivity than healthy controls in multiple regions, including bilateral temporal, frontal, and cerebellar regions during an auditory paradigm.",
   "abstract_source": "pubmed",
-  "cited_by_count": 61,
+  "cited_by_count": 62,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18602482/",
   "keywords": [],
@@ -18970,7 +18970,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "calhoun2008modulation",
@@ -19554,7 +19554,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl2007without",
@@ -19609,7 +19609,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "shane2007psychopathy",
@@ -20103,7 +20103,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "stevens2007fmri",
@@ -20377,7 +20377,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "calhoun2006method",
@@ -20603,7 +20603,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "liddle2006abnormal",
@@ -20700,7 +20700,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a complex personality disorder that includes interpersonal and affective traits such as glibness, lack of empathy, guilt or remorse, shallow affect, and irresponsibility, and behavioral characteristics such as impulsivity, poor behavioral control, and promiscuity. Much is known about the assessment of psychopathy; however, relatively little is understood about the relevant brain disturbances. The present review integrates data from studies of behavioral and cognitive changes associated with focal brain lesions or insults and results from psychophysiology, cognitive psychology and cognitive and affective neuroscience in health and psychopathy. The review illustrates that the brain regions implicated in psychopathy include the orbital frontal cortex, insula, anterior and posterior cingulate, amygdala, parahippocampal gyrus, and anterior superior temporal gyrus. The relevant functional neuroanatomy of psychopathy thus includes limbic and paralimbic structures that may be collectively termed 'the paralimbic system'. The paralimbic system dysfunction model of psychopathy is discussed as it relates to the extant literature on psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 690,
+  "cited_by_count": 694,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16712954/",
   "keywords": [],
@@ -20738,7 +20738,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "calhoun2006method2",
@@ -20885,7 +20885,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "laurens2005supramodal",
@@ -20957,7 +20957,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "maltby2005dysfunctional",
@@ -21099,7 +21099,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "mendrek2005dysfunction",
@@ -21391,7 +21391,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl2005abnormal",
@@ -21469,7 +21469,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "stevens2005fmri",
@@ -21768,7 +21768,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "calhoun2004aberrant",
@@ -22057,7 +22057,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "laurens2003rostral",
@@ -22130,7 +22130,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "bolla2003orbitofrontal",
@@ -22520,7 +22520,7 @@
   "openalex_id": null,
   "abstract": "We report a random-effects analysis of an event-related fMRI study (n = 28) of cerebral activity during the reading of sentences that ended with a word that was either congruent or incongruent with the previous sentence context. Event-related potential studies have shown that this task elicits a late negativity peaking around 400 ms poststimulus (N400) that is larger for incongruent than for congruent sentence endings. A direct comparison of the activation for incongruent words versus that for congruent words revealed significantly greater activation for incongruent words than congruent words in bilateral inferior frontal and inferio-medial temporal cortex, left lateral frontal cortex, left posterior fusiform gyrus, bilateral motor cortex, and supplementary motor area. These results are consistent with data from intracranial electrical recording studies of the N400 electrical potential. The results are discussed as they relate to the localization of the cerebral sites underlying semantic processing in general and the localization of the scalp recorded N400 event-related potential in particular.",
   "abstract_source": "pubmed",
-  "cited_by_count": 107,
+  "cited_by_count": 108,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/12377158/",
   "keywords": [],
@@ -22548,7 +22548,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl2001event2",
@@ -22612,7 +22612,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl2001neural",
@@ -22677,7 +22677,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "liddle2001event",
@@ -22711,7 +22711,7 @@
   "openalex_id": null,
   "abstract": "Event-related functional magnetic resonance imaging (erfMRI) was employed to measure the hemodynamic response during a Go/No-go task in 16 healthy subjects. The task was designed so that Go and No-go events were equally probable, allowing an unbiased comparison of cerebral activity during these two types of trials. In accordance with prediction, anterior cingulate was active during both the Go and No-go trials, dorsolateral and ventrolateral prefrontal cortex was more active during the No-go trials, while primary motor cortex, supplementary motor area, pre-motor cortex and cerebellum were more active during Go trials. These findings are consistent with the hypothesis that the anterior cingulate cortex is principally engaged in making and monitoring of decisions, while dorsolateral and ventral lateral prefrontal sites play a specific role in response inhibition.",
   "abstract_source": "pubmed",
-  "cited_by_count": 680,
+  "cited_by_count": 681,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1097-0193%28200102%2912%3A2%3C100%3A%3AAID-HBM1007%3E3.0.CO%3B2-6?download=true",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/11169874/",
   "keywords": [],
@@ -22749,7 +22749,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl2001event",
@@ -22813,7 +22813,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "desjardins2001removal",
@@ -22987,7 +22987,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Psychopathy is a complex personality disorder of unknown etiology. Central to the disorder are anomalies or difficulties in affective processing. METHODS: Functional magnetic resonance imaging was used to elucidate the neurobiological correlates of these anomalies in criminal psychopaths during performance of an affective memory task. RESULTS: Compared with criminal nonpsychopaths and noncriminal control participants, criminal psychopaths showed significantly less affect-related activity in the amygdala/hippocampal formation, parahippocampal gyrus, ventral striatum, and in the anterior and posterior cingulate gyri. Psychopathic criminals also showed evidence of overactivation in the bilateral fronto-temporal cortex for processing affective stimuli. CONCLUSIONS: These data suggest that the affective abnormalities so often observed in psychopathic offenders may be linked to deficient or weakened input from limbic structures.",
   "abstract_source": "pubmed",
-  "cited_by_count": 910,
+  "cited_by_count": 914,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/11704074/",
   "keywords": [],
@@ -23022,7 +23022,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl2000error",
@@ -23054,7 +23054,7 @@
   "openalex_id": null,
   "abstract": "The anterior cingulate is believed to play a crucial role in the regulation of thought and action. Recent evidence suggests that the anterior cingulate may play a role in the detection of inappropriate responses. We used event-related functional magnetic resonance imaging techniques to examine the neural responses to appropriate (correct rejects and correct hits) and inappropriate (errors of commission) behavioral responses during a go/no-go task. Analyses of the inappropriate responses revealed extensive activation in the rostral anterior cingulate cortex and in the left lateral frontal cortex. These areas were not activated for correctly classified trials (correct rejects and correct hits). These data suggest that the rostral anterior cingulate and left lateral frontal cortex are integral components of the brain's error checking system.",
   "abstract_source": "pubmed",
-  "cited_by_count": 739,
+  "cited_by_count": 740,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/10731771/",
   "keywords": [],
@@ -23081,7 +23081,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl2000event",
@@ -23152,7 +23152,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl1999neural",
@@ -23229,7 +23229,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "kiehl1999reduced",
@@ -23298,7 +23298,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "szymanski1999killer",
@@ -23468,7 +23468,7 @@
   "openalex_id": null,
   "abstract": "We tested the hypothesis that psychopathy is associated with abnormal processing of semantic and affective verbal information. In Task 1, a lexical decision task, and in Task 2, a word identification task, participants responded faster to concrete than to abstract words. In Task 2, psychopaths made more errors identifying abstract words than concrete words. In Task 3, a word identification task, participants responded faster to positive than to negative words. In all three tasks, nonpsychopaths showed the expected event-related potential (ERP) differentiation between word stimuli, whereas psychopaths did not. In each task, the ERPs of the psychopaths included a large centrofrontal negative-going wave (N350); this wave was absent or very small in the nonpsychopaths. The interpretation and significance of these differences are discussed.",
   "abstract_source": "pubmed",
-  "cited_by_count": 237,
+  "cited_by_count": 236,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/10554590/",
   "keywords": [],
@@ -23497,7 +23497,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "forster1998functional",
@@ -23628,7 +23628,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  },
  {
   "id": "levenson1995assessing",
@@ -23660,7 +23660,7 @@
   "openalex_id": null,
   "abstract": "The present study examined antisocial dispositions in 487 university students. Primary and secondary psychopathy scales were developed to assess a protopsychopathic interpersonal philosophy. An antisocial action scale also was developed for purposes of validation. The primary, secondary, and antisocial action scales were correlated with each other and with boredom susceptibility and disinhibition but not with experience seeking and thrill and adventure seeking. Secondary psychopathy was associated with trait anxiety. Multiple regression analysis revealed that the strongest predictors of antisocial action were disinhibition, primary psychopathy, secondary psychopathy, and sex, whereas thrill and adventure seeking was a negative predictor. This argues against a singular behavioral inhibition system mediating both antisocial and risk-taking behavior. These findings are also consistent with the view that psychopathy is a continuous dimension.",
   "abstract_source": "pubmed",
-  "cited_by_count": 2204,
+  "cited_by_count": 2214,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/7861311/",
   "keywords": [],
@@ -23693,6 +23693,6 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-28"
+  "citations_refreshed": "2026-12-03"
  }
 ]
