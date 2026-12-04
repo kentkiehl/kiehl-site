@@ -272,6 +272,15 @@ def staff_pubs(papers, site):
     return len(out)
 
 
+def n_people():
+    """Lab members past and present: everyone on the People page, i.e. the cards in people.json plus the former research staff list."""
+    n = len(json.load(open(config.DATA / "people.json"))) if (config.DATA / "people.json").exists() else 0
+    al = config.DATA / "alumni_staff.json"
+    if al.exists():
+        n += sum(len(g["people"]) for g in json.load(open(al))["groups"])
+    return n
+
+
 def main():
     papers = json.load(open(config.PAPERS))
     papers.sort(key=lambda r: (-(r.get("year") or 0), r.get("date") or "", r["id"]))
@@ -294,7 +303,7 @@ def main():
     years = sorted({r["year"] for r in papers if r.get("year")})
     stats = {"updated": time.strftime("%Y-%m-%d"), "n": len(papers), "years": years, "y0": years[0] if years else None, "y1": years[-1] if years else None,
              "n_pdf": sum(1 for r in papers if pdf_link(r)), "n_tagged": sum(1 for r in papers if r.get("tags")), "n_cites": sum(r.get("cited_by_count") or 0 for r in papers),
-             "n_people": len(json.load(open(config.DATA / "people.json"))) if (config.DATA / "people.json").exists() else 0,
+             "n_people": n_people(),
              "n_candidates": len(json.load(open(config.CANDIDATES))) if config.CANDIDATES.exists() else 0}
     json.dump(stats, open(site / "stats.json", "w"), indent=1)
     # "New papers" pane on the news page: papers added in the last 180 days, plus candidates the daily search found (awaiting approval)
