@@ -280,7 +280,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "maurer2026source",
@@ -378,7 +378,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "anderson2025striatal",
@@ -509,7 +509,7 @@
   "openalex_id": null,
   "abstract": "The mortality rate among adolescents has been steadily increasing in recent years. Researchers have previously identified forms of externalizing psychopathology measured during adolescence associated with an increased risk for premature mortality, including attention-deficit/hyperactivity disorder (ADHD), substance use disorders (SUDs), oppositional defiant disorder (ODD), and conduct disorder (CD). The current study investigated whether additional personality traits (i.e., adolescent psychopathic traits, assessed via the Hare Psychopathy Checklist: Youth Version [PCL:YV]) were also associated with premature mortality risk among maximum-security incarcerated adolescents (N = 332). During a follow-up period ranging from 10 to 14 years, premature mortality was observed in n = 33 participants (9.94%), a mortality rate nearly ten times higher than population norms. We observed that adolescents scoring the highest on PCL:YV total scores exhibited significantly higher rates of premature mortality compared to adolescents scoring lower on PCL:YV total scores via Fisher's exact tests. Additionally, through univariate Cox proportional hazard regression analyses, PCL:YV total, Factor 2 (measuring lifestyle/behavioral and antisocial/developmental psychopathic traits), Facet 1 (measuring interpersonal psychopathic traits), and Facet 3 (measuring lifestyle/behavioral psychopathic traits) scores were associated with faster time to premature mortality. In supplemental analyses performed, we observed that adolescents meeting criteria for externalizing psychopathology (i.e., ADHD, SUDs, ODD, and CD) did not exhibit higher rates of premature mortality compared to control participants. The current study therefore identifies additional maladaptive personality traits to consider in relation to premature mortality risk (i.e., psychopathic traits) among a high-risk sample of incarcerated adolescents.",
   "abstract_source": "pubmed",
-  "cited_by_count": 9,
+  "cited_by_count": 10,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11759656/pdf/nihms-2020374.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/39207635/",
   "keywords": [
@@ -555,7 +555,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "millilo2025traumatic",
@@ -633,7 +633,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "bernard2025association",
@@ -813,7 +813,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "rodriguez2025machine",
@@ -903,7 +903,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "cazala2024childhood",
@@ -1131,7 +1131,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "cohen2024clarifying",
@@ -1575,7 +1575,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "ngo2024psychopathic",
@@ -1659,7 +1659,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "rodriguez2024relationship",
@@ -1750,7 +1750,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "greenfield2023emotional",
@@ -1939,7 +1939,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "deming2023examination",
@@ -2176,7 +2176,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "maurer2023machine",
@@ -2285,7 +2285,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "allen2023aberrant",
@@ -2916,7 +2916,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "yoder2022psychopathic",
@@ -3171,7 +3171,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "rodrik2022correlates",
@@ -3247,7 +3247,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "palumbo2022ankk1",
@@ -3340,7 +3340,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "maurer2022reduced",
@@ -3431,7 +3431,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "rodriguez2022quantitative",
@@ -3522,7 +3522,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "allen2022aberrant",
@@ -4494,7 +4494,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "edwards2021psychopathy2",
@@ -4667,7 +4667,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "klockner2021widespread",
@@ -4833,7 +4833,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "schneider2021prevalence",
@@ -5001,7 +5001,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "hare2020pcl",
@@ -5207,7 +5207,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "harenski2020source",
@@ -5370,7 +5370,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "anderson2020re",
@@ -5609,7 +5609,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "fernandes2020anomalous",
@@ -5919,7 +5919,7 @@
   "openalex_id": null,
   "abstract": "Homicide is a significant societal problem with economic costs in the billions of dollars annually and incalculable emotional impact on victims and society. Despite this high burden, we know very little about the neuroscience of individuals who commit homicide. Here we examine brain gray matter differences in incarcerated adult males who have committed homicide (n = 203) compared to other non-homicide offenders (n = 605; total n = 808). Homicide offenders' show reduced gray matter in brain areas critical for behavioral control and social cognition compared with subsets of other violent and non-violent offenders. This demonstrates, for the first time, that unique brain abnormalities may distinguish offenders who kill from other serious violent offenders and non-violent antisocial individuals.",
   "abstract_source": "pubmed",
-  "cited_by_count": 47,
+  "cited_by_count": 48,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/31278652/",
   "keywords": [
@@ -5963,7 +5963,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "edwards2019emotional",
@@ -6509,7 +6509,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "anderson2019affective",
@@ -7287,7 +7287,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "steele2018machine",
@@ -7560,7 +7560,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "simmonite2018testing",
@@ -8360,7 +8360,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "vincent2018callous",
@@ -9643,7 +9643,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "maurer2016dysfunctional",
@@ -9730,7 +9730,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "steele2016error",
@@ -9958,7 +9958,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "steele2016neuroimaging",
@@ -10153,7 +10153,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "rodman2016selective",
@@ -10241,7 +10241,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "fink2016brain",
@@ -11098,7 +11098,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is an early-appearing risk factor for severe and chronic violence. The violence largely attributable to psychopathy constitutes a substantial portion of the societal burden to the public health and criminal justice systems, and thus necessitates significant attention from prevention experts. Yet, despite a vast base of research in psychology and criminology, the public health approach to violence has generally neglected to consider this key variable. Fundamentally, the public health approach to violence prevention is focused on achieving change at the population level to provide the most benefit to the maximum number of people. Increasing attention to the individual-level factor of psychopathy in public health could improve our ability to reduce violence at the community and societal levels. We conclude that the research literature on psychopathy points to a pressing need for a broad-based public health approach with a focus on primary prevention. Further, we consider how measuring psychopathy in public health research may benefit violence prevention, and ultimately society, in general.",
   "abstract_source": "pubmed",
-  "cited_by_count": 155,
+  "cited_by_count": 158,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/29593448/",
   "keywords": [
@@ -11144,7 +11144,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "decety2015socioemotional",
@@ -11315,7 +11315,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "anderson2015psychopathy",
@@ -11854,7 +11854,7 @@
   "openalex_id": null,
   "abstract": "During the penalty phase of capital trials, defendants may introduce mitigating evidence that argues for a punishment \"less than death.\" In the past few years, a novel form of mitigating evidence-brain scans made possible by technological advances in neuroscience-has been proffered by defendants to support claims that brain abnormalities reduce their culpability. This exploratory study assessed the impact of neuroscience evidence on mock jurors' sentencing recommendations and impressions of a capital defendant. Using actual case facts, we manipulated diagnostic evidence presented by the defense (psychosis diagnosis; diagnosis and neuropsychological test results; or diagnosis, test results, and neuroimages) and future dangerousness evidence presented by the prosecution (low or high risk). Recommendations for death sentences were affected by the neuropsychological and neuroimaging evidence: defendants deemed at high risk for future dangerousness were less likely to be sentenced to death when jurors had this evidence than when they did not. Neuropsychological and neuroimaging evidence also had mitigating effects on impressions of the defendant. We describe study limitations and pose questions for further research.",
   "abstract_source": "pubmed",
-  "cited_by_count": 103,
+  "cited_by_count": 105,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22213023/",
   "keywords": [],
@@ -11887,7 +11887,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "clark2014reduced",
@@ -12063,7 +12063,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "steele2014brain",
@@ -12791,7 +12791,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "cope2014psychopathy",
@@ -12969,7 +12969,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "steele2014large",
@@ -13509,7 +13509,7 @@
   "openalex_id": null,
   "abstract": "",
   "abstract_source": null,
-  "cited_by_count": 68,
+  "cited_by_count": 69,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26379315/",
   "keywords": [],
@@ -13549,7 +13549,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "juarez2013intrinsic",
@@ -14257,7 +14257,7 @@
   "openalex_id": null,
   "abstract": "Identification of factors that predict recurrent antisocial behavior is integral to the social sciences, criminal justice procedures, and the effective treatment of high-risk individuals. Here we show that error-related brain activity elicited during performance of an inhibitory task prospectively predicted subsequent rearrest among adult offenders within 4 y of release (N = 96). The odds that an offender with relatively low anterior cingulate activity would be rearrested were approximately double that of an offender with high activity in this region, holding constant other observed risk factors. These results suggest a potential neurocognitive biomarker for persistent antisocial behavior.",
   "abstract_source": "pubmed",
-  "cited_by_count": 390,
+  "cited_by_count": 392,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23536303/",
   "keywords": [],
@@ -14296,7 +14296,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "decety2013brain",
@@ -15617,7 +15617,7 @@
   "openalex_id": null,
   "abstract": "In this paper, our goal is to (a) survey some of the legal contexts within which violence risk assessment already plays a prominent role, (b) explore whether developments in neuroscience could potentially be used to improve our ability to predict violence, and (c) discuss whether neuropredictive models of violence create any unique legal or moral problems above and beyond the well worn problems already associated with prediction more generally. In \"Violence Risk Assessment and the Law\", we briefly examine the role currently played by predictions of violence in three high stakes legal contexts: capital sentencing (\"Violence Risk Assessment and Capital Sentencing\"), civil commitment hearings (\"Violence Risk Assessment and Civil Commitment\"), and \"sexual predator\" statutes (\"Violence Risk Assessment and Sexual Predator Statutes\"). In \"Clinical vs. Actuarial Violence Risk Assessment\", we briefly examine the distinction between traditional clinical methods of predicting violence and more recently developed actuarial methods, exemplified by the Classification of Violence Risk (COVR) software created by John Monahan and colleagues as part of the MacArthur Study of Mental Disorder and Violence [1]. In \"The Neural Correlates of Psychopathy\", we explore what neuroscience currently tells us about the neural correlates of violence, using the recent neuroscientific research on psychopathy as our focus. We also discuss some recent advances in both data collection (\"Cutting-Edge Data Collection: Genetically Informed Neuroimaging\") and data analysis (\"Cutting-Edge Data Analysis: Pattern Classification\") that we believe will play an important role when it comes to future neuroscientific research on violence. In \"The Potential Promise of Neuroprediction\", we discuss whether neuroscience could potentially be used to improve our ability to predict future violence. Finally, in \"The Potential Perils of Neuroprediction\", we explore some potential evidentiary (\"Evidentiary Issues\"), constitutional (\"Constitutional Issues\"), and moral (\"Moral Issues\") issues that may arise in the context of the neuroprediction of violence.",
   "abstract_source": "pubmed",
-  "cited_by_count": 99,
+  "cited_by_count": 100,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/25083168/",
   "keywords": [
@@ -15664,7 +15664,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "baskinsommers2012characterizing",
@@ -15908,7 +15908,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "fink2012assessment",
@@ -17117,7 +17117,7 @@
   "openalex_id": null,
   "abstract": "Linking psychopathy to a specific brain abnormality could have significant clinical, legal, and scientific implications. Theories on the neurobiological basis of the disorder typically propose dysfunction in a circuit involving ventromedial prefrontal cortex (vmPFC). However, to date there is limited brain imaging data to directly test whether psychopathy may indeed be associated with any structural or functional abnormality within this brain area. In this study, we employ two complementary imaging techniques to assess the structural and functional connectivity of vmPFC in psychopathic and non-psychopathic criminals. Using diffusion tensor imaging, we show that psychopathy is associated with reduced structural integrity in the right uncinate fasciculus, the primary white matter connection between vmPFC and anterior temporal lobe. Using functional magnetic resonance imaging, we show that psychopathy is associated with reduced functional connectivity between vmPFC and amygdala as well as between vmPFC and medial parietal cortex. Together, these data converge to implicate diminished vmPFC connectivity as a characteristic neurobiological feature of psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 405,
+  "cited_by_count": 408,
   "oa_url": "https://www.jneurosci.org/content/jneuro/31/48/17348.full.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22131397/",
   "keywords": [],
@@ -17155,7 +17155,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "shoemaker2011practical",
@@ -17947,7 +17947,7 @@
   "openalex_id": null,
   "abstract": "OBJECTIVE: In this paper, we develop a dynamic functional network connectivity (FNC) analysis approach using correlations between windowed time-courses of different brain networks (components) estimated via spatial independent component analysis (sICA). We apply the developed method to fMRI data to evaluate it and to study task-modulation of functional connections. MATERIALS AND METHODS: We study the theoretical basis of the approach, perform a simulation analysis and apply it to fMRI data from schizophrenia patients (SP) and healthy controls (HC). Analyses on the fMRI data include: (a) group sICA to determine regions of significant task-related activity, (b) static and dynamic FNC analysis among these networks by using maximal lagged-correlation and time-frequency analysis, and (c) HC-SP group differences in functional network connections and in task-modulation of these connections. RESULTS: This new approach enables an assessment of task-modulation of connectivity and identifies meaningful inter-component linkages and differences between the two study groups during performance of an auditory oddball task (AOT). The static FNC results revealed that connectivities involving medial visual-frontal, medial temporal-medial visual, parietal-medial temporal, parietal-medial visual and medial temporal-anterior temporal were significantly greater in HC, whereas only the right lateral fronto-parietal (RLFP)-orbitofrontal connection was significantly greater in SP. The dynamic FNC revealed that task-modulation of motor-frontal, RLFP-medial temporal and posterior default mode (pDM)-parietal connections were significantly greater in SP, and task modulation of orbitofrontal-pDM and medial temporal-frontal connections were significantly greater in HC (all P < 0.05). CONCLUSION: The task-modulation of dynamic FNC provided findings and differences between the two groups that are consistent with the existing hypothesis that schizophrenia patients show less segregated motor, sensory, cognitive functions and less segregated default mode network activity when engaged with a task. Dynamic FNC, based on sICA, provided additional results which are different than, but complementary to, those of static FNC. For example, it revealed dynamic changes in default mode network connectivities with other regions which were significantly different in schizophrenia in terms of task-modulation, findings which were not possible to discover by static FNC.",
   "abstract_source": "pubmed",
-  "cited_by_count": 665,
+  "cited_by_count": 667,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/20162320/",
   "keywords": [],
@@ -17986,7 +17986,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "aikins2010sex",
@@ -18669,7 +18669,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "bates2009low",
@@ -19195,7 +19195,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "demirci2008review",
@@ -19313,7 +19313,7 @@
   "openalex_id": null,
   "abstract": "Disgust, an emotion related to avoiding harmful substances, has been linked to moral judgments in many behavioral studies. However, the fact that participants report feelings of disgust when thinking about feces and a heinous crime does not necessarily indicate that the same mechanisms mediate these reactions. Humans might instead have separate neural and physiological systems guiding aversive behaviors and judgments across different domains. The present interdisciplinary study used functional magnetic resonance imaging (n = 50) and behavioral assessment to investigate the biological homology of pathogen-related and moral disgust. We provide evidence that pathogen-related and sociomoral acts entrain many common as well as unique brain networks. We also investigated whether morality itself is composed of distinct neural and behavioral subdomains. We provide evidence that, despite their tendency to elicit similar ratings of moral wrongness, incestuous and nonsexual immoral acts entrain dramatically separate, while still overlapping, brain networks. These results (i) provide support for the view that the biological response of disgust is intimately tied to immorality, (ii) demonstrate that there are at least three separate domains of disgust, and (iii) suggest strongly that morality, like disgust, is not a unified psychological or neurological phenomenon.",
   "abstract_source": "pubmed",
-  "cited_by_count": 304,
+  "cited_by_count": 305,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18345982/",
   "keywords": [],
@@ -19351,7 +19351,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "harenski2008gender",
@@ -19772,7 +19772,7 @@
   "openalex_id": null,
   "abstract": "When assessed with performance measures, Emotional Intelligence (EI) correlates positively with the quality of social relationships. However, the bases of such correlations are not understood in terms of cognitive and neural information processing mechanisms. We investigated whether a performance measure of EI is related to reasoning about social situations (specifically social exchange reasoning) using versions of the Wason Card Selection Task. In an fMRI study (N=16), higher EI predicted hemodynamic responses during social reasoning in the left frontal polar and left anterior temporal brain regions, even when controlling for responses on a very closely matched task (precautionary reasoning). In a larger behavioral study (N=48), higher EI predicted faster social exchange reasoning, after controlling for precautionary reasoning. The results are the first to directly suggest that EI is mediated in part by mechanisms supporting social reasoning and validate a new approach to investigating EI in terms of more basic information processing mechanisms.",
   "abstract_source": "pubmed",
-  "cited_by_count": 149,
+  "cited_by_count": 150,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/17331743/",
   "keywords": [],
@@ -19806,7 +19806,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "garrity2007aberrant",
@@ -20527,7 +20527,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "johnson2006fmri",
@@ -20672,7 +20672,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "kiehl2006cognitive",
@@ -20997,7 +20997,7 @@
   "openalex_id": null,
   "abstract": "Converging evidence suggests that hyperactivity in frontal-striatal circuits and in action-monitoring processes characterizes obsessive-compulsive disorder (OCD). It remains unclear, however, just how these abnormalities in brain function translate into the cognitive, affective, and behavioral manifestations of OCD. One possibility is that exaggerated or false error signals generated by the anterior cingulate (ACC) underlie compulsive behaviors by triggering the feeling that things are \"not just right\" even when no actual error has been made. Since recurrent compulsive behavior typically follows correct completion of a behavioral task (e.g., hand washing), ACC hyperactivity should be observed during correctly completed, high-conflict trials as well as during error trials. Frontal-striatal regions would also be expected to be activated during both trial types, as these regions are robustly associated with OCD across multiple neuroimaging paradigms. To test this hypothesis, 14 OCD patients and 14 matched controls completed a speeded reaction time task during functional magnetic resonance imaging (fMRI). Only correctly rejected, high-conflict trials produced excessive activation in both action monitoring (rostral and caudal ACC, LPFC) and frontal striatal regions (lateral orbitofrontal cortex (OFC), caudate, and thalamus) among OCD patients when compared to healthy controls. Portions of the posterior cingulate were also hyperactive among OCD patients. These results suggest that correctly rejected, high-conflict trials that require response inhibition may provide a better model than error trials of compulsive behaviors in OCD.",
   "abstract_source": "pubmed",
-  "cited_by_count": 376,
+  "cited_by_count": 378,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15627591/",
   "keywords": [],
@@ -21031,7 +21031,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "laurens2005attention",
@@ -21171,7 +21171,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "calhoun2005semi",
@@ -21988,7 +21988,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "kiehl2003reproducibility",
@@ -22349,7 +22349,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "ngan2002no",
@@ -22414,7 +22414,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "bates2002error",
@@ -23434,7 +23434,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-29"
+  "citations_refreshed": "2026-12-04"
  },
  {
   "id": "kiehl1999semantic",
