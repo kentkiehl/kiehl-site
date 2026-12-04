@@ -140,6 +140,8 @@
   .explore .tile .ic { display: grid; place-items: center; font-size: 1.5rem; border-radius: 14px; }
   .hero-stage .hero-canvas-wrap { aspect-ratio: 1.3 / 1; max-width: 680px; }
   .hero-hint { text-align: center; font-size: .8rem; color: var(--muted); margin: .5rem 0 0; }
+  .hero-rent { text-align: center; font-size: .9rem; color: var(--ink-2); margin: .7rem auto 0; max-width: 46ch; padding: .6rem .9rem; background: var(--accent-soft); border-radius: var(--radius-sm); }
+  .hero-rent a { font-weight: 600; color: var(--accent-deep); white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
   .facts { grid-template-columns: repeat(2, 1fr); }
   @media (min-width: 760px) { .facts { grid-template-columns: repeat(4, 1fr); } }
   .facts dd small { display: block; font-family: var(--sans); font-size: .72rem; color: var(--muted); margin-top: .2rem; }
@@ -183,7 +185,8 @@
           <a class="tile glow rv rv-d2" href="contact.html"><div><div class="ic">✉</div><h3>Contact &amp; join</h3><p>Lectures and interviews, prospective students and postdocs, and how to support the research.</p></div><span class="go"><span>Get in touch </span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
           </div>
           <div class="hero-stage rv rv-d1"><div class="hero-canvas-wrap" role="img" aria-label="An interactive illustration: the lab's mobile MRI truck drives around a map of the United States and southern Canada, following the cursor. When it reaches a city, small brain scans pop out in bubbles. A killer whale in the Pacific and a beluga whale in the Atlantic link to the lab's whale research pages."><canvas id="hero-canvas"></canvas></div>
-            <p class="hero-hint">Drive the mobile MRI with your cursor. Stop at a city to collect scans, or head out to the orca in the Pacific or the beluga in the Atlantic.</p></div>
+            <p class="hero-hint">Drive the mobile MRI with your cursor. Stop at a city to collect scans, or head out to the orca in the Pacific or the beluga in the Atlantic.</p>
+            <p class="hero-rent">Interested in renting the mobile MRI for animal or human research, or for clinical MRI work? <a href="contact.html">Contact Dr. Kiehl →</a></p></div>
         </div>
       </div>
     </section>
@@ -287,7 +290,9 @@
   document.getElementById("f-papers").textContent = s.n.toLocaleString();
   document.getElementById("f-since").textContent = s.y0 || "";
   document.getElementById("f-people").textContent = s.n_people || "";
-  try { const cv = await CL.getJSON("data/cv.json"); const m = cv.metrics; document.getElementById("f-cites").innerHTML = CL.esc(m.citations) + `<small>${CL.esc(m.source)}, ${CL.esc(m.as_of)}</small>`; } catch (e) { /* optional */ }
+  // Citations: the Google Scholar row of data/sources.json (refreshed monthly), falling back to the figure in the CV
+  try { const src = await CL.getJSON("data/sources.json"), g = src.sources.find(r => r.id === "scholar"); document.getElementById("f-cites").innerHTML = CL.esc(g.citations.toLocaleString()) + `<small>${CL.esc(g.name)}, ${CL.esc(CL.fmtDate(g.retrieved))}</small>`; }
+  catch (e) { try { const cv = await CL.getJSON("data/cv.json"); const m = cv.metrics; document.getElementById("f-cites").innerHTML = CL.esc(m.citations) + `<small>${CL.esc(m.source)}, ${CL.esc(m.as_of)}</small>`; } catch (e2) { /* optional */ } }
   const recent = state.index.filter(r => r.kind === "article").sort((a, b) => ((b.y || 0) - (a.y || 0)) || (b.d || "").localeCompare(a.d || "") || (b.added || "").localeCompare(a.added || "")).slice(0, 3);
   document.getElementById("latest").innerHTML = recent.map(r => CL.paperCard(r)).join("");
   CL.bindStars(document.getElementById("latest"));
