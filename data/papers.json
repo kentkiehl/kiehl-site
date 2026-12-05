@@ -2748,7 +2748,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "cazala2022hormonal",
@@ -2998,7 +2998,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "cook2022psychopathy",
@@ -3566,7 +3566,7 @@
   "openalex_id": null,
   "abstract": "Previous work in incarcerated men suggests that individuals scoring high on psychopathy exhibit aberrant resting-state paralimbic functional network connectivity (FNC). However, it is unclear whether similar results extend to women scoring high on psychopathy. This study examined whether psychopathic traits [assessed via the Hare Psychopathy Checklist - Revised (PCL-R)] were associated with aberrant inter-network connectivity, intra-network connectivity (i.e., functional coherence within a network), and amplitude of fluctuations across limbic and surrounding paralimbic regions among incarcerated women (n = 297). Resting-state networks were identified by applying group Independent Component Analysis to resting-state fMRI scans. We tested the association of psychopathic traits (PCL-R Factor 1 measuring interpersonal/affective psychopathic traits and PCL-R Factor 2 assessing lifestyle/antisocial psychopathic traits) to the three FNC measures. PCL-R Factor 1 scores were associated with increased low-frequency fluctuations in executive control and attentional networks, decreased high-frequency fluctuations in executive control and visual networks, and decreased intra-network FNC in default mode network. PCL-R Factor 2 scores were associated with decreased high-frequency fluctuations and default mode networks, and both increased and decreased intra-network functional connectivity in visual networks. Similar to previous analyses in incarcerated men, our results suggest that psychopathic traits among incarcerated women are associated with aberrant intra-network amplitude fluctuations and connectivity across multiple networks including limbic and surrounding paralimbic regions.",
   "abstract_source": "pubmed",
-  "cited_by_count": 7,
+  "cited_by_count": 8,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnimg.2022.971201/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/37555166/",
   "keywords": [
@@ -3612,7 +3612,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-01"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "allen2022hemodynamic",
@@ -4153,7 +4153,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "yoder2021neural",
@@ -4238,7 +4238,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "kolla2021brain",
@@ -4918,7 +4918,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "reynolds2020relationship",
@@ -5779,7 +5779,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "deming2020psychopathy",
@@ -6196,7 +6196,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "anderson2019machine",
@@ -6356,7 +6356,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "dargis2019development",
@@ -6753,7 +6753,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "caldwell2019structural",
@@ -7200,7 +7200,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "maurer2019adolescent",
@@ -7332,7 +7332,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Successfully treating illicit drug use has become paramount, yet elusive. Devising specialized treatment interventions could increase positive outcomes, but it is necessary to identify risk factors of poor long-term outcomes to develop specialized, efficacious treatments. We investigated whether functional network connectivity (FNC) measures were predictive of substance abuse treatment completion using machine learning pattern classification of functional magnetic resonance imaging data. METHODS: Treatment-seeking stimulant- or heroin-dependent incarcerated participants (n = 139; 89 women) volunteered for a 12-week substance abuse treatment program. Participants performed a response inhibition Go/NoGo functional magnetic resonance imaging task prior to onset of the substance abuse treatment. We tested whether FNC related to the anterior cingulate cortex would be predictive of those who would or would not complete a 12-week substance abuse treatment program. RESULTS: Machine learning pattern classification models using FNC between networks incorporating the anterior cingulate cortex, striatum, and insula predicted which individuals would (sensitivity: 81.31%) or would not (specificity: 78.13%) complete substance abuse treatment. FNC analyses predicted treatment completion above and beyond other clinical assessment measures, including age, sex, IQ, years of substance use, psychopathy, anxiety and depressive symptomatology, and motivation for change. CONCLUSIONS: Aberrant neural network connections predicted substance abuse treatment outcomes, which could illuminate new targets for developing interventions designed to reduce or eliminate substance use while facilitating long-term outcomes. This work represents the first application of machine-learning models of FNC analyses of functional magnetic resonance imaging data to predict which substance abusers would or would not complete treatment.",
   "abstract_source": "pubmed",
-  "cited_by_count": 52,
+  "cited_by_count": 53,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/29529409/",
   "keywords": [
@@ -7381,7 +7381,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "harenski2018functional",
@@ -7631,7 +7631,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "deming2018psychopathic",
@@ -7990,7 +7990,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "eisenbarth2018structural",
@@ -8446,7 +8446,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "abe2018reduced",
@@ -8602,7 +8602,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "weywadt2017neural",
@@ -8675,7 +8675,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "vergara2017detection",
@@ -8713,7 +8713,7 @@
   "openalex_id": null,
   "abstract": "Traumatic brain injury (TBI) may adversely affect a person's thinking, memory, personality, and behavior. While mild TBI (mTBI) diagnosis is challenging, there is a risk for long-term psychiatric, neurologic, and psychosocial problems in some patients that motivates the search for new and better biomarkers. Recently, diffusion magnetic resonance imaging (dMRI) has shown promise in detecting mTBI, but its validity is still being investigated. Resting state functional network connectivity (rsFNC) is another approach that is emerging as a promising option for the diagnosis of mTBI. The present work investigated the use of rsFNC for mTBI detection compared with dMRI results on the same cohort. Fifty patients with mTBI (25 males) and age-sex matched healthy controls were recruited. Features from dMRI were obtained using all voxels, the enhanced Z-score microstructural assessment for pathology, and the distribution corrected Z-score. Features based on rsFNC were obtained through group independent component analysis and correlation between pairs of resting state networks. A linear support vector machine was used for classification and validated using leave-one-out cross validation. Classification achieved a maximum accuracy of 84.1% for rsFNC and 75.5% for dMRI and 74.5% for both combined. A t test analysis revealed significant increase in rsFNC between cerebellum versus sensorimotor networks and between left angular gyrus versus precuneus in subjects with mTBI. These outcomes suggest that inclusion of both common and unique information is important for classification of mTBI. Results also suggest that rsFNC can yield viable biomarkers that might outperform dMRI and points to connectivity to the cerebellum as an important region for the detection of mTBI.",
   "abstract_source": "pubmed",
-  "cited_by_count": 140,
+  "cited_by_count": 141,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/27676221/",
   "keywords": [
@@ -8758,7 +8758,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "harenski2017socio",
@@ -8979,7 +8979,7 @@
   "openalex_id": null,
   "abstract": "The present study examined the association between psychopathic traits and functional connectivity in 177 incarcerated male adolescents. We hypothesized that psychopathic symptoms would be associated with functional connectivity within networks encompassing limbic and paralimbic regions, such as the default mode (DMN), salience networks (SN), and executive control network (ECN). The present sample was drawn from the Southwest Advanced Neuroimaging Cohort, Youth sample, and from research at a youth detention facility in Wisconsin. All participants were scanned at maximum-security facilities. Psychopathic traits were assessed using Hare's Psychopathy Checklist-Youth Version. Resting-state networks were computed using group Independent Component Analysis. Associations between psychopathic traits and resting-state connectivity were assessed using Mancova analyses. PCL-YV Total score and Factor 1 score (interpersonal and affective traits) were associated with the power spectra of the DMN. Factor 1 score was associated with SN and ECN spatial maps. Factor 2 score (lifestyle and antisocial traits) was associated with spatial map of the ECN. Only the Factor 1 association with DMN power spectrum survived correction for multiple testing. Comparable to adult psychopathy, adolescent psychopathic traits were associated with networks implicated in self-referential thought, moral behavior, cognition, and saliency detection: functions previously reported to be disrupted in adult psychopaths.",
   "abstract_source": "pubmed",
-  "cited_by_count": 44,
+  "cited_by_count": 45,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28521281/",
   "keywords": [
@@ -9026,7 +9026,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "anderson2017differentiating",
@@ -9387,7 +9387,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "calhoun2017impact",
@@ -9805,7 +9805,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "gaudet2016can",
@@ -10054,7 +10054,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "panta2016tool",
@@ -11000,7 +11000,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "stratton2015neurobiology",
@@ -11060,7 +11060,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "reidy2015why",
@@ -11490,7 +11490,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "steele2015multimodal",
@@ -11577,7 +11577,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "yoder2015neural",
@@ -11652,7 +11652,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "walters2015limbic",
@@ -11682,7 +11682,7 @@
   "openalex_id": null,
   "abstract": "The purpose of this study was to determine whether scores on two temperament dimensions (fearlessness and disinhibition) correlated differentially with gray matter volumes in two limbic regions (amygdala and hippocampus). It was predicted that the fearlessness dimension would correlate with low gray matter volumes in the amygdala and the disinhibition dimension would correlate with low gray matter volumes in the hippocampus after controlling for age, IQ, regular substance use, and total brain volume. Participants were 191 male adolescents (age range=13-19 years) incarcerated in a maximum-security juvenile facility. Structural magnetic resonance imaging (MRI) analysis of the limbic and paralimbic regions of the brain was conducted. The temperament dimensions were estimated with items from the Psychopathy Checklist: Youth Version (PCL: YV: Forth et al., 2003). Analyses showed that the fearlessness dimension correlated negatively with gray matter volumes in the amygdala and the disinhibition dimension correlated negatively with gray matter volumes in the hippocampus but not vice versa. These findings provide preliminary support for the construct validity of the fearlessness and disinhibition temperament dimensions and offer confirmatory evidence for involvement of the amygdala and hippocampus in fear conditioning and behavioral inhibition, respectively.",
   "abstract_source": "pubmed",
-  "cited_by_count": 57,
+  "cited_by_count": 58,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26363777/",
   "keywords": [
@@ -11729,7 +11729,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "caldwell2015abnormal",
@@ -12165,7 +12165,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "castro2014multiple",
@@ -13058,7 +13058,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "cope2014paralimbic",
@@ -13801,7 +13801,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "yu2013disrupted",
@@ -13882,7 +13882,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "aharoni2013evading",
@@ -14457,7 +14457,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "schaichborg2013subcomponents",
@@ -14537,7 +14537,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "arbabshirani2013classification",
@@ -14879,7 +14879,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "larson2013interplay",
@@ -15575,7 +15575,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "nadelhoffer2012neuroprediction",
@@ -16225,7 +16225,7 @@
   "openalex_id": null,
   "abstract": "As the size of functional and structural MRI datasets expands, it becomes increasingly important to establish a baseline from which diagnostic relevance may be determined, a processing strategy that efficiently prepares data for analysis, and a statistical approach that identifies important effects in a manner that is both robust and reproducible. In this paper, we introduce a multivariate analytic approach that optimizes sensitivity and reduces unnecessary testing. We demonstrate the utility of this mega-analytic approach by identifying the effects of age and gender on the resting-state networks (RSNs) of 603 healthy adolescents and adults (mean age: 23.4 years, range: 12-71 years). Data were collected on the same scanner, preprocessed using an automated analysis pipeline based in SPM, and studied using group independent component analysis. RSNs were identified and evaluated in terms of three primary outcome measures: time course spectral power, spatial map intensity, and functional network connectivity. Results revealed robust effects of age on all three outcome measures, largely indicating decreases in network coherence and connectivity with increasing age. Gender effects were of smaller magnitude but suggested stronger intra-network connectivity in females and more inter-network connectivity in males, particularly with regard to sensorimotor networks. These findings, along with the analysis approach and statistical framework described here, provide a useful baseline for future investigations of brain networks in health and disease.",
   "abstract_source": "pubmed",
-  "cited_by_count": 1419,
+  "cited_by_count": 1420,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnsys.2011.00002/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21442040/",
   "keywords": [
@@ -16269,7 +16269,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-01"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "swanson2011lateral",
@@ -16346,7 +16346,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "claus2011neural",
@@ -16504,7 +16504,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "aharoni2011disparities",
@@ -16653,7 +16653,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "shannon2011premotor",
@@ -16705,7 +16705,7 @@
   "openalex_id": null,
   "abstract": "Teenagers are often impulsive. In some cases this is a phase of normal development; in other cases impulsivity contributes to criminal behavior. Using functional magnetic resonance imaging, we examined resting-state functional connectivity among brain systems and behavioral measures of impulsivity in 107 juveniles incarcerated in a high-security facility. In less-impulsive juveniles and normal controls, motor planning regions were correlated with brain networks associated with spatial attention and executive control. In more-impulsive juveniles, these same regions correlated with the default-mode network, a constellation of brain areas associated with spontaneous, unconstrained, self-referential cognition. The strength of these brain-behavior relationships was sufficient to predict impulsivity scores at the individual level. Our data suggest that increased functional connectivity of motor-planning regions with networks subserving unconstrained, self-referential cognition, rather than those subserving executive control, heightens the predisposition to impulsive behavior in juvenile offenders. To further explore the relationship between impulsivity and neural development, we studied functional connectivity in the same motor-planning regions in 95 typically developing individuals across a wide age span. The change in functional connectivity with age mirrored that of impulsivity: younger subjects tended to exhibit functional connectivity similar to the more-impulsive incarcerated juveniles, whereas older subjects exhibited a less-impulsive pattern. This observation suggests that impulsivity in the offender population is a consequence of a delay in typical development, rather than a distinct abnormality.",
   "abstract_source": "pubmed",
-  "cited_by_count": 151,
+  "cited_by_count": 152,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21709236/",
   "keywords": [],
@@ -16746,7 +16746,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "harenski2011emotion",
@@ -16909,7 +16909,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-01"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "yu2011altered",
@@ -16953,7 +16953,7 @@
   "openalex_id": null,
   "abstract": "Aberrant topological properties of small-world human brain networks in patients with schizophrenia (SZ) have been documented in previous neuroimaging studies. Aberrant functional network connectivity (FNC, temporal relationships among independent component time courses) has also been found in SZ by a previous resting state functional magnetic resonance imaging (fMRI) study. However, no study has yet determined if topological properties of FNC are also altered in SZ. In this study, small-world network metrics of FNC during the resting state were examined in both healthy controls (HCs) and SZ subjects. FMRI data were obtained from 19 HCs and 19 SZ. Brain images were decomposed into independent components (ICs) by group independent component analysis (ICA). FNC maps were constructed via a partial correlation analysis of ICA time courses. A set of undirected graphs were built by thresholding the FNC maps and the small-world network metrics of these maps were evaluated. Our results demonstrated significantly altered topological properties of FNC in SZ relative to controls. In addition, topological measures of many ICs involving frontal, parietal, occipital and cerebellar areas were altered in SZ relative to controls. Specifically, topological measures of whole network and specific components in SZ were correlated with scores on the negative symptom scale of the Positive and Negative Symptom Scale (PANSS). These findings suggest that aberrant architecture of small-world brain topology in SZ consists of ICA temporally coherent brain networks.",
   "abstract_source": "pubmed",
-  "cited_by_count": 156,
+  "cited_by_count": 158,
   "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0025423&type=printable",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21980454/",
   "keywords": [],
@@ -16991,7 +16991,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "khullar2011ica",
@@ -17209,7 +17209,7 @@
   "openalex_id": null,
   "abstract": "OBJECTIVE: We describe the systematic approach to incidental findings (IFs) used at the Mind Research Network (MRN) where all MRI scans receive neuroradiologist interpretation and participants are provided results. METHODS: From 2004 to 2011, 8,545 MRI scans were acquired by 45 researchers. As mandated by MRN's external institutional review board, all structural sequences were evaluated by a clinical neuroradiologist who generated a report that included recommendations for referral if indicated. Investigators received a copy of their participants' reports, which were also mailed to participants unless they specifically declined. To better understand the impact of the radiology review process, a financial analysis was completed in addition to a follow-up phone survey to characterize participant perceptions regarding receiving their MRI scan results. RESULTS: The radiologist identified IFs in 34% of the 4,447 participants. Of those with IFs (n = 1,518), the radiologist recommended urgent or immediate referral for 2.5% and routine referral for 17%. For 80.5%, no referral was recommended. Estimated annual cost for this approach including support for the neuroradiologist, medical director, and ancillary staff is approximately $60,000 or $24/scan. The results of the retrospective phone survey showed that 92% of participants appreciated receiving their MRI report, and the majority stated it increased their likelihood of volunteering for future studies. CONCLUSIONS: Addressing IFs in a cost-effective and consistent manner is possible by adopting a policy that provides neuroradiology interpretation and offers participant assistance with clinical follow-up when necessary. Our experience suggests that an ethical, institution-wide approach to IFs can be implemented with minimal investigator burden.",
   "abstract_source": "pubmed",
-  "cited_by_count": 48,
+  "cited_by_count": 49,
   "oa_url": "https://n.neurology.org/content/neurology/77/24/2123.full.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22131543/",
   "keywords": [],
@@ -17247,7 +17247,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "calhoun2011exploring",
@@ -17421,7 +17421,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "harenski2010reactive",
@@ -18056,7 +18056,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-01"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "calhoun2010aberrant",
@@ -18406,7 +18406,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Prior studies have suggested unique patterns of neural activity associated with compulsive hoarding. However, to date no studies have examined the process of making actual decisions about whether to keep or discard possessions in patients with hoarding symptoms. An increasing body of clinical data and experimental psychopathology research suggests that hoarding is associated with impaired decision making; therefore, it is important to understand the neural underpinnings of decision-making abnormalities in hoarding patients. METHOD: Twelve adult patients diagnosed with compulsive hoarding, 17% of whom also met criteria for obsessive-compulsive disorder (OCD), and 12 matched healthy controls underwent functional magnetic resonance imaging (fMRI) while making decisions about whether or not to discard personal paper items (e.g. junk mail) brought to the laboratory as well as control items that did not belong to them. Items were either saved or destroyed following each decision. RESULTS: When deciding about whether to keep or discard personal possessions, compulsive hoarding participants displayed excessive hemodynamic activity in lateral orbitofrontal cortex and parahippocampal gyrus. Among hoarding participants, decisions to keep personal possessions were associated with greater activity in superior temporal gyrus, middle temporal gyrus, medial frontal gyrus, anterior cingulate cortex, precentral gyrus, and cerebellum than were decisions to discard personal possessions. CONCLUSIONS: These results provide partial support for an emerging model of compulsive hoarding based on complications of the decision-making process. They also suggest that compulsive hoarding may be characterized by focal deficits in the processing of reward and changes in reward contingencies, particularly when these are perceived to be punishing.",
   "abstract_source": "pubmed",
-  "cited_by_count": 166,
+  "cited_by_count": 167,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18485263/",
   "keywords": [],
@@ -18440,7 +18440,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "stevens2009brain",
@@ -18514,7 +18514,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "shane2009double",
@@ -18590,7 +18590,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "liu2009genetic",
@@ -18891,7 +18891,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "kim2008hybrid",
@@ -19670,7 +19670,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "shane2007psychopathy2",
@@ -19731,7 +19731,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "reis2007emotional",
@@ -19956,7 +19956,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "stevens2007functional",
@@ -20030,7 +20030,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "hejnar2007interparticipant",
@@ -20170,7 +20170,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "stevens2006hemodynamics",
@@ -20245,7 +20245,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "calhoun2006neuronal",
@@ -21317,7 +21317,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "kiehl2005adaptive",
@@ -21536,7 +21536,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "bates2004state",
@@ -22916,7 +22916,7 @@
   "openalex_id": null,
   "abstract": "The detection of speech in an auditory stream is a requisite first step in processing spoken language. In this study, we used event-related fMRI to investigate the neural substrates mediating detection of speech compared with that of nonspeech auditory stimuli. Unlike previous studies addressing this issue, we contrasted speech with nonspeech analogues that were matched along key temporal and spectral dimensions. In an oddball detection task, listeners heard nonsense speech sounds, matched sine wave analogues (complex nonspeech), or single tones (simple nonspeech). Speech stimuli elicited significantly greater activation than both complex and simple nonspeech stimuli in classic receptive language areas, namely the middle temporal gyri bilaterally and in a locus lateralized to the left posterior superior temporal gyrus. In addition, speech activated a small cluster of the right inferior frontal gyrus. The activation of these areas in a simple detection task, which requires neither identification nor linguistic analysis, suggests they play a fundamental role in speech processing.",
   "abstract_source": "pubmed",
-  "cited_by_count": 286,
+  "cited_by_count": 287,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/11595101/",
   "keywords": [],
@@ -22949,7 +22949,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "kiehl2001limbic",
@@ -23336,7 +23336,7 @@
   "openalex_id": null,
   "abstract": "Killer whale (Orcinus orca) audiograms were measured using behavioral responses and auditory evoked potentials (AEPs) from two trained adult females. The mean auditory brainstem response (ABR) audiogram to tones between 1 and 100 kHz was 12 dB (re 1 mu Pa) less sensitive than behavioral audiograms from the same individuals (+/- 8 dB). The ABR and behavioral audiogram curves had shapes that were generally consistent and had the best threshold agreement (5 dB) in the most sensitive range 18-42 kHz, and the least (22 dB) at higher frequencies 60-100 kHz. The most sensitive frequency in the mean Orcinus audiogram was 20 kHz (36 dB), a frequency lower than many other odontocetes, but one that matches peak spectral energy reported for wild killer whale echolocation clicks. A previously reported audiogram of a male Orcinus had greatest sensitivity in this range (15 kHz, approximately 35 dB). Both whales reliably responded to 100-kHz tones (95 dB), and one whale to a 120-kHz tone, a variation from an earlier reported high-frequency limit of 32 kHz for a male Orcinus. Despite smaller amplitude ABRs than smaller delphinids, the results demonstrated that ABR audiometry can provide a useful suprathreshold estimate of hearing range in toothed whales.",
   "abstract_source": "pubmed",
-  "cited_by_count": 266,
+  "cited_by_count": 268,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/10462816/",
   "keywords": [],
@@ -23369,7 +23369,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-11-30"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "mcdonald1999event",
