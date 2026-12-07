@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "source": "OpenAlex",
  "work": "W4243098981",
  "dedication": {
@@ -104,8 +104,8 @@
   }
  ],
  "stats": {
-  "cited_by": 2210,
-  "citing_with_country": 2051,
+  "cited_by": 2221,
+  "citing_with_country": 2082,
   "n_countries": 75
  },
  "papers": [
@@ -116,7 +116,7 @@
    "journal": "Journal of Personality and Social Psychology",
    "vol": "68(1), 151–158",
    "doi": "10.1037/0022-3514.68.1.151",
-   "cites": 2210,
+   "cites": 2221,
    "note": "The original paper"
   },
   {
@@ -126,7 +126,7 @@
    "journal": "Personality and Individual Differences",
    "vol": "31(7), 1021–1038",
    "doi": "10.1016/s0191-8869(00)00178-1",
-   "cites": 358,
+   "cites": 362,
    "note": ""
   },
   {
@@ -136,7 +136,7 @@
    "journal": "Law and Human Behavior",
    "vol": "35(6), 440–451",
    "doi": "10.1007/s10979-010-9249-x",
-   "cites": 240,
+   "cites": 241,
    "note": ""
   },
   {
@@ -146,7 +146,7 @@
    "journal": "Assessment",
    "vol": "15(4), 450–463",
    "doi": "10.1177/1073191108316888",
-   "cites": 173,
+   "cites": 174,
    "note": ""
   },
   {
@@ -166,7 +166,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "90(5), 491–498",
    "doi": "10.1080/00223890802248828",
-   "cites": 120,
+   "cites": 122,
    "note": ""
   },
   {
@@ -176,7 +176,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "98(2), 155–168",
    "doi": "10.1080/00223891.2015.1068176",
-   "cites": 106,
+   "cites": 107,
    "note": ""
   },
   {
@@ -216,7 +216,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "96(4), 459–464",
    "doi": "10.1080/00223891.2013.865196",
-   "cites": 36,
+   "cites": 40,
    "note": ""
   }
  ],
@@ -381,27 +381,27 @@
   [
    "US",
    "United States",
-   783
+   797
   ],
   [
    "GB",
    "United Kingdom",
-   268
+   277
   ],
   [
    "CA",
    "Canada",
-   220
+   232
   ],
   [
    "AU",
    "Australia",
-   148
+   149
   ],
   [
    "NL",
    "Netherlands",
-   81
+   83
   ],
   [
    "DE",
@@ -411,7 +411,7 @@
   [
    "ES",
    "Spain",
-   71
+   74
   ],
   [
    "NZ",
@@ -431,22 +431,27 @@
   [
    "PT",
    "Portugal",
-   42
+   44
   ],
   [
    "IT",
    "Italy",
-   37
+   39
   ],
   [
    "BR",
    "Brazil",
-   34
+   35
   ],
   [
    "FR",
    "France",
-   32
+   34
+  ],
+  [
+   "TR",
+   "Turkey",
+   34
   ],
   [
    "BE",
@@ -459,11 +464,6 @@
    30
   ],
   [
-   "TR",
-   "Turkey",
-   27
-  ],
-  [
    "PL",
    "Poland",
    25
@@ -471,17 +471,22 @@
   [
    "NO",
    "Norway",
-   20
+   22
   ],
   [
    "RS",
    "Serbia",
-   20
+   21
   ],
   [
    "SE",
    "Sweden",
-   20
+   21
+  ],
+  [
+   "IL",
+   "Israel",
+   14
   ],
   [
    "IN",
@@ -491,11 +496,6 @@
   [
    "CH",
    "Switzerland",
-   13
-  ],
-  [
-   "IL",
-   "Israel",
    13
   ],
   [
@@ -521,7 +521,7 @@
   [
    "RO",
    "Romania",
-   10
+   11
   ],
   [
    "AR",
@@ -536,6 +536,11 @@
   [
    "ID",
    "Indonesia",
+   7
+  ],
+  [
+   "MX",
+   "Mexico",
    7
   ],
   [
@@ -564,11 +569,6 @@
    6
   ],
   [
-   "MX",
-   "Mexico",
-   6
-  ],
-  [
    "CO",
    "Colombia",
    5
@@ -579,6 +579,11 @@
    5
   ],
   [
+   "EG",
+   "Egypt",
+   5
+  ],
+  [
    "MY",
    "Malaysia",
    5
@@ -586,11 +591,6 @@
   [
    "AE",
    "United Arab Emirates",
-   4
-  ],
-  [
-   "EG",
-   "Egypt",
    4
   ],
   [
@@ -619,8 +619,18 @@
    3
   ],
   [
+   "MQ",
+   "Martinique",
+   3
+  ],
+  [
    "RU",
    "Russia",
+   3
+  ],
+  [
+   "SI",
+   "Slovenia",
    3
   ],
   [
@@ -689,18 +699,8 @@
    2
   ],
   [
-   "MQ",
-   "Martinique",
-   2
-  ],
-  [
    "SD",
    "Sudan",
-   2
-  ],
-  [
-   "SI",
-   "Slovenia",
    2
   ],
   [
@@ -785,7 +785,7 @@
   ],
   [
    "2003",
-   19
+   20
   ],
   [
    "2004",
@@ -805,7 +805,7 @@
   ],
   [
    "2008",
-   39
+   40
   ],
   [
    "2009",
@@ -813,23 +813,23 @@
   ],
   [
    "2010",
-   47
+   48
   ],
   [
    "2011",
-   71
+   72
   ],
   [
    "2012",
-   77
+   79
   ],
   [
    "2013",
-   87
+   88
   ],
   [
    "2014",
-   109
+   111
   ],
   [
    "2015",
@@ -837,23 +837,23 @@
   ],
   [
    "2016",
-   118
+   120
   ],
   [
    "2017",
-   121
+   123
   ],
   [
    "2018",
-   153
+   154
   ],
   [
    "2019",
-   142
+   143
   ],
   [
    "2020",
-   107
+   108
   ],
   [
    "2021",
@@ -861,23 +861,23 @@
   ],
   [
    "2022",
-   98
+   103
   ],
   [
    "2023",
-   117
+   120
   ],
   [
    "2024",
-   114
+   118
   ],
   [
    "2025",
-   99
+   98
   ],
   [
    "2026",
-   86
+   90
   ]
  ],
  "multilingual": {

@@ -1840,7 +1840,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "rodriquez2023automated",
@@ -2007,7 +2007,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "edwards2023psychopathy",
@@ -2095,7 +2095,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "maurer2023psychopathic",
@@ -2556,7 +2556,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "allen2023psychopathic",
@@ -3775,7 +3775,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "anderson2021clarifying",
@@ -4012,7 +4012,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "gullapalli2021quantifying",
@@ -4083,7 +4083,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "weaver2021criminal",
@@ -4579,7 +4579,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "montry2021phonological",
@@ -5104,7 +5104,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "olver2020reliability",
@@ -5518,7 +5518,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "rowlands2020cognitive",
@@ -5647,7 +5647,7 @@
   "openalex_id": null,
   "abstract": "Since the historical conception of psychopathy, researchers have been interested in understanding moral functioning among psychopathic individuals. The present study investigated the association between psychopathic traits and moral intuitions among incarcerated juvenile offenders (N = 178). Participants were assessed using the Psychopathy Checklist:Youth Version (Forth et al., 2003) and the Moral Foundations Questionnaire (Graham et al., 2011), which defines five core moral foundations: Harm/care, Fairness/reciprocity, Ingroup/loyalty, Authority/respect, and Purity/sanctity. As expected, psychopathy in juvenile offenders negatively predicted endorsement of all five foundations. This study is the first to demonstrate broad abnormalities in Haidt et al.'s moral foundations in a juvenile sample and can help explain delinquent behavior in juveniles with psychopathic traits. Implications for theories of psychopathy are discussed.",
   "abstract_source": "pubmed",
-  "cited_by_count": 8,
+  "cited_by_count": 9,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/32542060/",
   "keywords": [
@@ -5693,7 +5693,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "weaver2020sacrificing",
@@ -5872,7 +5872,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "sajousturner2020aberrant",
@@ -6035,7 +6035,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "crooks2019relationship",
@@ -6120,7 +6120,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "thomson2019physiological",
@@ -6441,7 +6441,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "aharoni2019mind",
@@ -6671,7 +6671,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "thomson2019which",
@@ -7037,7 +7037,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "edwards2019review",
@@ -7112,7 +7112,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "tillem2019psychopathy",
@@ -7716,7 +7716,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "espinoza2018aberrant",
@@ -7775,7 +7775,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a personality disorder characterized by antisocial behavior, lack of remorse and empathy, and impaired decision making. The disproportionate amount of crime committed by psychopaths has severe emotional and economic impacts on society. Here we examine the neural correlates associated with psychopathy to improve early assessment and perhaps inform treatments for this condition. Previous resting-state functional magnetic resonance imaging (fMRI) studies in psychopathy have primarily focused on regions of interest. This study examines whole-brain functional connectivity and its association to psychopathic traits. Psychopathy was hypothesized to be characterized by aberrant functional network connectivity (FNC) in several limbic/paralimbic networks. Group-independent component and regression analyses were applied to a data set of resting-state fMRI from 985 incarcerated adult males. We identified resting-state networks (RSNs), estimated FNC between RSNs, and tested their association to psychopathy factors and total summary scores (Factor 1, interpersonal/affective; Factor 2, lifestyle/antisocial). Factor 1 scores showed both increased and reduced functional connectivity between RSNs from seven brain domains (sensorimotor, cerebellar, visual, salience, default mode, executive control, and attentional). Consistent with hypotheses, RSNs from the paralimbic system-insula, anterior and posterior cingulate cortex, amygdala, orbital frontal cortex, and superior temporal gyrus-were related to Factor 1 scores. No significant FNC associations were found with Factor 2 and total PCL-R scores. In summary, results suggest that the affective and interpersonal symptoms of psychopathy (Factor 1) are associated with aberrant connectivity in multiple brain networks, including paralimbic regions.",
   "abstract_source": "pubmed",
-  "cited_by_count": 73,
+  "cited_by_count": 74,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.24028",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/29498761/",
   "keywords": [
@@ -7820,7 +7820,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "crooks2018relationship",
@@ -7909,7 +7909,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "vergara2018dynamic",
@@ -8074,7 +8074,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "anderson2018psychopathic",
@@ -8519,7 +8519,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "steele2017machine",
@@ -9869,7 +9869,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "maurer2016dysfunctional2",
@@ -10329,7 +10329,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "baskinsommers2016latent",
@@ -10504,7 +10504,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "krusemark2016endogenous",
@@ -10677,7 +10677,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "kahn2016emotional",
@@ -10841,7 +10841,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "bridwell2015relationship",
@@ -11230,7 +11230,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "philippi2015altered",
@@ -12310,7 +12310,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "gaudet2014neuroscience",
@@ -12368,7 +12368,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "kiehl2014psychopath",
@@ -12666,7 +12666,7 @@
   "openalex_id": null,
   "abstract": "Facial expressions play a critical role in social interactions by eliciting rapid responses in the observer. Failure to perceive and experience a normal range and depth of emotion seriously impact interpersonal communication and relationships. As has been demonstrated across a number of domains, abnormal emotion processing in individuals with psychopathy plays a key role in their lack of empathy. However, the neuroimaging literature is unclear as to whether deficits are specific to particular emotions such as fear and perhaps sadness. Moreover, findings are inconsistent across studies. In the current experiment, 80 incarcerated adult males scoring high, medium, and low on the Hare Psychopathy Checklist-Revised (PCL-R) underwent functional magnetic resonance imaging (fMRI) scanning while viewing dynamic facial expressions of fear, sadness, happiness, and pain. Participants who scored high on the PCL-R showed a reduction in neuro-hemodynamic response to all four categories of facial expressions in the face processing network (inferior occipital gyrus, fusiform gyrus, and superior temporal sulcus (STS)) as well as the extended network (inferior frontal gyrus and orbitofrontal cortex (OFC)), which supports a pervasive deficit across emotion domains. Unexpectedly, the response in dorsal insula to fear, sadness, and pain was greater in psychopaths than non-psychopaths. Importantly, the orbitofrontal cortex and ventromedial prefrontal cortex (vmPFC), regions critically implicated in affective and motivated behaviors, were significantly less active in individuals with psychopathy during the perception of all four emotional expressions.",
   "abstract_source": "pubmed",
-  "cited_by_count": 165,
+  "cited_by_count": 166,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24359488/",
   "keywords": [],
@@ -12705,7 +12705,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "motzkin2014neural",
@@ -12878,7 +12878,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "aharoni2014predictive",
@@ -13137,7 +13137,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "cope2014abnormal",
@@ -13225,7 +13225,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "bridwell2014patients",
@@ -13941,7 +13941,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "anderson2013functional",
@@ -14138,7 +14138,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "christodoulou2013quality",
@@ -14330,7 +14330,7 @@
   "openalex_id": null,
   "abstract": "IMPORTANCE: A marked lack of empathy is a hallmark characteristic of individuals with psychopathy. However, neural processes associated with empathic processing have not yet been directly examined in psychopathy, especially in response to the perception of other people in pain and distress. OBJECTIVE: To identify potential differences in patterns of neural activity in incarcerated individuals with psychopathy and incarcerated persons serving as controls during the perception of empathy-eliciting stimuli depicting other people experiencing pain. DESIGN: In a case-control study, brain activation patterns elicited by dynamic stimuli depicting individuals being harmed and facial expressions of pain were compared between incarcerated individuals with psychopathy and incarcerated controls. SETTING: Participants were scanned on the grounds of a correctional facility using the Mind Research Network's mobile 1.5-T magnetic resonance imaging system. PARTICIPANTS: Eighty incarcerated men were classified according to scores on the Hare Psychopathy Checklist-Revised (PCL-R) as high (27 men; PCL-R, ≥30), intermediate (28 men; PCL-R, 21-29), or low (25 men; PCL-R, ≤20) levels of psychopathy. MAIN OUTCOME MEASURE: Neurohemodynamic response to empathy-eliciting dynamic scenarios revealed by functional magnetic resonance imaging. RESULTS: Participants in the psychopathy group exhibited significantly less activation in the ventromedial prefrontal cortex, lateral orbitofrontal cortex, and periaqueductal gray relative to controls but showed greater activation in the insula, which was positively correlated with scores on both PCL-R factors 1 and 2. CONCLUSIONS AND RELEVANCE: In response to pain and distress cues expressed by others, individuals with psychopathy exhibit deficits in the ventromedial prefrontal cortex and orbitofrontal cortex regardless of stimulus type and display selective impairment in processing facial cues of distress in regions associated with cognitive mentalizing. A better understanding of the neural responses to empathy-eliciting stimuli in psychopathy is necessary to inform intervention programs.",
   "abstract_source": "pubmed",
-  "cited_by_count": 288,
+  "cited_by_count": 289,
   "oa_url": "https://jamanetwork.com/journals/jamapsychiatry/articlepdf/1681369/yoa130004_638_645.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23615636/",
   "keywords": [],
@@ -14370,7 +14370,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "steele2013large",
@@ -14712,7 +14712,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "decety2013fmri",
@@ -14796,7 +14796,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "yu2013state",
@@ -15037,7 +15037,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "edwards2012joint",
@@ -15111,7 +15111,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "ermer2012aberrant",
@@ -15149,7 +15149,7 @@
   "openalex_id": null,
   "abstract": "Psychopaths impose large costs on society, as they are frequently habitual, violent criminals. The pervasive nature of emotional and behavioral symptoms in psychopathy suggests that several associated brain regions may contribute to the disorder. Studies employing a variety of methods have converged on a set of brain regions in paralimbic cortex and limbic areas that appear to be dysfunctional in psychopathy. The present study further tests this hypothesis by investigating structural abnormalities using voxel-based morphometry in a sample of incarcerated men (N=296). Psychopathy was associated with decreased regional gray matter in several paralimbic and limbic areas, including bilateral parahippocampal, amygdala, and hippocampal regions, bilateral temporal pole, posterior cingulate cortex, and orbitofrontal cortex. The consistent identification of paralimbic cortex and limbic structures in psychopathy across diverse methodologies strengthens the interpretation that these regions are crucial for understanding neural dysfunction in psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 264,
+  "cited_by_count": 265,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22149911/",
   "keywords": [],
@@ -15188,7 +15188,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "anderson2012psychopath",
@@ -15411,7 +15411,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "harenski2012increased",
@@ -15832,7 +15832,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "ly2012cortical",
@@ -15985,7 +15985,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "cope2012examining",
@@ -16069,7 +16069,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "kiehl2011criminal",
@@ -16579,7 +16579,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "schaichborg2011neural",
@@ -16821,7 +16821,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "allen2011components",
@@ -17492,7 +17492,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "harenski2010functional",
@@ -17567,7 +17567,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "arja2010changes",
@@ -17708,7 +17708,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "kiehl2010can",
@@ -18202,7 +18202,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "harenski2010aberrant",
@@ -18239,7 +18239,7 @@
   "openalex_id": null,
   "abstract": "A defining characteristic of psychopathy is the willingness to intentionally commit moral transgressions against others without guilt or remorse. Despite this \"moral insensitivity,\" the behavioral and neural correlates of moral decision-making in psychopathy have not been well studied. To address this issue, the authors used functional magnetic resonance imaging (fMRI) to record hemodynamic activity in 72 incarcerated male adults, stratified into psychopathic (n = 16) and nonpsychopathic (n = 16) groups based on scores from the Hare Psychopathy Checklist-Revised (R. D. Hare, 2003), while they made decisions regarding the severity of moral violations of pictures that did or did not depict moral situations. Consistent with hypotheses, an analysis of brain activity during the evaluation of pictures depicting moral violations in psychopaths versus nonpsychopaths showed atypical activity in several regions involved in moral decision-making. This included reduced moral/nonmoral picture distinctions in the ventromedial prefrontal cortex and anterior temporal cortex in psychopaths relative to nonpsychopaths. In a separate analysis, the association between severity of moral violation ratings and brain activity across participants was compared in psychopaths versus nonpsychopaths. Results revealed a positive association between amygdala activity and severity ratings that was greater in nonpsychopaths than psychopaths, and a negative association between posterior temporal activity and severity ratings that was greater in psychopaths than nonpsychopaths. These results reveal potential neural underpinnings of moral insensitivity in psychopathy and are discussed with reference to neurobiological models of morality and psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 279,
+  "cited_by_count": 280,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21090881/",
   "keywords": [],
@@ -18279,7 +18279,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "cope2010hemispheric",
@@ -19111,7 +19111,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "meda2008fmri",
@@ -19279,7 +19279,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "schaichborg2008infection",
@@ -19387,7 +19387,7 @@
   "openalex_id": null,
   "abstract": "Researchers have proposed that females and males differ in the structure of their moral attitudes, such that females tend to adopt care-based moral evaluations and males tend to adopt justice-based moral evaluations. The existence of these gender differences remains a controversial issue, as behavioral studies have reported mixed findings. The current study investigated the neural correlates of moral sensitivity in females and males, to test the hypothesis that females would show increased activity in brain regions associated with care-based processing (posterior and anterior cingulate, anterior insula) relative to males when evaluating moral stimuli, and males would show increased activity in regions associated with justice-based processing (superior temporal sulcus) relative to females. Twenty-eight participants (14 females) were scanned using fMRI while viewing unpleasant pictures, half of which depicted moral violations, and rated each picture on the degree of moral violation that they judged to be present. As predicted, females showed a stronger modulatory relationship between posterior cingulate and insula activity during picture viewing and subsequent moral ratings relative to males. Males showed a stronger modulatory relationship between inferior parietal activity and moral ratings relative to females. These results are suggestive of gender differences in strategies utilized in moral appraisals.",
   "abstract_source": "pubmed",
-  "cited_by_count": 146,
+  "cited_by_count": 147,
   "oa_url": "https://academic.oup.com/scan/article-pdf/3/4/313/27105580/nsn026.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/19015084/",
   "keywords": [],
@@ -19426,7 +19426,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "calhoun2008temporal",
@@ -19847,7 +19847,7 @@
   "openalex_id": null,
   "abstract": "OBJECTIVE: The \"default mode\" has been defined as a baseline condition of brain function and is of interest because its component brain regions are believed to be abnormal in schizophrenia. It was hypothesized that the default mode network would show abnormal activation and connectivity in patients with schizophrenia. METHOD: Patients with schizophrenia (N=21) and healthy comparison subjects (N=22) performed an auditory oddball task during functional magnetic resonance imaging (fMRI). Independent component analysis was used to identify the default mode component. Differences in the spatial and temporal aspects of the default mode network were examined in patients versus comparison subjects. RESULTS: Healthy comparison subjects and patients had significant spatial differences in the default mode network, most notably in the frontal, anterior cingulate, and parahippocampal gyri. In addition, activity in patients in the medial frontal, temporal, and cingulate gyri correlated with severity of positive symptoms. The patients also showed significantly higher frequency fluctuations in the temporal evolution of the default mode. CONCLUSIONS: Schizophrenia is associated with altered temporal frequency and spatial location of the default mode network. The authors hypothesized that this network may be under- or overmodulated by key regions, including the anterior and posterior cingulate cortex. In addition, the altered temporal fluctuations in patients may result from a change in the connectivity of these regions with other brain networks.",
   "abstract_source": "pubmed",
-  "cited_by_count": 1225,
+  "cited_by_count": 1226,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/17329470/",
   "keywords": [],
@@ -19880,7 +19880,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "stevens2007functional2",
@@ -22880,7 +22880,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "vouloumanos2001detection",
@@ -23565,7 +23565,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-02"
+  "citations_refreshed": "2026-12-07"
  },
  {
   "id": "kiehl1995protocol",
