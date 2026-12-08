@@ -85,7 +85,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "allen2026incarcerated",
@@ -4315,7 +4315,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "irvinvitela2021reduced",
@@ -4405,7 +4405,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "maurer2021dimensions",
@@ -4747,7 +4747,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "panta2021classifying",
@@ -5286,7 +5286,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "maurer2020youth",
@@ -6509,7 +6509,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "anderson2019affective",
@@ -7473,7 +7473,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "maurer2018investigating",
@@ -8259,7 +8259,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "miskovich2018abnormal",
@@ -8856,7 +8856,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "korponay2017impulsive",
@@ -8947,7 +8947,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "thijssen2017functional",
@@ -9161,7 +9161,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a personality disorder characterized by callous lack of empathy, impulsive antisocial behavior, and criminal recidivism. Studies of brain structure and function in psychopathy have frequently identified abnormalities in the prefrontal cortex. However, findings have not yet converged to yield a clear relationship between specific subregions of prefrontal cortex and particular psychopathic traits. We performed a multimodal neuroimaging study of prefrontal cortex volume and functional connectivity in psychopathy, using a sample of adult male prison inmates (N = 124). We conducted volumetric analyses in prefrontal subregions, and subsequently assessed resting-state functional connectivity in areas where volume was related to psychopathy severity. We found that overall psychopathy severity and Factor 2 scores (which index the impulsive/antisocial traits of psychopathy) were associated with larger prefrontal subregion volumes, particularly in the medial orbitofrontal cortex and dorsolateral prefrontal cortex. Furthermore, Factor 2 scores were also positively correlated with functional connectivity between several areas of the prefrontal cortex. The results were not attributable to age, race, IQ, substance use history, or brain volume. Collectively, these findings provide evidence for co-localized increases in prefrontal cortex volume and intra-prefrontal functional connectivity in relation to impulsive/antisocial psychopathic traits.",
   "abstract_source": "pubmed",
-  "cited_by_count": 94,
+  "cited_by_count": 95,
   "oa_url": "https://academic.oup.com/scan/article-pdf/12/7/1169/27104823/nsx042.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28402565/",
   "keywords": [
@@ -9209,7 +9209,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "hosking2017disrupted",
@@ -9302,7 +9302,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "thijssen2017regular",
@@ -9558,7 +9558,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "reidy2017development",
@@ -10583,7 +10583,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "fede2016distinct",
@@ -10760,7 +10760,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "freeman2015posteromedial",
@@ -12420,7 +12420,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl2014psychopathy",
@@ -12482,7 +12482,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "anderson2014psychopathy",
@@ -12969,7 +12969,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "steele2014large",
@@ -13391,7 +13391,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "harenski2014neuroimaging",
@@ -13475,7 +13475,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "aharoni2014what",
@@ -13549,7 +13549,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "juarez2013intrinsic",
@@ -13632,7 +13632,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "arbabshirani2013functional",
@@ -14060,7 +14060,7 @@
   "source": "cv-2026",
   "editors": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "ermer2013aberrant",
@@ -14257,7 +14257,7 @@
   "openalex_id": null,
   "abstract": "Identification of factors that predict recurrent antisocial behavior is integral to the social sciences, criminal justice procedures, and the effective treatment of high-risk individuals. Here we show that error-related brain activity elicited during performance of an inhibitory task prospectively predicted subsequent rearrest among adult offenders within 4 y of release (N = 96). The odds that an offender with relatively low anterior cingulate activity would be rearrested were approximately double that of an offender with high activity in this region, holding constant other observed risk factors. These results suggest a potential neurocognitive biomarker for persistent antisocial behavior.",
   "abstract_source": "pubmed",
-  "cited_by_count": 392,
+  "cited_by_count": 394,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23536303/",
   "keywords": [],
@@ -14296,7 +14296,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "decety2013brain",
@@ -14963,7 +14963,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "aharoni2012can",
@@ -15335,7 +15335,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "ermer2012emotional",
@@ -15449,7 +15449,7 @@
   "openalex_id": null,
   "abstract": "CONTEXT: Sexual sadism is a psychiatric disorder in which sexual pleasure is derived from inflicting pain, suffering, or humiliation on others. While the psychological and forensic aspects of sexual sadism have been well characterized, little is known about the neurocognitive circuitry associated with the disorder. Sexual sadists show increased peripheral sexual arousal when observing other individuals in pain. The neural mechanisms underlying this unusual response are not well understood. We predicted that sadists relative to nonsadists would show increased responses in brain regions associated with sexual arousal (amygdala, hypothalamus, and ventral striatum) and affective pain processing (anterior cingulate and anterior insula) during pain observation. OBJECTIVE: To study the neural correlates of pain observation in sadists and nonsadists. DESIGN: Case-control cross-sectional study. Sadists and nonsadists viewed 50 social scenes, 25 that depicted a person in pain (eg, one person stabbing another person's hand with scissors) and 25 thematically matched no-pain pictures (eg, one person stabbing a table with scissors, with another person's hand nearby). Pain severity ratings (range, 0 [none] to 4 [severe]) were acquired following each picture presentation. SETTING: Sand Ridge Secure Treatment Center, Mauston, Wisconsin. PARTICIPANTS: Fifteen violent sexual offenders, including 8 sadists and 7 nonsadists (defined using the Severe Sexual Sadism Scale) who were matched for age, IQ, and education. MAIN OUTCOME MEASURES: Hemodynamic response revealed by functional magnetic resonance imaging and pain severity ratings. RESULTS: Sadists relative to nonsadists showed greater amygdala activation when viewing pain pictures. They also rated pain pictures higher on pain severity than nonsadists. Sadists but not nonsadists showed a positive correlation between pain severity ratings and activity in the anterior insula. CONCLUSION: These results provide neurobehavioral evidence of unusually heightened sensitivity to the pain of others in sadists.",
   "abstract_source": "pubmed",
-  "cited_by_count": 81,
+  "cited_by_count": 80,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22393220/",
   "keywords": [],
@@ -15487,7 +15487,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "segall2012correspondence",
@@ -16099,7 +16099,7 @@
   "openalex_id": null,
   "abstract": "The manuscript surveys the history of psychopathic personality, from its origins in psychiatric folklore to its modern assessment in the forensic arena. Individuals with psychopathic personality, or psychopaths, have a disproportionate impact on the criminal justice system. Psychopaths are twenty to twenty-five times more likely than non-psychopaths to be in prison, four to eight times more likely to violently recidivate compared to non-psychopaths, and are resistant to most forms of treatment. This article presents the most current clinical efforts and neuroscience research in the field of psychopathy. Given psychopathy's enormous impact on society in general and on the criminal justice system in particular, there are significant benefits to increasing awareness of the condition. This review also highlights a recent, compelling and cost-effective treatment program that has shown a significant reduction in violent recidivism in youth on a putative trajectory to psychopathic personality.",
   "abstract_source": "pubmed",
-  "cited_by_count": 370,
+  "cited_by_count": 371,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24944437/",
   "keywords": [],
@@ -16131,7 +16131,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "allen2011baseline",
@@ -17081,7 +17081,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "motzkin2011reduced",
@@ -17760,7 +17760,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "brody2010white",
@@ -17907,7 +17907,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "sakoglu2010method",
@@ -18817,7 +18817,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "shane2008neural",
@@ -18970,7 +18970,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "calhoun2008modulation",
@@ -19554,7 +19554,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl2007without",
@@ -19609,7 +19609,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "shane2007psychopathy",
@@ -20103,7 +20103,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "stevens2007fmri",
@@ -20377,7 +20377,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "calhoun2006method",
@@ -20569,7 +20569,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Previous neuroimaging studies of working memory (WM) in schizophrenia, typically focusing on dorsolateral prefrontal cortex, yield conflicting results, possibly because of varied choice of tasks and analysis techniques. We examined neural function changes at several WM loads to derive a more complete picture of WM dysfunction in schizophrenia. METHODS: We used a version of the Sternberg Item Recognition Paradigm to test WM function at five distinct loads. Eighteen schizophrenia patients and 18 matched healthy controls were scanned with functional magnetic resonance imaging at 3 Tesla. RESULTS: Patterns of both overactivation and underactivation in patients were observed depending on WM load. Patients' activation was generally less responsive to load changes than control subjects', and different patterns of between-group differences were observed for memory encoding and retrieval. In the specific case of successful retrieval, patients recruited additional neural circuits unused by control subjects. Behavioral effects were generally consistent with these imaging results. CONCLUSIONS: Differential findings of overactivation and underactivation may be attributable to patients' decreased ability to focus and allocate neural resources at task-appropriate levels. Additionally, differences between encoding and retrieval suggest that WM dysfunction may be manifested differently during the distinct phases of encoding, maintenance, and retrieval.",
   "abstract_source": "pubmed",
-  "cited_by_count": 145,
+  "cited_by_count": 146,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16503328/",
   "keywords": [],
@@ -20603,7 +20603,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "liddle2006abnormal",
@@ -20700,7 +20700,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a complex personality disorder that includes interpersonal and affective traits such as glibness, lack of empathy, guilt or remorse, shallow affect, and irresponsibility, and behavioral characteristics such as impulsivity, poor behavioral control, and promiscuity. Much is known about the assessment of psychopathy; however, relatively little is understood about the relevant brain disturbances. The present review integrates data from studies of behavioral and cognitive changes associated with focal brain lesions or insults and results from psychophysiology, cognitive psychology and cognitive and affective neuroscience in health and psychopathy. The review illustrates that the brain regions implicated in psychopathy include the orbital frontal cortex, insula, anterior and posterior cingulate, amygdala, parahippocampal gyrus, and anterior superior temporal gyrus. The relevant functional neuroanatomy of psychopathy thus includes limbic and paralimbic structures that may be collectively termed 'the paralimbic system'. The paralimbic system dysfunction model of psychopathy is discussed as it relates to the extant literature on psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 694,
+  "cited_by_count": 695,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16712954/",
   "keywords": [],
@@ -20738,7 +20738,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "calhoun2006method2",
@@ -20885,7 +20885,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "laurens2005supramodal",
@@ -20957,7 +20957,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "maltby2005dysfunctional",
@@ -21099,7 +21099,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "mendrek2005dysfunction",
@@ -21357,7 +21357,7 @@
   "openalex_id": null,
   "abstract": "Recent hemodynamic imaging studies have shown that processing of low probability task-relevant target stimuli (i.e., oddballs) and low probability task-irrelevant novel stimuli elicit widespread activity in diverse, spatially distributed cortical and subcortical systems. The nature of this distributed response supports the model that processing of salient and novel stimuli engages many brain regions regardless of whether said regions were necessary for task performance. However, these latter neuroimaging studies largely employed small sample sizes and fixed-effect analyses, limiting the characterization and inference of the results. The present study addressed these issues by collecting a large sample size (n = 100) and employed random effects statistical models. Analyses were also conducted to determine the inter-subject reliability of the hemodynamic response and the effects of gender and age on target detection and novelty processing. Group data demonstrated highly significant activation in all 34 specified regions of interest for target detection and all 24 specified regions of interest for processing of novel stimuli. Neither age nor gender systematically influenced the results. These data are discussed within the context of a model that proposes that the mammalian brain has evolved to adopt a strategy of engaging distributed neuronal systems when processing salient stimuli despite the low probability that many of these brain regions are required for successful task performance. This process may be termed 'adaptive reflexive processing.' The implications of these results for interpreting functional MRI studies are discussed.",
   "abstract_source": "pubmed",
-  "cited_by_count": 261,
+  "cited_by_count": 260,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15808990/",
   "keywords": [],
@@ -21391,7 +21391,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl2005abnormal",
@@ -21469,7 +21469,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "stevens2005fmri",
@@ -21733,7 +21733,7 @@
   "openalex_id": null,
   "abstract": "We tested the hypothesis that psychopathy is associated with abnormalities in semantic processing of linguistic information. Functional magnetic resonance imaging (fMRI) was used to elucidate and characterize the neural architecture underlying lexico-semantic processes in criminal psychopathic individuals and in a group of matched control participants. Participants performed a lexical decision task in which blocks of linguistic stimuli alternated with a resting baseline condition. In each lexical decision block, the stimuli were either concrete words and pseudowords or abstract words and pseudowords. Consistent with our hypothesis, psychopathic individuals, relative to controls, showed poorer behavioral performance for processing abstract words. Analysis of the fMRI data for both groups indicated that processing of word stimuli, compared with the resting baseline condition, was associated with neural activation in bilateral fusiform gyrus, anterior cingulate, left middle temporal gyrus, right posterior superior temporal gyrus, and left and right inferior frontal gyrus. Analyses confirmed our prediction that psychopathic individuals would fail to show the appropriate neural differentiation between abstract and concrete stimuli in the right anterior temporal gyrus and surrounding cortex. The results are consistent with other studies of semantic processing in psychopathy and support the theory that psychopathy is associated with right hemisphere abnormalities for processing conceptually abstract material.",
   "abstract_source": "pubmed",
-  "cited_by_count": 155,
+  "cited_by_count": 156,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/14972366/",
   "keywords": [],
@@ -21768,7 +21768,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "calhoun2004aberrant",
@@ -22057,7 +22057,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "laurens2003rostral",
@@ -22130,7 +22130,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "bolla2003orbitofrontal",
@@ -22520,7 +22520,7 @@
   "openalex_id": null,
   "abstract": "We report a random-effects analysis of an event-related fMRI study (n = 28) of cerebral activity during the reading of sentences that ended with a word that was either congruent or incongruent with the previous sentence context. Event-related potential studies have shown that this task elicits a late negativity peaking around 400 ms poststimulus (N400) that is larger for incongruent than for congruent sentence endings. A direct comparison of the activation for incongruent words versus that for congruent words revealed significantly greater activation for incongruent words than congruent words in bilateral inferior frontal and inferio-medial temporal cortex, left lateral frontal cortex, left posterior fusiform gyrus, bilateral motor cortex, and supplementary motor area. These results are consistent with data from intracranial electrical recording studies of the N400 electrical potential. The results are discussed as they relate to the localization of the cerebral sites underlying semantic processing in general and the localization of the scalp recorded N400 event-related potential in particular.",
   "abstract_source": "pubmed",
-  "cited_by_count": 108,
+  "cited_by_count": 109,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/12377158/",
   "keywords": [],
@@ -22548,7 +22548,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl2001event2",
@@ -22612,7 +22612,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl2001neural",
@@ -22677,7 +22677,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "liddle2001event",
@@ -22711,7 +22711,7 @@
   "openalex_id": null,
   "abstract": "Event-related functional magnetic resonance imaging (erfMRI) was employed to measure the hemodynamic response during a Go/No-go task in 16 healthy subjects. The task was designed so that Go and No-go events were equally probable, allowing an unbiased comparison of cerebral activity during these two types of trials. In accordance with prediction, anterior cingulate was active during both the Go and No-go trials, dorsolateral and ventrolateral prefrontal cortex was more active during the No-go trials, while primary motor cortex, supplementary motor area, pre-motor cortex and cerebellum were more active during Go trials. These findings are consistent with the hypothesis that the anterior cingulate cortex is principally engaged in making and monitoring of decisions, while dorsolateral and ventral lateral prefrontal sites play a specific role in response inhibition.",
   "abstract_source": "pubmed",
-  "cited_by_count": 681,
+  "cited_by_count": 682,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1097-0193%28200102%2912%3A2%3C100%3A%3AAID-HBM1007%3E3.0.CO%3B2-6?download=true",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/11169874/",
   "keywords": [],
@@ -22749,7 +22749,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl2001event",
@@ -22813,7 +22813,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "desjardins2001removal",
@@ -23022,7 +23022,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl2000error",
@@ -23081,7 +23081,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl2000event",
@@ -23152,7 +23152,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl1999neural",
@@ -23229,7 +23229,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "kiehl1999reduced",
@@ -23298,7 +23298,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "szymanski1999killer",
@@ -23497,7 +23497,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "forster1998functional",
@@ -23628,7 +23628,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  },
  {
   "id": "levenson1995assessing",
@@ -23660,7 +23660,7 @@
   "openalex_id": null,
   "abstract": "The present study examined antisocial dispositions in 487 university students. Primary and secondary psychopathy scales were developed to assess a protopsychopathic interpersonal philosophy. An antisocial action scale also was developed for purposes of validation. The primary, secondary, and antisocial action scales were correlated with each other and with boredom susceptibility and disinhibition but not with experience seeking and thrill and adventure seeking. Secondary psychopathy was associated with trait anxiety. Multiple regression analysis revealed that the strongest predictors of antisocial action were disinhibition, primary psychopathy, secondary psychopathy, and sex, whereas thrill and adventure seeking was a negative predictor. This argues against a singular behavioral inhibition system mediating both antisocial and risk-taking behavior. These findings are also consistent with the view that psychopathy is a continuous dimension.",
   "abstract_source": "pubmed",
-  "cited_by_count": 2214,
+  "cited_by_count": 2226,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/7861311/",
   "keywords": [],
@@ -23693,6 +23693,6 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-03"
+  "citations_refreshed": "2026-12-08"
  }
 ]
