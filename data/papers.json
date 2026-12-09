@@ -233,7 +233,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Reduced empathy is a hallmark of individuals with high (i.e., clinical) levels of psychopathy, who are overrepresented among incarcerated men. However, a comprehensive, well-powered mapping of cortical structure in relation to empathy and psychopathy is still lacking. METHODS: In 804 incarcerated adult men, we administered the Perspective Taking (IRI-PT) and Empathic Concern (IRI-EC) subscales of the Interpersonal Reactivity Index (IRI), the Psychopathy Checklist-Revised (PCL-R; with interpersonal/affective [F1] and lifestyle/antisocial [F2] factors), and T1-weighted magnetic resonance imaging to quantify cortical thickness (CT), surface area (SA), and structural-covariance gradients. RESULTS: PCL-R F1 was uniquely negatively related to IRI-EC, while PCL-R F2 was uniquely negatively related to IRI-PT. Cortical structure was not related to the IRI subscales. In contrast, CT was related to PCL-R F1 (mostly positively), SA was related to both PCL-R factors (only positively), and both cortical indices demonstrated out-of-sample predictive utility for PCL-R F1. Compared to men with low psychopathy, men with high psychopathy had uniquely lower IRI-EC scores and increased SA (but not CT); effect sizes across the cortex were largest in the paralimbic class and somatomotor network, while spatial overlap with meta-analytic task-based activations was highest for (social-)affective/sensory clusters. Finally, the total sample revealed anterior-posterior structural-covariance gradients; in men with high psychopathy, the gradient of CT (but not SA) was globally compressed. CONCLUSIONS: Men with high psychopathy had reduced empathic concern, increased SA, and a compressed macroscale organization of CT, indicating selective co-alterations in empathy and cortical structure. Future work should build on these novel insights in both the general and incarcerated populations to inform the treatment of psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 0,
+  "cited_by_count": 1,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/41909719/",
   "keywords": [
@@ -280,7 +280,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "maurer2026source",
@@ -378,7 +378,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "anderson2025striatal",
@@ -555,7 +555,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "millilo2025traumatic",
@@ -633,7 +633,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "bernard2025association",
@@ -813,7 +813,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "rodriguez2025machine",
@@ -903,7 +903,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "cazala2024childhood",
@@ -1131,7 +1131,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "cohen2024clarifying",
@@ -1575,7 +1575,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "ngo2024psychopathic",
@@ -1659,7 +1659,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "rodriguez2024relationship",
@@ -1750,7 +1750,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "greenfield2023emotional",
@@ -1939,7 +1939,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "deming2023examination",
@@ -2176,7 +2176,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "maurer2023machine",
@@ -2285,7 +2285,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "allen2023aberrant",
@@ -2870,7 +2870,7 @@
   "openalex_id": null,
   "abstract": "Previous studies with men suggest that certain psychopathic traits vary with age. Specifically, younger men score higher on psychopathic traits measuring impulsive-antisocial behavior, including impulsivity, irresponsibility, and criminal versatility, compared to older men. On the other hand, younger and older men score comparably on psychopathic traits reflecting core personality traits of interpersonal and affective dysfunction, including conning and manipulative behavior and a lack of empathy, guilt, and remorse. However, it is currently not known whether psychopathic traits similarly vary with age among women. This study examined whether psychopathy scores (assessed via the Hare Psychopathy Checklist - Revised [PCL-R]) varied with age among a sample of 501 incarcerated women ranging from 19 to 57 years of age. Consistent with previous studies performed with men, younger women scored higher on psychopathic traits measuring impulsive-antisocial behavior (i.e., PCL-R Factor 2, Facet 3, and Facet 4 scores) compared to older women. However, scores on PCL-R Factor 1, Facet 1, and Facet 2, assessing core personality traits, including interpersonal and affective dysfunction, were comparable across women in different age categories investigated. Results obtained in this preliminary study suggest the variation of PCL-R Factor 2 traits and the stability of PCL-R Factor 1 traits across the lifespan is invariant across gender.",
   "abstract_source": "pubmed",
-  "cited_by_count": 11,
+  "cited_by_count": 10,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/35221799/",
   "keywords": [
@@ -2916,7 +2916,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "yoder2022psychopathic",
@@ -3127,7 +3127,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a condition characterized by atypical emotions and socially maladaptive behavioral patterns. Among incarcerated people, psychopathy has been associated with higher rates of crimes, recidivism, and resistance to treatment. Many studies have indicated significant heritability of psychopathic traits, but little is known about the specific contribution of genes and their interaction with adverse experiences in life. Considering the primary role that serotonin plays in cognition and emotion, we investigated TPH2-rs4570625, 5-HTTLPR, MAOA-uVNTR, HTR1B-rs13212041 and HTR2A-rs6314 as risk factors for psychopathy in the largest sample of institutionalized individuals studied so far, consisting of 793 US White male incarcerated adults, and in a replication sample of 168 US White male incarcerated adolescents. In a subgroup of the adult sample, the interaction between genetics and parenting style, assessed by the Measure of Parental Style (MOPS) questionnaire, was also evaluated. The HTR1B-rs13212041-T/T genotype, as compared to HTR1B-rs13212041-C allele, predicted higher psychopathy scores in both the adult and the adolescent samples. The interaction between HTR1B-rs13212041-T/T genotype and paternal MOPS scores, investigated in a subgroup of the adult sample, was an even stronger predictor of higher levels of psychopathy than either the genetics or the environment taken individually. Overall, these data, obtained in two independent samples, shed new light on neurobiological correlates of psychopathy with promising implications both at a clinical and forensic level.",
   "abstract_source": "pubmed",
-  "cited_by_count": 15,
+  "cited_by_count": 14,
   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0306453022002025/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/35853382/",
   "keywords": [
@@ -3171,7 +3171,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "rodrik2022correlates",
@@ -3247,7 +3247,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "palumbo2022ankk1",
@@ -3340,7 +3340,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "maurer2022reduced",
@@ -3431,7 +3431,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "rodriguez2022quantitative",
@@ -3522,7 +3522,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "allen2022aberrant",
@@ -3612,7 +3612,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "allen2022hemodynamic",
@@ -4494,7 +4494,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "edwards2021psychopathy2",
@@ -4667,7 +4667,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "klockner2021widespread",
@@ -4833,7 +4833,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "schneider2021prevalence",
@@ -4956,7 +4956,7 @@
   "openalex_id": null,
   "abstract": "Individuals scoring high on psychopathic traits engage in various forms of risky behavior. However, the relationship between psychopathic traits and risky sexual behavior (RSB) is less understood, especially with participants recruited from incarcerated settings. Here, we investigated the relationship between RSB and psychopathic traits with n = 179 incarcerated adult male offenders who completed a self-report RSB questionnaire asking participants about their lifetime number of sexual partners and frequency of using a condom during sex. Psychopathic traits were assessed using the Hare Psychopathy Checklist - Revised (PCL-R). In independent-samples t-tests, participants scoring high on psychopathic traits (i.e., PCL-R total score ≥ 30) reported greater total number of sexual partners throughout their lifetime and were less likely to use a condom during sex compared to low-scorers (i.e., PCL-R total score ≤ 15). In multiple regression analyses, PCL-R total scores emerged as a significant predictor of reduced condom usage during sex, but covariate measures assessing general externalizing psychopathology, did not. Our results suggest that several public health concerns, including sexually transmitted infection transmittal and unwanted pregnancies, may arise due to individuals scoring higher on psychopathy engaging in risky sexual behavior to a greater extent compared to those scoring lower on psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 12,
+  "cited_by_count": 13,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634662/pdf/nihms-1547941.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/37946750/",
   "keywords": [
@@ -5001,7 +5001,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "hare2020pcl",
@@ -5174,7 +5174,7 @@
   "openalex_id": null,
   "abstract": "A group of 12 authors (GA) shared a statement of concern (SoC) warning against the use of the Hare Psychopathy Checklist-Revised (PCL-R; Hare, 1991, 2003) to assess risk for serious institutional violence in US capital sentencing cases (DeMatteo et al., 2020). Notably, the SoC was not confined to capital sentencing issues, but included institutional violence in general. Central to the arguments presented in the SoC was that the PCL-R has poor predictive validity for institutional violence and also inadequate field reliability. The GA also identified important issues about the fallibility and inappropriate use of any clinical/forensic assessments, questionable evaluator qualifications, and their effects on capital sentencing decisions. However, as a group of forensic academics, researchers, and clinicians, we are concerned that the PCL-R represents a psycholegal red herring, while the SoC did not address critical legislative, systemic, and evaluator/rating issues that affect all risk assessment tools. We contend that the SoC’s literature review was selective and that the resultant opinions about potential uses and misuses of the PCL-R were ultimately misleading. We focus our response on the evidence and conclusions proffered by the GA concerning the use of the PCL-R in capital and other cases. We provide new empirical findings regarding the PCL-R’s predictive validity and field reliability to further demonstrate its relevance for institutional violence risk assessment and management. We further demonstrate why the argument that group data cannot be relevant for single-case assessments is erroneous. Recommendations to support the ethical and appropriate use of the PCL-R for risk assessment are provided.",
   "abstract_source": null,
-  "cited_by_count": 77,
+  "cited_by_count": 73,
   "oa_url": null,
   "landing_url": null,
   "keywords": [],
@@ -5207,7 +5207,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "harenski2020source",
@@ -5370,7 +5370,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "anderson2020re",
@@ -5609,7 +5609,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "fernandes2020anomalous",
@@ -5963,7 +5963,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "edwards2019emotional",
@@ -7287,7 +7287,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "steele2018machine",
@@ -7560,7 +7560,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "simmonite2018testing",
@@ -8360,7 +8360,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "vincent2018callous",
@@ -9643,7 +9643,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "maurer2016dysfunctional",
@@ -9683,8 +9683,8 @@
   "openalex_id": null,
   "abstract": "Neurocognitive studies of psychopathy have predominantly focused on male samples. Studies have shown that female psychopaths exhibit similar affective deficits as their male counterparts, but results are less consistent across cognitive domains including response modulation. As such, there may be potential gender differences in error-related processing in psychopathic personality. Here we investigate response-locked event-related potential (ERP) components [the error-related negativity (ERN/Ne) related to early error-detection processes and the error-related positivity (Pe) involved in later post-error processing] in a sample of incarcerated adult female offenders (n = 121) who performed a response inhibition Go/NoGo task. Psychopathy was assessed using the Hare Psychopathy Checklist-Revised (PCL-R). The ERN/Ne and Pe were analyzed with classic windowed ERP components and principal component analysis (PCA). Consistent with previous research performed in psychopathic males, female psychopaths exhibited specific deficiencies in the neural correlates of post-error processing (as indexed by reduced Pe amplitude) but not in error monitoring (as indexed by intact ERN/Ne amplitude). Specifically, psychopathic traits reflecting interpersonal and affective dysfunction remained significant predictors of both time-domain and PCA measures reflecting reduced Pe mean amplitude. This is the first evidence to suggest that incarcerated female psychopaths exhibit similar dysfunctional post-error processing as male psychopaths.",
   "abstract_source": "pubmed",
-  "cited_by_count": 45,
-  "oa_url": null,
+  "cited_by_count": 46,
+  "oa_url": "https://academic.oup.com/scan/article-pdf/11/7/1059/27102791/nsv070.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26060326/",
   "keywords": [
    "error-related negativity",
@@ -9730,7 +9730,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "steele2016error",
@@ -9958,7 +9958,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "steele2016neuroimaging",
@@ -10153,7 +10153,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "rodman2016selective",
@@ -10241,7 +10241,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "fink2016brain",
@@ -11144,7 +11144,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "decety2015socioemotional",
@@ -11315,7 +11315,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "anderson2015psychopathy",
@@ -11854,7 +11854,7 @@
   "openalex_id": null,
   "abstract": "During the penalty phase of capital trials, defendants may introduce mitigating evidence that argues for a punishment \"less than death.\" In the past few years, a novel form of mitigating evidence-brain scans made possible by technological advances in neuroscience-has been proffered by defendants to support claims that brain abnormalities reduce their culpability. This exploratory study assessed the impact of neuroscience evidence on mock jurors' sentencing recommendations and impressions of a capital defendant. Using actual case facts, we manipulated diagnostic evidence presented by the defense (psychosis diagnosis; diagnosis and neuropsychological test results; or diagnosis, test results, and neuroimages) and future dangerousness evidence presented by the prosecution (low or high risk). Recommendations for death sentences were affected by the neuropsychological and neuroimaging evidence: defendants deemed at high risk for future dangerousness were less likely to be sentenced to death when jurors had this evidence than when they did not. Neuropsychological and neuroimaging evidence also had mitigating effects on impressions of the defendant. We describe study limitations and pose questions for further research.",
   "abstract_source": "pubmed",
-  "cited_by_count": 105,
+  "cited_by_count": 103,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22213023/",
   "keywords": [],
@@ -11887,7 +11887,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "clark2014reduced",
@@ -12017,7 +12017,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a personality disorder associated with callous and impulsive behavior and criminal recidivism. It has long been theorized that psychopaths have deficits in processing reward and punishment. Here, we use structural and functional magnetic resonance imaging to examine the neural correlates of reward and loss sensitivity in a group of criminal psychopaths. Forty-one adult male prison inmates (n = 18 psychopaths and n = 23 non-psychopaths) completed a functional magnetic resonance imaging task involving the gain or loss of money. Across the entire sample of participants, monetary gains elicited robust activation within the ventral striatum (VS). Although psychopaths and non-psychopaths did not significantly differ with respect to overall levels of VS response to reward vs loss, we observed significantly different correlations between VS responses and psychopathy severity within each group. Volumetric analyses of striatal subregions revealed a similar pattern of correlations, specifically for the right accumbens area within VS. In a separate sample of inmates (n = 93 psychopaths and n = 117 non-psychopaths) who completed a self-report measure of appetitive motivation, we again found that the correlation with psychopathy severity differed between groups. These convergent results offer novel insight into the neural substrates of reward and loss processing in psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 90,
+  "cited_by_count": 91,
   "oa_url": "https://academic.oup.com/scan/article-pdf/9/6/794/27108984/nst054.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23552079/",
   "keywords": [
@@ -12063,7 +12063,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "steele2014brain",
@@ -12791,7 +12791,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "cope2014psychopathy",
@@ -15617,7 +15617,7 @@
   "openalex_id": null,
   "abstract": "In this paper, our goal is to (a) survey some of the legal contexts within which violence risk assessment already plays a prominent role, (b) explore whether developments in neuroscience could potentially be used to improve our ability to predict violence, and (c) discuss whether neuropredictive models of violence create any unique legal or moral problems above and beyond the well worn problems already associated with prediction more generally. In \"Violence Risk Assessment and the Law\", we briefly examine the role currently played by predictions of violence in three high stakes legal contexts: capital sentencing (\"Violence Risk Assessment and Capital Sentencing\"), civil commitment hearings (\"Violence Risk Assessment and Civil Commitment\"), and \"sexual predator\" statutes (\"Violence Risk Assessment and Sexual Predator Statutes\"). In \"Clinical vs. Actuarial Violence Risk Assessment\", we briefly examine the distinction between traditional clinical methods of predicting violence and more recently developed actuarial methods, exemplified by the Classification of Violence Risk (COVR) software created by John Monahan and colleagues as part of the MacArthur Study of Mental Disorder and Violence [1]. In \"The Neural Correlates of Psychopathy\", we explore what neuroscience currently tells us about the neural correlates of violence, using the recent neuroscientific research on psychopathy as our focus. We also discuss some recent advances in both data collection (\"Cutting-Edge Data Collection: Genetically Informed Neuroimaging\") and data analysis (\"Cutting-Edge Data Analysis: Pattern Classification\") that we believe will play an important role when it comes to future neuroscientific research on violence. In \"The Potential Promise of Neuroprediction\", we discuss whether neuroscience could potentially be used to improve our ability to predict future violence. Finally, in \"The Potential Perils of Neuroprediction\", we explore some potential evidentiary (\"Evidentiary Issues\"), constitutional (\"Constitutional Issues\"), and moral (\"Moral Issues\") issues that may arise in the context of the neuroprediction of violence.",
   "abstract_source": "pubmed",
-  "cited_by_count": 100,
+  "cited_by_count": 99,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/25083168/",
   "keywords": [
@@ -15664,7 +15664,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "baskinsommers2012characterizing",
@@ -15870,7 +15870,7 @@
   "openalex_id": null,
   "abstract": "OBJECTIVE: Psychopathy is a personality disorder associated with severely antisocial behavior and a host of cognitive and affective deficits. The neuropathological basis of the disorder has not been clearly established. Cortical thickness is a sensitive measure of brain structure that has been used to identify neurobiological abnormalities in a number of psychiatric disorders. The authors assessed cortical thickness and corresponding functional connectivity in psychopathic prison inmates. METHOD: Using T1 MRI data, the authors computed cortical thickness maps in a sample of adult male prison inmates selected on the basis of psychopathy diagnosis (21 psychopathic inmates and 31 nonpsychopathic inmates). Using restingstate functional MRI data from a subset of these inmates (20 psychopathic inmates and 20 nonpsychopathic inmates), the authors then computed functional connectivity within networks exhibiting significant thinning among psychopaths. RESULTS: Relative to nonpsychopaths, psychopaths had significantly thinner cortex in a number of regions, including the left insula and dorsal anterior cingulate cortex, the left and right precentral gyri, the left and right anterior temporal cortices, and the right inferior frontal gyrus. These neurostructural differences were not due to differences in age, IQ, or substance use. Psychopaths also exhibited a corresponding reduction in functional connectivity between the left insula and the left dorsal anterior cingulate cortex. CONCLUSIONS: Psychopathy is associated with a distinct pattern of cortical thinning and reduced functional connectivity.",
   "abstract_source": "pubmed",
-  "cited_by_count": 171,
+  "cited_by_count": 172,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22581200/",
   "keywords": [],
@@ -15908,7 +15908,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "fink2012assessment",
@@ -16225,7 +16225,7 @@
   "openalex_id": null,
   "abstract": "As the size of functional and structural MRI datasets expands, it becomes increasingly important to establish a baseline from which diagnostic relevance may be determined, a processing strategy that efficiently prepares data for analysis, and a statistical approach that identifies important effects in a manner that is both robust and reproducible. In this paper, we introduce a multivariate analytic approach that optimizes sensitivity and reduces unnecessary testing. We demonstrate the utility of this mega-analytic approach by identifying the effects of age and gender on the resting-state networks (RSNs) of 603 healthy adolescents and adults (mean age: 23.4 years, range: 12-71 years). Data were collected on the same scanner, preprocessed using an automated analysis pipeline based in SPM, and studied using group independent component analysis. RSNs were identified and evaluated in terms of three primary outcome measures: time course spectral power, spatial map intensity, and functional network connectivity. Results revealed robust effects of age on all three outcome measures, largely indicating decreases in network coherence and connectivity with increasing age. Gender effects were of smaller magnitude but suggested stronger intra-network connectivity in females and more inter-network connectivity in males, particularly with regard to sensorimotor networks. These findings, along with the analysis approach and statistical framework described here, provide a useful baseline for future investigations of brain networks in health and disease.",
   "abstract_source": "pubmed",
-  "cited_by_count": 1420,
+  "cited_by_count": 1402,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnsys.2011.00002/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21442040/",
   "keywords": [
@@ -16269,7 +16269,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "swanson2011lateral",
@@ -16863,7 +16863,7 @@
   "openalex_id": null,
   "abstract": "The cognitive deficits associated with schizophrenia are commonly believed to arise from the abnormal temporal integration of information, however a quantitative approach to assess network coordination is lacking. Here, we propose to use cross-frequency modulation (cfM), the dependence of local high-frequency activity on the phase of widespread low-frequency oscillations, as an indicator of network coordination and functional integration. In an exploratory analysis based on pre-existing data, we measured cfM from multi-channel EEG recordings acquired while schizophrenia patients (n = 47) and healthy controls (n = 130) performed an auditory oddball task. Novel application of independent component analysis (ICA) to modulation data delineated components with specific spatial and spectral profiles, the weights of which showed covariation with diagnosis. Global cfM was significantly greater in healthy controls (F(1,175) = 9.25, P < 0.005), while modulation at fronto-temporal electrodes was greater in patients (F(1,175) = 17.5, P < 0.0001). We further found that the weights of schizophrenia-relevant components were associated with genetic polymorphisms at previously identified risk loci. Global cfM decreased with copies of 957C allele in the gene for the dopamine D2 receptor (r = -0.20, P < 0.01) across all subjects. Additionally, greater \"aberrant\" fronto-temporal modulation in schizophrenia patients was correlated with several polymorphisms in the gene for the α2-subunit of the GABA(A) receptor (GABRA2) as well as the total number of risk alleles in GABRA2 (r = 0.45, P < 0.01). Overall, our results indicate great promise for this approach in establishing patterns of cfM in health and disease and elucidating the roles of oscillatory interactions in functional connectivity.",
   "abstract_source": "pubmed",
-  "cited_by_count": 98,
+  "cited_by_count": 97,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnsys.2011.00059/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21808609/",
   "keywords": [
@@ -16909,7 +16909,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "yu2011altered",
@@ -17117,7 +17117,7 @@
   "openalex_id": null,
   "abstract": "Linking psychopathy to a specific brain abnormality could have significant clinical, legal, and scientific implications. Theories on the neurobiological basis of the disorder typically propose dysfunction in a circuit involving ventromedial prefrontal cortex (vmPFC). However, to date there is limited brain imaging data to directly test whether psychopathy may indeed be associated with any structural or functional abnormality within this brain area. In this study, we employ two complementary imaging techniques to assess the structural and functional connectivity of vmPFC in psychopathic and non-psychopathic criminals. Using diffusion tensor imaging, we show that psychopathy is associated with reduced structural integrity in the right uncinate fasciculus, the primary white matter connection between vmPFC and anterior temporal lobe. Using functional magnetic resonance imaging, we show that psychopathy is associated with reduced functional connectivity between vmPFC and amygdala as well as between vmPFC and medial parietal cortex. Together, these data converge to implicate diminished vmPFC connectivity as a characteristic neurobiological feature of psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 408,
+  "cited_by_count": 401,
   "oa_url": "https://www.jneurosci.org/content/jneuro/31/48/17348.full.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22131397/",
   "keywords": [],
@@ -17155,7 +17155,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "shoemaker2011practical",
@@ -17947,7 +17947,7 @@
   "openalex_id": null,
   "abstract": "OBJECTIVE: In this paper, we develop a dynamic functional network connectivity (FNC) analysis approach using correlations between windowed time-courses of different brain networks (components) estimated via spatial independent component analysis (sICA). We apply the developed method to fMRI data to evaluate it and to study task-modulation of functional connections. MATERIALS AND METHODS: We study the theoretical basis of the approach, perform a simulation analysis and apply it to fMRI data from schizophrenia patients (SP) and healthy controls (HC). Analyses on the fMRI data include: (a) group sICA to determine regions of significant task-related activity, (b) static and dynamic FNC analysis among these networks by using maximal lagged-correlation and time-frequency analysis, and (c) HC-SP group differences in functional network connections and in task-modulation of these connections. RESULTS: This new approach enables an assessment of task-modulation of connectivity and identifies meaningful inter-component linkages and differences between the two study groups during performance of an auditory oddball task (AOT). The static FNC results revealed that connectivities involving medial visual-frontal, medial temporal-medial visual, parietal-medial temporal, parietal-medial visual and medial temporal-anterior temporal were significantly greater in HC, whereas only the right lateral fronto-parietal (RLFP)-orbitofrontal connection was significantly greater in SP. The dynamic FNC revealed that task-modulation of motor-frontal, RLFP-medial temporal and posterior default mode (pDM)-parietal connections were significantly greater in SP, and task modulation of orbitofrontal-pDM and medial temporal-frontal connections were significantly greater in HC (all P < 0.05). CONCLUSION: The task-modulation of dynamic FNC provided findings and differences between the two groups that are consistent with the existing hypothesis that schizophrenia patients show less segregated motor, sensory, cognitive functions and less segregated default mode network activity when engaged with a task. Dynamic FNC, based on sICA, provided additional results which are different than, but complementary to, those of static FNC. For example, it revealed dynamic changes in default mode network connectivities with other regions which were significantly different in schizophrenia in terms of task-modulation, findings which were not possible to discover by static FNC.",
   "abstract_source": "pubmed",
-  "cited_by_count": 667,
+  "cited_by_count": 657,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/20162320/",
   "keywords": [],
@@ -17986,7 +17986,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "aikins2010sex",
@@ -18056,7 +18056,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "calhoun2010aberrant",
@@ -18669,7 +18669,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "bates2009low",
@@ -19155,7 +19155,7 @@
   "openalex_id": null,
   "abstract": "Identifying intermediate phenotypes of genetically complex psychiatric illnesses such as schizophrenia is important. First-degree relatives of persons with schizophrenia have increased genetic risk for the disorder and tend to show deficits on working memory (WM) tasks. An open question is the relationship between such behavioral endophenotypes and the corresponding brain activation patterns revealed during functional imaging. We measured task performance during a Sternberg WM task and used functional magnetic resonance imaging (fMRI) to assess whether 23 non-affected first-degree relatives showed altered performance and functional activation compared to 43 matched healthy controls. We predicted that a significant proportion of unaffected first-degree relatives would show either aberrant task performance and/or abnormal related fMRI blood oxygen level dependent (BOLD) patterns. While task performance in the relatives was not different than that of controls they were significantly slower in responding to probes., Schizophrenia relatives displayed reduced activation, most markedly in bilateral dorsolateral/ventrolateral (DLPFC/VLPFC) prefrontal and posterior parietal cortex when encoding stimuli and in bilateral DLPFC and parietal areas during response selection. Additionally, fMRI differences in both conditions were modulated by load, with a parametric increase in between-group differences with load in several key regions during encoding and an opposite effect during response selection.",
   "abstract_source": "pubmed",
-  "cited_by_count": 59,
+  "cited_by_count": 58,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18678469/",
   "keywords": [],
@@ -19195,7 +19195,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "demirci2008review",
@@ -19313,7 +19313,7 @@
   "openalex_id": null,
   "abstract": "Disgust, an emotion related to avoiding harmful substances, has been linked to moral judgments in many behavioral studies. However, the fact that participants report feelings of disgust when thinking about feces and a heinous crime does not necessarily indicate that the same mechanisms mediate these reactions. Humans might instead have separate neural and physiological systems guiding aversive behaviors and judgments across different domains. The present interdisciplinary study used functional magnetic resonance imaging (n = 50) and behavioral assessment to investigate the biological homology of pathogen-related and moral disgust. We provide evidence that pathogen-related and sociomoral acts entrain many common as well as unique brain networks. We also investigated whether morality itself is composed of distinct neural and behavioral subdomains. We provide evidence that, despite their tendency to elicit similar ratings of moral wrongness, incestuous and nonsexual immoral acts entrain dramatically separate, while still overlapping, brain networks. These results (i) provide support for the view that the biological response of disgust is intimately tied to immorality, (ii) demonstrate that there are at least three separate domains of disgust, and (iii) suggest strongly that morality, like disgust, is not a unified psychological or neurological phenomenon.",
   "abstract_source": "pubmed",
-  "cited_by_count": 305,
+  "cited_by_count": 300,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18345982/",
   "keywords": [],
@@ -19351,7 +19351,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "harenski2008gender",
@@ -19772,7 +19772,7 @@
   "openalex_id": null,
   "abstract": "When assessed with performance measures, Emotional Intelligence (EI) correlates positively with the quality of social relationships. However, the bases of such correlations are not understood in terms of cognitive and neural information processing mechanisms. We investigated whether a performance measure of EI is related to reasoning about social situations (specifically social exchange reasoning) using versions of the Wason Card Selection Task. In an fMRI study (N=16), higher EI predicted hemodynamic responses during social reasoning in the left frontal polar and left anterior temporal brain regions, even when controlling for responses on a very closely matched task (precautionary reasoning). In a larger behavioral study (N=48), higher EI predicted faster social exchange reasoning, after controlling for precautionary reasoning. The results are the first to directly suggest that EI is mediated in part by mechanisms supporting social reasoning and validate a new approach to investigating EI in terms of more basic information processing mechanisms.",
   "abstract_source": "pubmed",
-  "cited_by_count": 150,
+  "cited_by_count": 152,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/17331743/",
   "keywords": [],
@@ -19806,7 +19806,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "garrity2007aberrant",
@@ -20494,7 +20494,7 @@
   "openalex_id": null,
   "abstract": "The amygdala is implicated in emotional processing, and its rich subcortical connections have led to suggestions that processing of emotional stimuli occurs independently of attention. Using a novel attentional manipulation in conjunction with fMRI, we showed that emotion-related amygdala activity was modulated by attention, but that the degree of such modulation correlated with the personality variable harm avoidance, associated with trait anxiety. Participants ignored emotional distractors while searching through a rapid stream of pictures for a target, about which they were provided either specific or nonspecific descriptive information (e.g., \"look for a building\" versus \"look for a landscape or building\"). Thus, they employed either a specific or a nonspecific attentional set in order to find the target and ignore distractors. In response to irrelevant emotional distractors, low harm-avoidant participants had relatively little emotion-related amygdala activity regardless of whether they maintained a specific or nonspecific attentional set. High harm-avoidant participants, however, showed strong emotion-related amygdala activity when maintaining a nonspecific attentional set and lower amygdala activity when maintaining a specific attentional set. This decrease was accompanied by increased activation of the rostral anterior cingulate cortex (ACC), which is often linked with the resolution of affective interference. In addition to demonstrating individual differences in attentional modulation of the amygdala, these results may indicate that the rostral ACC is sensitive to the increased effort that high harm-avoidant individuals must recruit in order to modulate amygdala responsivity.",
   "abstract_source": "pubmed",
-  "cited_by_count": 159,
+  "cited_by_count": 157,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16492400/",
   "keywords": [],
@@ -20527,7 +20527,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "johnson2006fmri",
@@ -20672,7 +20672,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "kiehl2006cognitive",
@@ -20997,7 +20997,7 @@
   "openalex_id": null,
   "abstract": "Converging evidence suggests that hyperactivity in frontal-striatal circuits and in action-monitoring processes characterizes obsessive-compulsive disorder (OCD). It remains unclear, however, just how these abnormalities in brain function translate into the cognitive, affective, and behavioral manifestations of OCD. One possibility is that exaggerated or false error signals generated by the anterior cingulate (ACC) underlie compulsive behaviors by triggering the feeling that things are \"not just right\" even when no actual error has been made. Since recurrent compulsive behavior typically follows correct completion of a behavioral task (e.g., hand washing), ACC hyperactivity should be observed during correctly completed, high-conflict trials as well as during error trials. Frontal-striatal regions would also be expected to be activated during both trial types, as these regions are robustly associated with OCD across multiple neuroimaging paradigms. To test this hypothesis, 14 OCD patients and 14 matched controls completed a speeded reaction time task during functional magnetic resonance imaging (fMRI). Only correctly rejected, high-conflict trials produced excessive activation in both action monitoring (rostral and caudal ACC, LPFC) and frontal striatal regions (lateral orbitofrontal cortex (OFC), caudate, and thalamus) among OCD patients when compared to healthy controls. Portions of the posterior cingulate were also hyperactive among OCD patients. These results suggest that correctly rejected, high-conflict trials that require response inhibition may provide a better model than error trials of compulsive behaviors in OCD.",
   "abstract_source": "pubmed",
-  "cited_by_count": 378,
+  "cited_by_count": 379,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15627591/",
   "keywords": [],
@@ -21031,7 +21031,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "laurens2005attention",
@@ -21171,7 +21171,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "calhoun2005semi",
@@ -21988,7 +21988,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "kiehl2003reproducibility",
@@ -22349,7 +22349,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "ngan2002no",
@@ -22414,7 +22414,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "bates2002error",
@@ -23434,7 +23434,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-09"
  },
  {
   "id": "kiehl1999semantic",
