@@ -42,7 +42,7 @@
   "abstract": "Sexual sadism is an extreme, pathological manifestation of sadistic traits. While the psychological and forensic characteristics of sexual sadism have been extensively studied, the underlying neurocircuitry is far from being understood. In this study, n = 232 incarcerated men completed structural MRI scans, n = 116 of whom had been convicted of sexual offenses. Sexual offenders were assessed for the presence and severity of sadism using the Sexual Sadism Scale (SeSaS). Multivariate (source-based morphometry (SBM)) and univariate (voxel-based morphometry (VBM)) techniques were used to identify neural networks and individual regions in which gray matter volume was related to sexual sadism. Both SBM and VBM revealed associations between SeSaS scores and posterior temporal regions, including the temporoparietal junction (TPJ) and fusiform gyrus, two regions critical for social cognition and processing high-order visual information, respectively. Men with high SeSaS scores indicative of sexual sadism had enlarged gray matter volume in these regions, relative to both men with low SeSaS scores and men who had not committed sexual offenses. One of the temporal regions (right tTPJ) overlapped closely with the rTPJ region previously implicated in a functional MRI study of pain processing in sexual sadism. Overall, the results provide multi-modal evidence of the relevance of temporal cortical networks to sexual sadism.",
   "abstract_source": "pubmed",
   "cited_by_count": 2,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857611/pdf/nihms-2132201.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/41418453/",
   "keywords": [
    "MRI",
@@ -85,7 +85,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "allen2026incarcerated",
@@ -3612,7 +3612,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-09"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "allen2022hemodynamic",
@@ -4276,7 +4276,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: While psychosis is a risk factor for violence, the majority of individuals who perpetrate aggression do not present psychotic symptoms. Pathological aggressive behavior is associated with brain gray matter differences, which, in turn, has shown a relationship with increased psychopathic traits. However, no study, to our knowledge, has ever investigated gray matter differences in forensic psychiatric patients with psychosis compared with incarcerated individuals without psychosis matched on levels of psychopathic traits. Here, we employed source-based morphometry (SBM) to investigate gray matter differences in these two populations. METHODS: We scanned 137 participants comprising two offender subgroups: 69, non-psychotic incarcerated offenders and 68, psychotic, forensic psychiatric patients. Groups showed no difference in age, race, ethnicity, handedness, and Hare Psychopathy Checklist-Revised scores. Source-based morphometry was utilized to identify spatially distinct sets of brain regions where gray matter volumes covaried between groups. SBM is a data-driven, multivariate technique that uses independent components analysis to categorize groups of voxels that display similar variance patterns (e.g., components) that are compared across groups. RESULTS: SBM identified four components that differed between groups. These findings indicated greater loading weights in the superior, transverse, and middle temporal gyrus and anterior cingulate in the non-psychotic versus psychotic group; greater loading weights in the basal ganglia in the psychotic versus non-psychotic group; greater loading weights in the frontal pole, precuneus, and visual cortex among psychotic versus non-psychotic offenders; and greater loading weights in the thalamus and parahippocampal gyrus in psychotic versus non-psychotic groups. CONCLUSIONS: Two different offender groups that perpetrate violence and show comparable levels of psychopathic traits evidenced different gray matter volumes. We suggest that future studies of violent offenders with psychosis take psychopathic traits into account to refine neural phenotypes.",
   "abstract_source": "pubmed",
-  "cited_by_count": 14,
+  "cited_by_count": 13,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/34215145/",
   "keywords": [],
@@ -4315,7 +4315,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "irvinvitela2021reduced",
@@ -4405,7 +4405,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "maurer2021dimensions",
@@ -4705,7 +4705,7 @@
   "openalex_id": null,
   "abstract": "AIM: To further investigate the neuroanatomical correlates of child sexual offending and disentangle them from the neural correlates of pedophilia, using a multivariate analytical approach in order to minimize loss of statistical power. METHODS: This study presents structural MRI data on gray matter in an incarcerated, male population of 22 pedophilic and 21 non-pedophilic child sexual offenders, and 20 violent non-sexual offender controls, based on a multivariate whole-brain approach using source-based morphometry. RESULTS: We identify a network of several neuroanatomical regions exhibiting interrelated reduced gray matter in both child sexual offender groups relative to controls, comprising extensive clusters in the bilateral cerebellum and frontal lobe, as well as smaller clusters in the bilateral parietal, temporal, and occipital lobes, the bilateral basal ganglia, the medial cingulate and the hippocampus. CONCLUSION: Our results speak to the interpretation that there are inter- and possibly connectivity-related brain structural abnormalities in child sexual offenders that are not (only) pertaining to pedophilia per se. Interpretations and limitations of the present data are discussed and recommendations for future works are given.",
   "abstract_source": "pubmed",
-  "cited_by_count": 13,
+  "cited_by_count": 12,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/pcn.13292",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/34346537/",
   "keywords": [
@@ -4747,7 +4747,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "panta2021classifying",
@@ -5286,7 +5286,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "maurer2020youth",
@@ -7473,7 +7473,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "maurer2018investigating",
@@ -8259,7 +8259,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "miskovich2018abnormal",
@@ -8856,7 +8856,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "korponay2017impulsive",
@@ -8900,7 +8900,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Psychopathy is a mental health disorder characterized by callous and impulsive antisocial behavior, and is associated with a high incidence of violent crime, substance abuse, and recidivism. Recent studies suggest that the striatum may be a key component of the neurobiological basis for the disorder, though structural findings have been mixed and functional connectivity of the striatum in psychopathy has yet to be fully examined. METHODS: We performed a multimodal neuroimaging study of striatum volume and functional connectivity in psychopathy, using a large sample of adult male prison inmates (N=124). We conducted volumetric analyses in striatal subnuclei, and subsequently assessed resting-state functional connectivity in areas where volume was related to psychopathy severity. RESULTS: Total PCL-R and Factor 2 scores (which index the impulsive/antisocial traits of psychopathy) were associated with larger striatal subnuclei volumes and increased volume in focal areas throughout the striatum, particularly in the nucleus accumbens and putamen bilaterally. Furthermore, at many of the striatal areas where volume was positively associated with Factor 2 scores, psychopathy severity was also associated with abnormal functional connectivity with other brain regions, including dorsolateral prefrontal cortex, ventral midbrain and other areas of the striatum. The results were not attributable to age, race, IQ, substance use history, or intracranial volume. CONCLUSION: These findings associate the impulsive/antisocial dimension of psychopathy with enlarged striatal subnuclei and aberrant functional connectivity between the striatum and other brain regions. Furthermore, the co-localization of volumetric and functional connectivity findings suggests that these neural abnormalities may be pathophysiologically linked.",
   "abstract_source": "pubmed",
-  "cited_by_count": 63,
+  "cited_by_count": 59,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28367514/",
   "keywords": [
@@ -8947,7 +8947,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "thijssen2017functional",
@@ -9161,7 +9161,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a personality disorder characterized by callous lack of empathy, impulsive antisocial behavior, and criminal recidivism. Studies of brain structure and function in psychopathy have frequently identified abnormalities in the prefrontal cortex. However, findings have not yet converged to yield a clear relationship between specific subregions of prefrontal cortex and particular psychopathic traits. We performed a multimodal neuroimaging study of prefrontal cortex volume and functional connectivity in psychopathy, using a sample of adult male prison inmates (N = 124). We conducted volumetric analyses in prefrontal subregions, and subsequently assessed resting-state functional connectivity in areas where volume was related to psychopathy severity. We found that overall psychopathy severity and Factor 2 scores (which index the impulsive/antisocial traits of psychopathy) were associated with larger prefrontal subregion volumes, particularly in the medial orbitofrontal cortex and dorsolateral prefrontal cortex. Furthermore, Factor 2 scores were also positively correlated with functional connectivity between several areas of the prefrontal cortex. The results were not attributable to age, race, IQ, substance use history, or brain volume. Collectively, these findings provide evidence for co-localized increases in prefrontal cortex volume and intra-prefrontal functional connectivity in relation to impulsive/antisocial psychopathic traits.",
   "abstract_source": "pubmed",
-  "cited_by_count": 95,
+  "cited_by_count": 94,
   "oa_url": "https://academic.oup.com/scan/article-pdf/12/7/1169/27104823/nsx042.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28402565/",
   "keywords": [
@@ -9209,7 +9209,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hosking2017disrupted",
@@ -9253,7 +9253,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a personality disorder with strong links to criminal behavior. While research on psychopathy has focused largely on socio-affective dysfunction, recent data suggest that aberrant decision making may also play an important role. Yet, the circuit-level mechanisms underlying maladaptive decision making in psychopathy remain unclear. Here, we used a multi-modality functional imaging approach to identify these mechanisms in a population of adult male incarcerated offenders. Psychopathy was associated with stronger subjective value-related activity within the nucleus accumbens (NAcc) during inter-temporal choice and with weaker intrinsic functional connectivity between NAcc and ventromedial prefrontal cortex (vmPFC). NAcc-vmPFC connectivity strength was negatively correlated with NAcc subjective value-related activity; however, this putative regulatory pattern was abolished as psychopathy severity increased. Finally, weaker cortico-striatal regulation predicted more frequent criminal convictions. These data suggest that cortico-striatal circuit dysregulation drives maladaptive decision making in psychopathy, supporting the notion that reward system dysfunction comprises an important neurobiological risk factor.",
   "abstract_source": "pubmed",
-  "cited_by_count": 104,
+  "cited_by_count": 101,
   "oa_url": "http://www.cell.com/article/S0896627317305548/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28683266/",
   "keywords": [
@@ -9302,7 +9302,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "thijssen2017regular",
@@ -9558,7 +9558,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "reidy2017development",
@@ -10583,7 +10583,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "fede2016distinct",
@@ -10760,7 +10760,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "freeman2015posteromedial",
@@ -12420,7 +12420,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl2014psychopathy",
@@ -12482,7 +12482,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "anderson2014psychopathy",
@@ -13391,7 +13391,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "harenski2014neuroimaging",
@@ -13427,7 +13427,7 @@
   "openalex_id": null,
   "abstract": "This study presents the first neuroimaging investigation of female psychopathy in an incarcerated population. Prior studies have found that male psychopathy is associated with reduced limbic and paralimbic activation when processing emotional stimuli and making moral judgments. The goal of this study was to investigate whether these findings extend to female psychopathy. During fMRI scanning, 157 incarcerated and 46 non-incarcerated female participants viewed unpleasant pictures, half which depicted moral transgressions, and neutral pictures. Participants rated each picture on moral transgression severity. Psychopathy was assessed using the Psychopathy Checklist-Revised (PCL-R) in all incarcerated participants. Non-incarcerated participants were included as a control group to derive brain regions of interest associated with viewing unpleasant vs. neutral pictures (emotion contrast), and unpleasant pictures depicting moral transgressions vs. unpleasant pictures without moral transgressions (moral contrast). Regression analyses in the incarcerated group examined the association between PCL-R scores and brain activation in the emotion and moral contrasts. Results of the emotion contrast revealed a negative correlation between PCL-R scores and activation in the right amygdala and rostral anterior cingulate. Results of the moral contrast revealed a negative correlation between PCL-R scores and activation in the right temporo-parietal junction. These results indicate that female psychopathy, like male psychopathy, is characterized by reduced limbic activation during emotion processing. In contrast, reduced temporo-parietal activation to moral transgressions has been less observed in male psychopathy. These results extend prior findings in male psychopathy to female psychopathy, and reveal aberrant neural responses to morally-salient stimuli that may be unique to female psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 73,
+  "cited_by_count": 72,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2014.00741/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/25309400/",
   "keywords": [
@@ -13475,7 +13475,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "aharoni2014what",
@@ -13583,7 +13583,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Psychopathy is a personality disorder associated with impairments in decision-making, empathy, and impulsivity. Recent brain imaging studies suggest that psychopathy is associated with abnormalities in limbic/paralimbic brain regions. To date, no studies have examined functional brain connectivity measures using independent component analyses (ICA) in adults with psychopathy. Here, we test hypotheses regarding paralimbic connectivity in adult incarcerated individuals stratified by psychopathy scores. METHODS: One hundred and two prison inmates were rated using the Hare Psychopathy Checklist-Revised (PCL-R). FMRI data were collected while subjects performed an auditory target detection \"oddball\" task. FMRI data were analyzed using group ICA to identify functional networks responding to the oddball task correlating with psychopathy scores. RESULTS: Components demonstrating significant correlations with psychopathy included a default mode network, a frontoparietal component, and a visual/posterior cingulate component. Modulation trends correlated strongly with factor 2 (impulsivity) and total PCL-R scores in the frontoparietal and visual/posterior cingulate networks, and with factor 1 (affective) scores within the default mode network. The posterior cingulate region factored significantly in the modulation trends observed. CONCLUSION: Consistent with the hypothesis of limbic/paralimbic abnormalities associated with psychopathy, modulation trends correlated strongly with PCL-R scores. There is strong evidence to implicate the posterior cingulate in aberrant functional connectivity associated with the manifestation of psychopathic symptoms. Future investigations comparing functional trends associated with the posterior cingulate in psychopathic subjects may provide further insight into the manifestation of this disorder.",
   "abstract_source": "pubmed",
-  "cited_by_count": 79,
+  "cited_by_count": 80,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22431294/",
   "keywords": [
@@ -13632,7 +13632,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "arbabshirani2013functional",
@@ -14060,7 +14060,7 @@
   "source": "cv-2026",
   "editors": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "ermer2013aberrant",
@@ -14923,7 +14923,7 @@
   "openalex_id": null,
   "abstract": "Psychopathic behavior has long been attributed to a fundamental deficit in fear that arises from impaired amygdala function. Growing evidence has demonstrated that fear-potentiated startle (FPS) and other psychopathy-related deficits are moderated by focus of attention, but to date, no work on adult psychopathy has examined attentional modulation of the amygdala or concomitant recruitment of relevant attention-related circuitry. Consistent with previous FPS findings, here we report that psychopathy-related differences in amygdala activation appear and disappear as a function of goal-directed attention. Specifically, decreased amygdala activity was observed in psychopathic offenders only when attention was engaged in an alternative goal-relevant task prior to presenting threat-relevant information. Under this condition, psychopaths also exhibited greater activation in selective-attention regions of the lateral prefrontal cortex (LPFC) than did nonpsychopaths, and this increased LPFC activation mediated psychopathy's association with decreased amygdala activation. In contrast, when explicitly attending to threat, amygdala activation did not differ in psychopaths and nonpsychopaths. This pattern of amygdala activation highlights the potential role of LPFC in mediating the failure of psychopathic individuals to process fear and other important information when it is peripheral to the primary focus of goal-directed attention.",
   "abstract_source": "pubmed",
-  "cited_by_count": 154,
+  "cited_by_count": 153,
   "oa_url": "https://link.springer.com/content/pdf/10.3758/s13415-013-0172-8.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23712665/",
   "keywords": [],
@@ -14963,7 +14963,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "aharoni2012can",
@@ -15335,7 +15335,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "ermer2012emotional",
@@ -15487,7 +15487,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "segall2012correspondence",
@@ -16099,7 +16099,7 @@
   "openalex_id": null,
   "abstract": "The manuscript surveys the history of psychopathic personality, from its origins in psychiatric folklore to its modern assessment in the forensic arena. Individuals with psychopathic personality, or psychopaths, have a disproportionate impact on the criminal justice system. Psychopaths are twenty to twenty-five times more likely than non-psychopaths to be in prison, four to eight times more likely to violently recidivate compared to non-psychopaths, and are resistant to most forms of treatment. This article presents the most current clinical efforts and neuroscience research in the field of psychopathy. Given psychopathy's enormous impact on society in general and on the criminal justice system in particular, there are significant benefits to increasing awareness of the condition. This review also highlights a recent, compelling and cost-effective treatment program that has shown a significant reduction in violent recidivism in youth on a putative trajectory to psychopathic personality.",
   "abstract_source": "pubmed",
-  "cited_by_count": 371,
+  "cited_by_count": 375,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24944437/",
   "keywords": [],
@@ -16131,7 +16131,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "allen2011baseline",
@@ -16225,7 +16225,7 @@
   "openalex_id": null,
   "abstract": "As the size of functional and structural MRI datasets expands, it becomes increasingly important to establish a baseline from which diagnostic relevance may be determined, a processing strategy that efficiently prepares data for analysis, and a statistical approach that identifies important effects in a manner that is both robust and reproducible. In this paper, we introduce a multivariate analytic approach that optimizes sensitivity and reduces unnecessary testing. We demonstrate the utility of this mega-analytic approach by identifying the effects of age and gender on the resting-state networks (RSNs) of 603 healthy adolescents and adults (mean age: 23.4 years, range: 12-71 years). Data were collected on the same scanner, preprocessed using an automated analysis pipeline based in SPM, and studied using group independent component analysis. RSNs were identified and evaluated in terms of three primary outcome measures: time course spectral power, spatial map intensity, and functional network connectivity. Results revealed robust effects of age on all three outcome measures, largely indicating decreases in network coherence and connectivity with increasing age. Gender effects were of smaller magnitude but suggested stronger intra-network connectivity in females and more inter-network connectivity in males, particularly with regard to sensorimotor networks. These findings, along with the analysis approach and statistical framework described here, provide a useful baseline for future investigations of brain networks in health and disease.",
   "abstract_source": "pubmed",
-  "cited_by_count": 1402,
+  "cited_by_count": 1408,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnsys.2011.00002/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21442040/",
   "keywords": [
@@ -16269,7 +16269,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-09"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "swanson2011lateral",
@@ -16909,7 +16909,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-09"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "yu2011altered",
@@ -17081,7 +17081,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "motzkin2011reduced",
@@ -17760,7 +17760,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "brody2010white",
@@ -17907,7 +17907,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "sakoglu2010method",
@@ -18056,7 +18056,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-09"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "calhoun2010aberrant",
@@ -18817,7 +18817,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "shane2008neural",
@@ -18970,7 +18970,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "calhoun2008modulation",
@@ -19554,7 +19554,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl2007without",
@@ -19609,7 +19609,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "shane2007psychopathy",
@@ -20103,7 +20103,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "stevens2007fmri",
@@ -20377,7 +20377,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "calhoun2006method",
@@ -20569,7 +20569,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Previous neuroimaging studies of working memory (WM) in schizophrenia, typically focusing on dorsolateral prefrontal cortex, yield conflicting results, possibly because of varied choice of tasks and analysis techniques. We examined neural function changes at several WM loads to derive a more complete picture of WM dysfunction in schizophrenia. METHODS: We used a version of the Sternberg Item Recognition Paradigm to test WM function at five distinct loads. Eighteen schizophrenia patients and 18 matched healthy controls were scanned with functional magnetic resonance imaging at 3 Tesla. RESULTS: Patterns of both overactivation and underactivation in patients were observed depending on WM load. Patients' activation was generally less responsive to load changes than control subjects', and different patterns of between-group differences were observed for memory encoding and retrieval. In the specific case of successful retrieval, patients recruited additional neural circuits unused by control subjects. Behavioral effects were generally consistent with these imaging results. CONCLUSIONS: Differential findings of overactivation and underactivation may be attributable to patients' decreased ability to focus and allocate neural resources at task-appropriate levels. Additionally, differences between encoding and retrieval suggest that WM dysfunction may be manifested differently during the distinct phases of encoding, maintenance, and retrieval.",
   "abstract_source": "pubmed",
-  "cited_by_count": 146,
+  "cited_by_count": 145,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16503328/",
   "keywords": [],
@@ -20603,7 +20603,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "liddle2006abnormal",
@@ -20701,7 +20701,7 @@
   "abstract": "Psychopathy is a complex personality disorder that includes interpersonal and affective traits such as glibness, lack of empathy, guilt or remorse, shallow affect, and irresponsibility, and behavioral characteristics such as impulsivity, poor behavioral control, and promiscuity. Much is known about the assessment of psychopathy; however, relatively little is understood about the relevant brain disturbances. The present review integrates data from studies of behavioral and cognitive changes associated with focal brain lesions or insults and results from psychophysiology, cognitive psychology and cognitive and affective neuroscience in health and psychopathy. The review illustrates that the brain regions implicated in psychopathy include the orbital frontal cortex, insula, anterior and posterior cingulate, amygdala, parahippocampal gyrus, and anterior superior temporal gyrus. The relevant functional neuroanatomy of psychopathy thus includes limbic and paralimbic structures that may be collectively termed 'the paralimbic system'. The paralimbic system dysfunction model of psychopathy is discussed as it relates to the extant literature on psychopathy.",
   "abstract_source": "pubmed",
   "cited_by_count": 695,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2765815/pdf/nihms-151746.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16712954/",
   "keywords": [],
   "links": [
@@ -20738,7 +20738,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "calhoun2006method2",
@@ -20851,7 +20851,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is associated with abnormalities in attention and orienting. However, few studies have examined the neural systems underlying these processes. To address this issue, the authors recorded event-related potentials (ERPs) while 80 incarcerated men, classified as psychopathic or nonpsychopathic via the Hare Psychopathy Checklist--Revised (R. D. Hare, 1991, 2003), completed an auditory oddball task. Consistent with hypotheses, processing of targets elicited larger frontocentral negativities (N550) in psychopaths than in nonpsychopaths. Psychopaths also showed an enlarged N2 and reduced P3 during target detection. Similar ERP modulations have been reported in patients with amygdala and temporal lobe damage. The data are interpreted as supporting the hypothesis that psychopathy may be related to dysfunction of the paralimbic system--a system that includes parts of the temporal and frontal lobes.",
   "abstract_source": "pubmed",
-  "cited_by_count": 127,
+  "cited_by_count": 125,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16866585/",
   "keywords": [],
@@ -20885,7 +20885,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "laurens2005supramodal",
@@ -20957,7 +20957,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "maltby2005dysfunctional",
@@ -21065,7 +21065,7 @@
   "openalex_id": null,
   "abstract": "Schizophrenia is characterised by marked disturbances of attention and information processing. Patients experience difficulty focusing on relevant cues and avoiding distraction by irrelevant stimuli. Event-related potential recordings indicate an amplitude reduction in the P3a component elicited by involuntary orienting to task-irrelevant, infrequent novel stimuli presented during auditory oddball detection in patients with schizophrenia. The goal of the present study was to elucidate the functional abnormality underlying the disturbed orienting to novel stimuli in schizophrenia. Twenty-eight stable, partially remitted, medicated patients with schizophrenia and 28 healthy control participants completed a novelty oddball variant during event-related fMRI. Relative to healthy participants, patients with schizophrenia were characterised by underactivity during novel stimulus processing in the right amygdala-hippocampus, within paralimbic cortex in the rostral anterior cingulate and posterior cingulate cortices and the right frontal operculum, and in association cortex at the right temporo-parietal-occipital junction, bilateral intraparietal sulcus, and bilateral dorsal frontal cortex. Subcortically, relative hypoactivation during novelty processing was apparent in the cerebellum, thalamus, and basal ganglia. These results suggest that patients less efficiently reorient processing resources away from the ongoing task of detecting and responding to the task-relevant target stimuli. In addition, trend results suggest that patients experienced increased distraction by novel stimuli.",
   "abstract_source": "pubmed",
-  "cited_by_count": 126,
+  "cited_by_count": 125,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15885507/",
   "keywords": [],
@@ -21099,7 +21099,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "mendrek2005dysfunction",
@@ -21391,7 +21391,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl2005abnormal",
@@ -21429,7 +21429,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Schizophrenia is a heterogeneous disorder characterized by diffuse brain abnormalities that affect many facets of cognitive function. One replicated finding in schizophrenia is abnormalities in the neural systems associated with processing salient stimuli in the context of oddball tasks. This deficit in the processing of salience stimuli might be related to abnormalities in orienting, attention, and memory processes. METHODS: Behavioral responses and functional magnetic resonance imaging data were collected while 18 patients with schizophrenia and 18 matched healthy control subjects performed a three-stimulus auditory oddball task. RESULTS: Target detection by healthy participants was associated with significant activation in all 38 regions of interest embracing distributed cortical and subcortical systems. Similar reproducibility was observed in healthy participants for processing novel stimuli. Schizophrenia patients, relative to control subjects, showed diffuse cortical and subcortical hypofunctioning during target detection and novelty processing, including bilateral frontal, temporal, and parietal cortices and amygdala, thalamus, and cerebellum. CONCLUSIONS: These data replicate and extend imaging studies of target detection in schizophrenia and present new insights regarding novelty processing in the disorder. The results are consistent with the hypothesis that schizophrenia is characterized by a widespread pathologic process affecting many cerebral areas, including cortical, subcortical, and cerebellar circuits.",
   "abstract_source": "pubmed",
-  "cited_by_count": 107,
+  "cited_by_count": 106,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15860344/",
   "keywords": [],
@@ -21469,7 +21469,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "stevens2005fmri",
@@ -21733,7 +21733,7 @@
   "openalex_id": null,
   "abstract": "We tested the hypothesis that psychopathy is associated with abnormalities in semantic processing of linguistic information. Functional magnetic resonance imaging (fMRI) was used to elucidate and characterize the neural architecture underlying lexico-semantic processes in criminal psychopathic individuals and in a group of matched control participants. Participants performed a lexical decision task in which blocks of linguistic stimuli alternated with a resting baseline condition. In each lexical decision block, the stimuli were either concrete words and pseudowords or abstract words and pseudowords. Consistent with our hypothesis, psychopathic individuals, relative to controls, showed poorer behavioral performance for processing abstract words. Analysis of the fMRI data for both groups indicated that processing of word stimuli, compared with the resting baseline condition, was associated with neural activation in bilateral fusiform gyrus, anterior cingulate, left middle temporal gyrus, right posterior superior temporal gyrus, and left and right inferior frontal gyrus. Analyses confirmed our prediction that psychopathic individuals would fail to show the appropriate neural differentiation between abstract and concrete stimuli in the right anterior temporal gyrus and surrounding cortex. The results are consistent with other studies of semantic processing in psychopathy and support the theory that psychopathy is associated with right hemisphere abnormalities for processing conceptually abstract material.",
   "abstract_source": "pubmed",
-  "cited_by_count": 156,
+  "cited_by_count": 157,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/14972366/",
   "keywords": [],
@@ -21768,7 +21768,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "calhoun2004aberrant",
@@ -22018,7 +22018,7 @@
   "openalex_id": null,
   "abstract": "Determining the reliability and reproducibility of the hemodynamic response is important for the interpretation and understanding of the results of functional magnetic resonance imaging (fMRI) experiments. We describe a whole brain fMRI study designed to examine the reproducibility of the event-related hemodynamic response elicited by low-probability task-relevant target stimuli and low-probability task-irrelevant novel stimuli assessed 6 weeks apart. Reliable activation was observed during test and retest for processing of target stimuli in multiple frontal, temporal, parietal, cerebellar, and subcortical sites. Novel stimuli elicited reliable activation during test and retest in lateral frontal cortex, inferior parietal lobule, and lateral temporal cortex, though there was evidence of habituation at some cortical sites. The patterns of activation associated with target detection and novelty processing are consistent with the intracranial distribution of the neural sources generated during similar tasks and replicate the results of previous event-related fMRI studies. The observed pattern of results supports the hypothesis that the hemodynamic response to target and novel stimuli is highly reproducible over the 6-week test-retest period.",
   "abstract_source": "pubmed",
-  "cited_by_count": 102,
+  "cited_by_count": 103,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.10074?download=true",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/12454911/",
   "keywords": [],
@@ -22057,7 +22057,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "laurens2003rostral",
@@ -22096,7 +22096,7 @@
   "openalex_id": null,
   "abstract": "Previous research has demonstrated that patients with schizophrenia have an impaired ability to monitor erroneous responses to stimuli internally. Event-related potential (ERP) studies of error-eliciting tasks indicate that, in healthy adults, the commission of an erroneous response is associated with a fronto-centrally distributed negative voltage component termed the error negativity (Ne) or error-related negativity (ERN). In patients with schizophrenia, the Ne/ERN elicited by errors of commission (EoC) is reduced in amplitude compared with that elicited in healthy participants. Functional MRI (fMRI) studies and source localization analyses of ERP data in healthy participants suggest that EoC are associated with activity in the rostral anterior cingulate cortex (ACC). Using event-related fMRI, we examined the brain activity associated with EoC in a group of 10 patients with schizophrenia and 16 matched healthy participants. Patients were stable, partially remitted, medicated out-patients recruited from the community. Participants performed a Go/NoGo task variant that was shown previously to elicit a reduced Ne/ERN during EoC in patients with schizophrenia relative to healthy participants, as well as robust rostral ACC activation during EoC in healthy participants. Patients with schizophrenia were characterized by relative underactivity in the rostral ACC compared with healthy participants. There was also evidence for more widespread underactivity in the limbic system. In contrast to these regions of relative hypoactivity, patients with schizophrenia demonstrated hyperactivity relative to healthy participants in bilateral parietal cortex during both EoC and correctly rejected NoGo trials. Our results are consistent with previous ERP research demonstrating functional abnormalities during error processing in schizophrenia. In light of the role of the rostral ACC and other limbic structures in mediating affective and motivational behaviour, our results suggest there may be a disturbed affective or motivational response to the commission of errors in schizophrenia.",
   "abstract_source": "pubmed",
-  "cited_by_count": 209,
+  "cited_by_count": 208,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/12566282/",
   "keywords": [],
@@ -22130,7 +22130,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "bolla2003orbitofrontal",
@@ -22548,7 +22548,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl2001event2",
@@ -22612,7 +22612,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl2001neural",
@@ -22650,7 +22650,7 @@
   "openalex_id": null,
   "abstract": "We used event-related functional magnetic resonance imaging (erfMRI) techniques to examine the cerebral sites involved with target detection and novelty processing of auditory stimuli. Consistent with the results from a recent erfMRI study in the visual modality, target processing was associated with activation bilaterally in the anterior superior temporal gyrus, inferior and middle frontal gyrus, inferior and superior parietal lobules, anterior and posterior cingulate, thalamus, caudate, and the amygdala/hippocampal complex. Analyses of the novel stimuli revealed activation bilaterally in the inferior frontal gyrus, insula, inferior parietal lobule, and in the inferior, middle, and superior temporal gyri. These data suggest that the scalp recorded event-related potentials (e.g., N2 and P3) elicited during similar tasks reflect an ensemble of neural generators located in spatially remote cortical areas.",
   "abstract_source": "pubmed",
-  "cited_by_count": 419,
+  "cited_by_count": 421,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/11321614/",
   "keywords": [],
@@ -22677,7 +22677,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "liddle2001event",
@@ -22749,7 +22749,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl2001event",
@@ -22779,7 +22779,7 @@
   "openalex_id": null,
   "abstract": "Schizophrenia is a diffuse brain disease that affects many facets of cognitive function. One of the most replicated findings in the neurobiology of schizophrenia is that the event-related potentials to auditory oddball stimuli are abnormal, effects believed to be related to abnormalities in attentional and memory processes. Although event-related potentials provide excellent resolution regarding the time course of information processing, such studies are poor at characterizing the spatial location of these abnormalities. To address this issue, we used event-related functional magnetic resonance imaging techniques to elucidate the neural areas underlying target detection in schizophrenia. Consistent with recent event-related functional magnetic resonance imaging results, target processing by control participants was associated with bilateral activation in the anterior superior temporal gyri, inferior and superior parietal lobules, and activation in anterior and posterior cingulate, thalamus, and right lateral frontal cortex. For the schizophrenic patients, selective deficits were observed in both the extent and strength of activation associated with target processing in the right lateral frontal cortex, thalamus, bilateral anterior superior temporal gyrus, anterior and posterior cingulate, and right inferior and superior parietal lobules. These findings are consistent with the evidence for abnormal processing of oddball stimuli suggested by event-related potential studies in schizophrenic patients, but provide much more detailed evidence regarding the anatomical sites implicated. These data are consistent with the hypothesis that schizophrenia is characterized by a widespread pathological process affecting many cerebral areas, including association cortex and thalamus.",
   "abstract_source": "pubmed",
-  "cited_by_count": 220,
+  "cited_by_count": 219,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/11295369/",
   "keywords": [],
@@ -22813,7 +22813,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "desjardins2001removal",
@@ -22987,7 +22987,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Psychopathy is a complex personality disorder of unknown etiology. Central to the disorder are anomalies or difficulties in affective processing. METHODS: Functional magnetic resonance imaging was used to elucidate the neurobiological correlates of these anomalies in criminal psychopaths during performance of an affective memory task. RESULTS: Compared with criminal nonpsychopaths and noncriminal control participants, criminal psychopaths showed significantly less affect-related activity in the amygdala/hippocampal formation, parahippocampal gyrus, ventral striatum, and in the anterior and posterior cingulate gyri. Psychopathic criminals also showed evidence of overactivation in the bilateral fronto-temporal cortex for processing affective stimuli. CONCLUSIONS: These data suggest that the affective abnormalities so often observed in psychopathic offenders may be linked to deficient or weakened input from limbic structures.",
   "abstract_source": "pubmed",
-  "cited_by_count": 914,
+  "cited_by_count": 902,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/11704074/",
   "keywords": [],
@@ -23022,7 +23022,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl2000error",
@@ -23054,7 +23054,7 @@
   "openalex_id": null,
   "abstract": "The anterior cingulate is believed to play a crucial role in the regulation of thought and action. Recent evidence suggests that the anterior cingulate may play a role in the detection of inappropriate responses. We used event-related functional magnetic resonance imaging techniques to examine the neural responses to appropriate (correct rejects and correct hits) and inappropriate (errors of commission) behavioral responses during a go/no-go task. Analyses of the inappropriate responses revealed extensive activation in the rostral anterior cingulate cortex and in the left lateral frontal cortex. These areas were not activated for correctly classified trials (correct rejects and correct hits). These data suggest that the rostral anterior cingulate and left lateral frontal cortex are integral components of the brain's error checking system.",
   "abstract_source": "pubmed",
-  "cited_by_count": 740,
+  "cited_by_count": 751,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/10731771/",
   "keywords": [],
@@ -23081,7 +23081,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl2000event",
@@ -23117,7 +23117,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Schizophrenia and psychopathy are both characterized by impulsive, poorly planned behavior. This behavior may originate from a weak or poorly coordinated response inhibition system. We tested the hypothesis that schizophrenia and psychopathy are associated with abnormal neural processing during the suppression of inappropriate responses. METHODS: The participants were schizophrenic patients, nonpsychotic psychopaths, and nonpsychotic, nonpsychopathic control subjects (defined by the Hare Psychopathy Checklist-Revised), all incarcerated in a maximum security psychiatric facility. We recorded behavioral responses and event-related potentials (ERPs) during a Go/No Go task. RESULTS: Schizophrenic patients made more errors of commission than did the nonpsychopathic offenders. As expected, the nonpsychopathic nonpsychotic participants showed greater frontal ERP negativity (N275) to the No Go stimuli than to the Go stimuli. This effect was small in the schizophrenic patients and absent in the psychopaths. For the nonpsychopaths, the P375 ERP component was larger on Go than on No Go trials, a difference that was absent in schizophrenic patients and in the opposite direction in psychopaths. CONCLUSIONS: These findings support the hypothesis that the neural processes involved in response inhibition are abnormal in both schizophrenia and psychopathy; however, the nature of these processes appears to be different in the two disorders.",
   "abstract_source": "pubmed",
-  "cited_by_count": 336,
+  "cited_by_count": 333,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/10924664/",
   "keywords": [],
@@ -23152,7 +23152,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl1999neural",
@@ -23190,7 +23190,7 @@
   "openalex_id": null,
   "abstract": "The purpose of this study was to delineate the neural pathways involved in processing concrete and abstract words using functional magnetic resonance imaging (fMRI). Word and pseudoword stimuli were presented visually, one at a time, and the participant was required to make a lexical decision. Lexical decision epochs alternated with a resting baseline. In each lexical decision epoch, the stimuli were either concrete words and pseudowords, or abstract words and pseudowords. Behavioral data indicated that, as with previous research, concrete word stimuli were processed more efficiently than abstract word stimuli. Analysis of the fMRI data indicated that processing of word stimuli, compared to the baseline condition, was associated with neural activation in the bilateral fusiform gyrus, anterior cingulate, left middle temporal gyrus, right posterior superior temporal gyrus, and left and right inferior frontal gyrus. A direct comparison between the abstract and concrete stimuli epochs yielded a significant area of activation in the right anterior temporal cortex. The results are consistent with recent positron emission tomography work showing right hemisphere activation during processing of abstract representations of language. The results are interpreted as support for a right hemisphere neural pathway in the processing of abstract word representations.",
   "abstract_source": "pubmed",
-  "cited_by_count": 267,
+  "cited_by_count": 261,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/%28SICI%291097-0193%281999%297%3A4%3C225%3A%3AAID-HBM1%3E3.0.CO%3B2-P",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/10408766/",
   "keywords": [],
@@ -23229,7 +23229,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kiehl1999reduced",
@@ -23263,7 +23263,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Clinicians have long recognized that psychopaths show deficits in cognitive function, but there have been few experimental studies exploring these deficits. We present here the first in a series of event-related potential (ERP) experiments designed to elucidate and characterize the neural correlates of cognitive processes of psychopaths. METHODS: We recorded ERPs from a topographic array from 11 psychopathic and 10 nonpsychopathic prison inmates, assessed with the Hare Psychopathy Checklist-Revised, during performance of a visual oddball task. ERPs to target (25% of trials) and nontarget (75% of trials) visual stimuli were analyzed. RESULTS: Consistent with previous research, there were no group differences in the latency or amplitude of the ERPs for the nontarget stimuli. For nonpsychopaths, the P300 amplitude was larger when elicited by the target stimuli than when elicited by the nontarget stimuli. In contrast, psychopaths failed to show reliable P300 amplitude differences between the target and nontarget conditions. Psychopaths had a smaller amplitude P300 to target stimuli than did nonpsychopaths. In addition, the amplitude of the P300 was less lateralized in psychopaths than in nonpsychopaths. Psychopaths also had a larger centrofrontal negative wave (N550) during the target condition than did nonpsychopaths. CONCLUSIONS: The results of this study indicate that there are substantial differences between psychopaths and others in the processing of even simple cognitive tasks and provide support for information processing models of psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 185,
+  "cited_by_count": 179,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/10356633/",
   "keywords": [],
@@ -23298,7 +23298,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "szymanski1999killer",
@@ -23468,7 +23468,7 @@
   "openalex_id": null,
   "abstract": "We tested the hypothesis that psychopathy is associated with abnormal processing of semantic and affective verbal information. In Task 1, a lexical decision task, and in Task 2, a word identification task, participants responded faster to concrete than to abstract words. In Task 2, psychopaths made more errors identifying abstract words than concrete words. In Task 3, a word identification task, participants responded faster to positive than to negative words. In all three tasks, nonpsychopaths showed the expected event-related potential (ERP) differentiation between word stimuli, whereas psychopaths did not. In each task, the ERPs of the psychopaths included a large centrofrontal negative-going wave (N350); this wave was absent or very small in the nonpsychopaths. The interpretation and significance of these differences are discussed.",
   "abstract_source": "pubmed",
-  "cited_by_count": 236,
+  "cited_by_count": 231,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/10554590/",
   "keywords": [],
@@ -23497,7 +23497,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "forster1998functional",
@@ -23628,7 +23628,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "levenson1995assessing",
@@ -23660,7 +23660,7 @@
   "openalex_id": null,
   "abstract": "The present study examined antisocial dispositions in 487 university students. Primary and secondary psychopathy scales were developed to assess a protopsychopathic interpersonal philosophy. An antisocial action scale also was developed for purposes of validation. The primary, secondary, and antisocial action scales were correlated with each other and with boredom susceptibility and disinhibition but not with experience seeking and thrill and adventure seeking. Secondary psychopathy was associated with trait anxiety. Multiple regression analysis revealed that the strongest predictors of antisocial action were disinhibition, primary psychopathy, secondary psychopathy, and sex, whereas thrill and adventure seeking was a negative predictor. This argues against a singular behavioral inhibition system mediating both antisocial and risk-taking behavior. These findings are also consistent with the view that psychopathy is a continuous dimension.",
   "abstract_source": "pubmed",
-  "cited_by_count": 2226,
+  "cited_by_count": 2229,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/7861311/",
   "keywords": [],
@@ -23693,6 +23693,6 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-08"
+  "citations_refreshed": "2026-12-13"
  }
 ]
