@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "source": "OpenAlex",
  "work": "W4243098981",
  "dedication": {
@@ -104,9 +104,9 @@
   }
  ],
  "stats": {
-  "cited_by": 2221,
-  "citing_with_country": 2082,
-  "n_countries": 75
+  "cited_by": 2230,
+  "citing_with_country": 2084,
+  "n_countries": 77
  },
  "papers": [
   {
@@ -116,7 +116,7 @@
    "journal": "Journal of Personality and Social Psychology",
    "vol": "68(1), 151–158",
    "doi": "10.1037/0022-3514.68.1.151",
-   "cites": 2221,
+   "cites": 2230,
    "note": "The original paper"
   },
   {
@@ -126,7 +126,7 @@
    "journal": "Personality and Individual Differences",
    "vol": "31(7), 1021–1038",
    "doi": "10.1016/s0191-8869(00)00178-1",
-   "cites": 362,
+   "cites": 365,
    "note": ""
   },
   {
@@ -136,7 +136,7 @@
    "journal": "Law and Human Behavior",
    "vol": "35(6), 440–451",
    "doi": "10.1007/s10979-010-9249-x",
-   "cites": 241,
+   "cites": 244,
    "note": ""
   },
   {
@@ -146,7 +146,7 @@
    "journal": "Assessment",
    "vol": "15(4), 450–463",
    "doi": "10.1177/1073191108316888",
-   "cites": 174,
+   "cites": 173,
    "note": ""
   },
   {
@@ -156,7 +156,7 @@
    "journal": "Assessment",
    "vol": "15(4), 464–482",
    "doi": "10.1177/1073191108319043",
-   "cites": 157,
+   "cites": 158,
    "note": ""
   },
   {
@@ -176,7 +176,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "98(2), 155–168",
    "doi": "10.1080/00223891.2015.1068176",
-   "cites": 107,
+   "cites": 108,
    "note": ""
   },
   {
@@ -186,7 +186,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "101(5), 481–492",
    "doi": "10.1080/00223891.2018.1519830",
-   "cites": 68,
+   "cites": 71,
    "note": ""
   },
   {
@@ -200,16 +200,6 @@
    "note": ""
   },
   {
-   "authors": "Gummelt, H. D., Anestis, J. C., & Carbonell, J. L.",
-   "year": 2012,
-   "title": "Examining the Levenson Self Report Psychopathy Scale using a graded response model",
-   "journal": "Personality and Individual Differences",
-   "vol": "53(8), 1002–1006",
-   "doi": "10.1016/j.paid.2012.07.014",
-   "cites": 40,
-   "note": ""
-  },
-  {
    "authors": "Hauck Filho, N., & Teixeira, M. A. P.",
    "year": 2014,
    "title": "Revisiting the psychometric properties of the Levenson Self-Report Psychopathy Scale",
@@ -217,6 +207,16 @@
    "vol": "96(4), 459–464",
    "doi": "10.1080/00223891.2013.865196",
    "cites": 40,
+   "note": ""
+  },
+  {
+   "authors": "Gummelt, H. D., Anestis, J. C., & Carbonell, J. L.",
+   "year": 2012,
+   "title": "Examining the Levenson Self Report Psychopathy Scale using a graded response model",
+   "journal": "Personality and Individual Differences",
+   "vol": "53(8), 1002–1006",
+   "doi": "10.1016/j.paid.2012.07.014",
+   "cites": 39,
    "note": ""
   }
  ],
@@ -381,32 +381,32 @@
   [
    "US",
    "United States",
-   797
+   813
   ],
   [
    "GB",
    "United Kingdom",
-   277
+   278
   ],
   [
    "CA",
    "Canada",
-   232
+   231
   ],
   [
    "AU",
    "Australia",
-   149
+   148
   ],
   [
    "NL",
    "Netherlands",
-   83
+   84
   ],
   [
    "DE",
    "Germany",
-   74
+   75
   ],
   [
    "ES",
@@ -416,37 +416,32 @@
   [
    "NZ",
    "New Zealand",
-   57
+   56
   ],
   [
    "CN",
    "China",
-   48
+   49
   ],
   [
    "JP",
    "Japan",
-   48
+   49
   ],
   [
    "PT",
    "Portugal",
-   44
+   45
   ],
   [
    "IT",
    "Italy",
-   39
+   42
   ],
   [
    "BR",
    "Brazil",
-   35
-  ],
-  [
-   "FR",
-   "France",
-   34
+   36
   ],
   [
    "TR",
@@ -454,24 +449,29 @@
    34
   ],
   [
-   "BE",
-   "Belgium",
-   31
+   "FR",
+   "France",
+   33
   ],
   [
    "KR",
    "South Korea",
+   33
+  ],
+  [
+   "BE",
+   "Belgium",
    30
   ],
   [
    "PL",
    "Poland",
-   25
+   26
   ],
   [
    "NO",
    "Norway",
-   22
+   21
   ],
   [
    "RS",
@@ -484,23 +484,28 @@
    21
   ],
   [
+   "IN",
+   "India",
+   19
+  ],
+  [
+   "CH",
+   "Switzerland",
+   14
+  ],
+  [
    "IL",
    "Israel",
    14
   ],
   [
-   "IN",
-   "India",
-   14
-  ],
-  [
-   "CH",
-   "Switzerland",
-   13
-  ],
-  [
    "IR",
    "Iran",
+   12
+  ],
+  [
+   "RO",
+   "Romania",
    12
   ],
   [
@@ -516,11 +521,6 @@
   [
    "IE",
    "Ireland",
-   11
-  ],
-  [
-   "RO",
-   "Romania",
    11
   ],
   [
@@ -574,6 +574,11 @@
    5
   ],
   [
+   "CZ",
+   "Czechia",
+   5
+  ],
+  [
    "EE",
    "Estonia",
    5
@@ -589,13 +594,18 @@
    5
   ],
   [
+   "SA",
+   "Saudi Arabia",
+   5
+  ],
+  [
    "AE",
    "United Arab Emirates",
    4
   ],
   [
-   "SA",
-   "Saudi Arabia",
+   "BG",
+   "Bulgaria",
    4
   ],
   [
@@ -609,8 +619,13 @@
    4
   ],
   [
-   "CZ",
-   "Czechia",
+   "DK",
+   "Denmark",
+   3
+  ],
+  [
+   "GR",
+   "Greece",
    3
   ],
   [
@@ -639,18 +654,8 @@
    3
   ],
   [
-   "BG",
-   "Bulgaria",
-   2
-  ],
-  [
    "CL",
    "Chile",
-   2
-  ],
-  [
-   "CR",
-   "Costa Rica",
    2
   ],
   [
@@ -659,18 +664,8 @@
    2
   ],
   [
-   "DK",
-   "Denmark",
-   2
-  ],
-  [
    "GE",
    "Georgia",
-   2
-  ],
-  [
-   "GR",
-   "Greece",
    2
   ],
   [
@@ -724,8 +719,23 @@
    1
   ],
   [
+   "CR",
+   "Costa Rica",
+   1
+  ],
+  [
    "JO",
    "Jordan",
+   1
+  ],
+  [
+   "KE",
+   "Kenya",
+   1
+  ],
+  [
+   "LT",
+   "Lithuania",
    1
   ],
   [
@@ -765,7 +775,7 @@
   ],
   [
    "1998",
-   5
+   6
   ],
   [
    "1999",
@@ -813,19 +823,19 @@
   ],
   [
    "2010",
-   48
+   49
   ],
   [
    "2011",
-   72
+   71
   ],
   [
    "2012",
-   79
+   80
   ],
   [
    "2013",
-   88
+   89
   ],
   [
    "2014",
@@ -833,7 +843,7 @@
   ],
   [
    "2015",
-   108
+   109
   ],
   [
    "2016",
@@ -845,23 +855,23 @@
   ],
   [
    "2018",
-   154
+   151
   ],
   [
    "2019",
-   143
+   137
   ],
   [
    "2020",
-   108
+   107
   ],
   [
    "2021",
-   113
+   115
   ],
   [
    "2022",
-   103
+   104
   ],
   [
    "2023",
@@ -869,15 +879,15 @@
   ],
   [
    "2024",
-   118
+   120
   ],
   [
    "2025",
-   98
+   96
   ],
   [
    "2026",
-   90
+   95
   ]
  ],
  "multilingual": {
