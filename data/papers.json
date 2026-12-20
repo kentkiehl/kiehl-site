@@ -2748,7 +2748,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "cazala2022hormonal",
@@ -2950,7 +2950,7 @@
   "openalex_id": null,
   "abstract": "The ability to share and understand the distress of others is critical for successful social interactions and is a fundamental building block of morality. Psychopathy is a personality disorder that includes lack of empathy and concern for others. In the present study, functional MRI was used to examine neural responses and functional connectivity associated with empathy and affective perspective-taking in female inmates (N = 109) with various levels of psychopathic traits, as measured with Psychopathy Checklist-Revised (PCL-R). Participants viewed hands and feet in painful or non-painful situations while adopting a first person or third person perspective. All participants demonstrated robust neural responses in anterior insula (aINS), anterior cingulate (ACC), temporoparietal junction (TPJ) and supplementary motor area (SMA) when viewing pain, both during imagine-self and imagine-other blocks. Psychopathy shifted the functional connectivity seeded in core nodes of the salience and social cognition networks. Perceiving stimuli depicting somatic pain led to decreased functional coupling from right temporoparietal junction to superior temporal sulcus, which correlated with scores on PCL-R Factor 1 (Affective/Interpersonal). In contrast, connectivity from right insula to precuneus increased with Factor 2 (Lifestyle/Antisocial) scores. When adopting a third-person perspective, psychopathic traits modulated connectivity from the social cognition network, but not the salience network, with Factor 1 scores associated with increased connectivity to sensorimotor cortex and temporal pole, while Factor 2 scores were associated with decreased connectivity with ACC/SMA and inferior frontal gyrus. Overall, these results demonstrate that psychopathic traits in incarcerated females are associated with atypical functional connectivity within the salience network during pain-empathy processing and within the social cognition network during affective perspective-taking.",
   "abstract_source": "pubmed",
-  "cited_by_count": 18,
+  "cited_by_count": 19,
   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2213158222000493/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/35276604/",
   "keywords": [
@@ -2998,7 +2998,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "cook2022psychopathy",
@@ -4153,7 +4153,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "yoder2021neural",
@@ -4189,7 +4189,7 @@
   "openalex_id": null,
   "abstract": "Much of social cognition requires making inferences about the mental and emotional states of others. Moreover, understanding the emotions of others is an important foundation for moral decision-making. Psychopathy is associated with both aberrant emotional understanding and atypical hemodynamic responses when viewing and evaluating morally laden social interactions. In the present functional MRI study, female inmates (N = 107) were asked to evaluate the likely emotional state of either the recipient or the initiator of harmful or helpful interactions. Psychopathy was assessed with the Psychopathy Checklist-Revised (PCL-R). PCL-R scores were not associated with differences in confidence or accuracy ratings. However, psychopathy scores were significantly related to increased hemodynamic response in right dorsolateral prefrontal cortex when viewing harmful interactions and decreased functional connectivity from right amygdala to inferior parietal cortex and insula, and from temporal parietal junction to dorsomedial prefrontal cortex. Overall, this work indicates that in females, psychopathy is associated with normal behavioral accuracy and confidence but alterations in neural network activity during moral decision-making.",
   "abstract_source": "pubmed",
-  "cited_by_count": 16,
+  "cited_by_count": 18,
   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2213158221000899/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/33838544/",
   "keywords": [
@@ -4238,7 +4238,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "kolla2021brain",
@@ -4872,7 +4872,7 @@
   "abstract": "PRIMARY OBJECTIVE: Identify the prevalence, characteristics, and psychological correlates of traumatic brain injury (TBI) among incarcerated individuals. RESEARCH DESIGN: Three aims: (1) Determine the prevalence and characteristics of TBI in 1469 adults incarcerated in Wisconsin state prisons (1064 men, 405 women); (2) Characterize the relationship between mild TBI and mental illness in a sub-sample of men and women; (3) Reproduce the findings from Aim 1 and Aim 2 in an independent sample of 1015 adults incarcerated in New Mexico state prisons (600 men, 415 women). METHODS AND PROCEDURES: Standardized TBI assessment with structured clinical interviews and self-report questionnaires. MAIN OUTCOMES AND RESULTS: Rates of TBI were approximately five times greater than the general population, with a substantially higher rate of TBI caused by assault. In the Wisconsin sample, mild TBI was associated with greater levels of post-traumatic stress disorder (PTSD) among women (but not among men). In the New Mexico sample, TBI of any severity was associated with greater levels of major depressive disorder (MDD) among women (but not among men). CONCLUSIONS: This study thus provides novel data on TBI and its correlates among individuals incarcerated in state prisons, and highlights a specific treatment need within the prison population.",
   "abstract_source": "pubmed",
   "cited_by_count": 19,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8884136/pdf/nihms-1766967.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/35067151/",
   "keywords": [
    "TBI",
@@ -4918,7 +4918,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "reynolds2020relationship",
@@ -5779,7 +5779,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "deming2020psychopathy",
@@ -6196,7 +6196,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "anderson2019machine",
@@ -6356,7 +6356,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "dargis2019development",
@@ -6509,7 +6509,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-16"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "anderson2019affective",
@@ -6753,7 +6753,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "caldwell2019structural",
@@ -7200,7 +7200,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "maurer2019adolescent",
@@ -7381,7 +7381,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "harenski2018functional",
@@ -7631,7 +7631,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "deming2018psychopathic",
@@ -7945,7 +7945,7 @@
   "openalex_id": null,
   "abstract": "Mild traumatic brain injury (mTBI) can result in symptoms that affect a person's cognitive and social abilities. Improvements in diagnostic methodologies are necessary given that current clinical techniques have limited accuracy and are solely based on self-reports. Recently, resting state functional network connectivity (FNC) has shown potential as an important imaging modality for the development of mTBI biomarkers. The present work explores the use of dynamic functional network connectivity (dFNC) for mTBI detection. Forty eight mTBI patients (24 males) and age-gender matched healthy controls were recruited. We identified a set of dFNC states and looked at the possibility of using each state to classify subjects in mTBI patients and healthy controls. A linear support vector machine was used for classification and validated using leave-one-out cross validation. One of the dFNC states achieved a high classification performance of 92% using the area under the curve method. A series of t-test analysis revealed significant dFNC increases between cerebellum and sensorimotor networks. This significant increase was detected in the same dFNC state useful for classification. Results suggest that dFNC can be used to identify optimal dFNC states for classification excluding those that does not contain useful features.",
   "abstract_source": "pubmed",
-  "cited_by_count": 105,
+  "cited_by_count": 107,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/30034999/",
   "keywords": [
@@ -7990,7 +7990,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "eisenbarth2018structural",
@@ -8446,7 +8446,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "abe2018reduced",
@@ -8602,7 +8602,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "weywadt2017neural",
@@ -8675,7 +8675,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "vergara2017detection",
@@ -8713,7 +8713,7 @@
   "openalex_id": null,
   "abstract": "Traumatic brain injury (TBI) may adversely affect a person's thinking, memory, personality, and behavior. While mild TBI (mTBI) diagnosis is challenging, there is a risk for long-term psychiatric, neurologic, and psychosocial problems in some patients that motivates the search for new and better biomarkers. Recently, diffusion magnetic resonance imaging (dMRI) has shown promise in detecting mTBI, but its validity is still being investigated. Resting state functional network connectivity (rsFNC) is another approach that is emerging as a promising option for the diagnosis of mTBI. The present work investigated the use of rsFNC for mTBI detection compared with dMRI results on the same cohort. Fifty patients with mTBI (25 males) and age-sex matched healthy controls were recruited. Features from dMRI were obtained using all voxels, the enhanced Z-score microstructural assessment for pathology, and the distribution corrected Z-score. Features based on rsFNC were obtained through group independent component analysis and correlation between pairs of resting state networks. A linear support vector machine was used for classification and validated using leave-one-out cross validation. Classification achieved a maximum accuracy of 84.1% for rsFNC and 75.5% for dMRI and 74.5% for both combined. A t test analysis revealed significant increase in rsFNC between cerebellum versus sensorimotor networks and between left angular gyrus versus precuneus in subjects with mTBI. These outcomes suggest that inclusion of both common and unique information is important for classification of mTBI. Results also suggest that rsFNC can yield viable biomarkers that might outperform dMRI and points to connectivity to the cerebellum as an important region for the detection of mTBI.",
   "abstract_source": "pubmed",
-  "cited_by_count": 137,
+  "cited_by_count": 138,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5333571/pdf/neu.2016.4526.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/27676221/",
   "keywords": [
@@ -8758,7 +8758,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "harenski2017socio",
@@ -9026,7 +9026,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "anderson2017differentiating",
@@ -9387,7 +9387,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "calhoun2017impact",
@@ -9805,7 +9805,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "gaudet2016can",
@@ -10004,8 +10004,8 @@
   "openalex_id": null,
   "abstract": "Error-related brain activity has become an increasingly important focus of cognitive neuroscience research utilizing both event-related potentials (ERPs) and functional magnetic resonance imaging (fMRI). Given the significant time and resources required to collect these data, it is important for researchers to plan their experiments such that stable estimates of error-related processes can be achieved efficiently. Reliability of error-related brain measures will vary as a function of the number of error trials and the number of participants included in the averages. Unfortunately, systematic investigations of the number of events and participants required to achieve stability in error-related processing are sparse, and none have addressed variability in sample size. Our goal here is to provide data compiled from a large sample of healthy participants (n=180) performing a Go/NoGo task, resampled iteratively to demonstrate the relative stability of measures of error-related brain activity given a range of sample sizes and event numbers included in the averages. We examine ERP measures of error-related negativity (ERN/Ne) and error positivity (Pe), as well as event-related fMRI measures locked to False Alarms. We find that achieving stable estimates of ERP measures required four to six error trials and approximately 30 participants; fMRI measures required six to eight trials and approximately 40 participants. Fewer trials and participants were required for measures where additional data reduction techniques (i.e., principal component analysis and independent component analysis) were implemented. Ranges of reliability statistics for various sample sizes and numbers of trials are provided. We intend this to be a useful resource for those planning or evaluating ERP or fMRI investigations with tasks designed to measure error-processing.",
   "abstract_source": "pubmed",
-  "cited_by_count": 86,
-  "oa_url": null,
+  "cited_by_count": 88,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4860744/pdf/nihms762255.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26908319/",
   "keywords": [
    "ERP",
@@ -10054,7 +10054,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "panta2016tool",
@@ -10963,7 +10963,7 @@
   "abstract": "Although psychopathy has consistently been shown to distribute as a dimension, all prior studies have examined behavioral indicators that may be phenotypically distant from core biological correlates of the syndrome. The current studies attempted to determine whether biomarkers from a high-resolution structural MRI scan of selected limbic and paralimbic structures identified the latent structure of psychopathy as continuous. Participants were 254 adult male medium/maximum security inmates (Study 1) and 191 adolescent male maximum security inmates (Study 2) who volunteered to undergo research MRI scans. Indicators of gray matter concentration (GMC) in the adult sample and of gray matter volume (GMV) in the adolescent sample were subjected to taxometric analysis using three nonredundant taxometric procedures: mean above minus below a cut (MAMBAC), maximum covariance (MAXCOV), and latent-mode factor analysis (L-Mode). Evidence of continuous latent structure was found across samples (adults, adolescents), measures (GMV, GMC, Psychopathy Checklist-Revised [PCL-R], Psychopathy Checklist: Youth Version [PCL:YV]), and procedures (MAMBAC, MAXCOV, L-Mode). Continuous latent structure was also noted when biomarker (GMV, GMC) and behavioral (PCL) indicators were included in the same analysis. The current results support the view that psychopathy is a quantitative construct on which people differ in degree (\"more of\" or \"less of\") rather than a qualitative construct that assigns people to distinct categories (\"either/or\"). Continued development of the psychopathy construct may depend on our ability to identify, understand, and make effective use of its apparent continuous latent structure.",
   "abstract_source": "pubmed",
   "cited_by_count": 67,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4293248/pdf/nihms636365.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/25364941/",
   "keywords": [],
   "links": [
@@ -11000,7 +11000,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "stratton2015neurobiology",
@@ -11060,7 +11060,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "reidy2015why",
@@ -11444,8 +11444,8 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a personality disorder characterized by callous lack of empathy, impulsive antisocial behavior, and criminal recidivism. Here, we performed the largest diffusion tensor imaging (DTI) study of incarcerated criminal offenders to date (N = 147) to determine whether psychopathy severity is linked to the microstructural integrity of major white matter tracts in the brain. Consistent with the results of previous studies in smaller samples, we found that psychopathy was associated with reduced fractional anisotropy in the right uncinate fasciculus (UF; the major white matter tract connecting ventral frontal and anterior temporal cortices). We found no such association in the left UF or in adjacent frontal or temporal white matter tracts. Moreover, the right UF finding was specifically related to the interpersonal features of psychopathy (glib superficial charm, grandiose sense of self-worth, pathological lying, manipulativeness), rather than the affective, antisocial, or lifestyle features. These results indicate a neural marker for this key dimension of psychopathic symptomatology.",
   "abstract_source": "pubmed",
-  "cited_by_count": 108,
-  "oa_url": null,
+  "cited_by_count": 110,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4583354/pdf/HBM-36-4202.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26219745/",
   "keywords": [
    "amygdala",
@@ -11490,7 +11490,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "steele2015multimodal",
@@ -11531,7 +11531,7 @@
   "openalex_id": null,
   "abstract": "Rearrest has been predicted by hemodynamic activity in the anterior cingulate cortex (ACC) during error-processing (Aharoni et al., 2013). Here, we evaluate the predictive power after adding an additional imaging modality in a subsample of 45 incarcerated males from Aharoni et al. (2013). Event-related potentials (ERPs) and hemodynamic activity were collected during a Go/NoGo response inhibition task. Neural measures of error-processing were obtained from the ACC and two ERP components, the error-related negativity (ERN/Ne) and the error positivity (Pe). Measures from the Pe and ACC differentiated individuals who were and were not subsequently rearrested. Cox regression, logistic regression, and support vector machine (SVM) neuroprediction models were calculated. Each of these models proved successful in predicting rearrest and SVM provided the strongest results. Multimodal neuroprediction SVM models with out of sample cross-validating accurately predicted rearrest (83.33%). Offenders with increased Pe amplitude and decreased ACC activation, suggesting abnormal error-processing, were at greatest risk of rearrest.",
   "abstract_source": "pubmed",
-  "cited_by_count": 49,
+  "cited_by_count": 51,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2015.00425/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26283947/",
   "keywords": [
@@ -11577,7 +11577,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "yoder2015neural",
@@ -11652,7 +11652,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "walters2015limbic",
@@ -11683,7 +11683,7 @@
   "abstract": "The purpose of this study was to determine whether scores on two temperament dimensions (fearlessness and disinhibition) correlated differentially with gray matter volumes in two limbic regions (amygdala and hippocampus). It was predicted that the fearlessness dimension would correlate with low gray matter volumes in the amygdala and the disinhibition dimension would correlate with low gray matter volumes in the hippocampus after controlling for age, IQ, regular substance use, and total brain volume. Participants were 191 male adolescents (age range=13-19 years) incarcerated in a maximum-security juvenile facility. Structural magnetic resonance imaging (MRI) analysis of the limbic and paralimbic regions of the brain was conducted. The temperament dimensions were estimated with items from the Psychopathy Checklist: Youth Version (PCL: YV: Forth et al., 2003). Analyses showed that the fearlessness dimension correlated negatively with gray matter volumes in the amygdala and the disinhibition dimension correlated negatively with gray matter volumes in the hippocampus but not vice versa. These findings provide preliminary support for the construct validity of the fearlessness and disinhibition temperament dimensions and offer confirmatory evidence for involvement of the amygdala and hippocampus in fear conditioning and behavioral inhibition, respectively.",
   "abstract_source": "pubmed",
   "cited_by_count": 58,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4655149/pdf/nihms722575.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26363777/",
   "keywords": [
    "Amygdala",
@@ -11729,7 +11729,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "caldwell2015abnormal",
@@ -12118,7 +12118,7 @@
   "abstract": "BACKGROUND: U.S. nationwide estimates indicate that 50% to 80% of prisoners have a history of substance abuse or dependence. Tailoring substance abuse treatment to specific needs of incarcerated individuals could improve effectiveness of treating substance dependence and preventing drug abuse relapse. We tested whether pretreatment neural measures of a response inhibition (Go/NoGo) task would predict which individuals would or would not complete a 12-week cognitive behavioral substance abuse treatment program. METHODS: Adult incarcerated participants (n = 89; women n = 55) who volunteered for substance abuse treatment performed a Go/NoGo task while event-related potentials (ERPs) were recorded. Stimulus- and response-locked ERPs were compared between participants who completed (n = 68; women = 45) and discontinued (n = 21; women = 10) treatment. RESULTS: As predicted, stimulus-locked P2, response-locked error-related negativity (ERN/Ne), and response-locked error positivity (Pe), measured with windowed time-domain and principal component analysis, differed between groups. Using logistic regression and support-vector machine (i.e., pattern classifiers) models, P2 and Pe predicted treatment completion above and beyond other measures (i.e., N2, P300, ERN/Ne, age, sex, IQ, impulsivity, depression, anxiety, motivation for change, and years of drug abuse). CONCLUSIONS: Participants who discontinued treatment exhibited deficiencies in sensory gating, as indexed by smaller P2; error-monitoring, as indexed by smaller ERN/Ne; and adjusting response strategy posterror, as indexed by larger Pe. The combination of P2 and Pe reliably predicted 83.33% of individuals who discontinued treatment. These results may help in the development of individualized therapies, which could lead to more favorable, long-term outcomes.",
   "abstract_source": "pubmed",
   "cited_by_count": 73,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3984370/pdf/nihms542072.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24238783/",
   "keywords": [
    "Drug treatment",
@@ -12165,7 +12165,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "castro2014multiple",
@@ -12924,8 +12924,8 @@
   "openalex_id": null,
   "abstract": "A recently published study by the present authors reported evidence that functional changes in the anterior cingulate cortex within a sample of 96 criminal offenders who were engaged in a Go/No-Go impulse control task significantly predicted their rearrest following release from prison. In an extended analysis, we use discrimination and calibration techniques to test the accuracy of these predictions relative to more traditional models and their ability to generalize to new observations in both full and reduced models. Modest to strong discrimination and calibration accuracy were found, providing additional support for the utility of neurobiological measures in predicting rearrest.",
   "abstract_source": "pubmed",
-  "cited_by_count": 45,
-  "oa_url": null,
+  "cited_by_count": 46,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4059067/pdf/nihms583995.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24720689/",
   "keywords": [
    "Anterior cingulate",
@@ -12969,7 +12969,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-16"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "steele2014large",
@@ -13058,7 +13058,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "cope2014paralimbic",
@@ -13509,8 +13509,8 @@
   "openalex_id": null,
   "abstract": "",
   "abstract_source": null,
-  "cited_by_count": 66,
-  "oa_url": null,
+  "cited_by_count": 67,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4567261/pdf/nihms639756.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26379315/",
   "keywords": [],
   "links": [
@@ -13549,7 +13549,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-16"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "juarez2013intrinsic",
@@ -13755,7 +13755,7 @@
   "abstract": "Multimodal fusion is an effective approach to better understand brain diseases. However, most such instances have been limited to pair-wise fusion; because there are often more than two imaging modalities available per subject, there is a need for approaches that can combine multiple datasets optimally. In this paper, we extended our previous two-way fusion model called \"multimodal CCA+joint ICA\", to three or N-way fusion, that enables robust identification of correspondence among N data types and allows one to investigate the important question of whether certain disease risk factors are shared or distinct across multiple modalities. We compared \"mCCA+jICA\" with its alternatives in a 3-way fusion simulation and verified its advantages in both decomposition accuracy and modal linkage detection. We also applied it to real functional Magnetic Resonance Imaging (fMRI)-Diffusion Tensor Imaging (DTI) and structural MRI fusion to elucidate the abnormal architecture underlying schizophrenia (n=97) relative to healthy controls (n=116). Both modality-common and modality-unique abnormal regions were identified in schizophrenia. Specifically, the visual cortex in fMRI, the anterior thalamic radiation (ATR) and forceps minor in DTI, and the parietal lobule, cuneus and thalamus in sMRI were linked and discriminated between patients and controls. One fMRI component with regions of activity in motor cortex and superior temporal gyrus individually discriminated schizophrenia from controls. Finally, three components showed significant correlation with duration of illness (DOI), suggesting that lower gray matter volumes in parietal, frontal, and temporal lobes and cerebellum are associated with increased DOI, along with white matter disruption in ATR and cortico-spinal tracts. Findings suggest that the identified fractional anisotropy changes may relate to the corresponding functional/structural changes in the brain that are thought to play a role in the clinical expression of schizophrenia. The proposed \"mCCA+jICA\" method showed promise for elucidating the joint or coupled neuronal abnormalities underlying mental illnesses and improves our understanding of the disease process.",
   "abstract_source": "pubmed",
   "cited_by_count": 157,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3897558/pdf/nihms-418130.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23108278/",
   "keywords": [
    "DTI",
@@ -13801,7 +13801,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "yu2013disrupted",
@@ -13882,7 +13882,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "aharoni2013evading",
@@ -14257,7 +14257,7 @@
   "openalex_id": null,
   "abstract": "Identification of factors that predict recurrent antisocial behavior is integral to the social sciences, criminal justice procedures, and the effective treatment of high-risk individuals. Here we show that error-related brain activity elicited during performance of an inhibitory task prospectively predicted subsequent rearrest among adult offenders within 4 y of release (N = 96). The odds that an offender with relatively low anterior cingulate activity would be rearrested were approximately double that of an offender with high activity in this region, holding constant other observed risk factors. These results suggest a potential neurocognitive biomarker for persistent antisocial behavior.",
   "abstract_source": "pubmed",
-  "cited_by_count": 387,
+  "cited_by_count": 391,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23536303/",
   "keywords": [],
@@ -14296,7 +14296,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-16"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "decety2013brain",
@@ -14457,7 +14457,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "schaichborg2013subcomponents",
@@ -14537,7 +14537,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "arbabshirani2013classification",
@@ -14835,7 +14835,7 @@
   "abstract": "Altered topological properties of brain connectivity networks have emerged as important features of schizophrenia. The aim of this study was to investigate how the state-related modulations to graph measures of functional integration and functional segregation brain networks are disrupted in schizophrenia. Firstly, resting state and auditory oddball discrimination (AOD) fMRI data of healthy controls (HCs) and schizophrenia patients (SZs) were decomposed into spatially independent components (ICs) by group independent component analysis (ICA). Then, weighted positive and negative functional integration (inter-component networks) and functional segregation (intra-component networks) brain networks were built in each subject. Subsequently, connectivity strength, clustering coefficient, and global efficiency of all brain networks were statistically compared between groups (HCs and SZs) in each state and between states (rest and AOD) within group. We found that graph measures of negative functional integration brain network and several positive functional segregation brain networks were altered in schizophrenia during AOD task. The metrics of positive functional integration brain network and one positive functional segregation brain network were higher during the resting state than during the AOD task only in HCs. These findings imply that state-related characteristics of both functional integration and functional segregation brain networks are impaired in schizophrenia which provides new insight into the altered brain performance in this brain disorder.",
   "abstract_source": "pubmed",
   "cited_by_count": 50,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3839349/pdf/nihms527052.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24094882/",
   "keywords": [
    "Brain graph",
@@ -14879,7 +14879,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "larson2013interplay",
@@ -15575,7 +15575,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "nadelhoffer2012neuroprediction",
@@ -16308,7 +16308,7 @@
   "abstract": "We investigate lateral differences in the intrinsic fluctuations comprising the default mode network (DMN) for healthy controls (HCs) and patients with schizophrenia (SZ), both during rest and during an auditory oddball (AOD) task. Our motivation for this study comes from multiple prior hypotheses of disturbed hemispheric asymmetry in SZ and more recently observed lateral abnormalities in the DMN for SZ during AOD. We hypothesized that significant lateral differences would be found in HCs during both rest and AOD, and SZ would show differences from HCs due to hemispheric dysfunction. Our study examined 28 HCs and 28 outpatients with schizophrenia. The scans were conducted on a Siemens Allegra 3T dedicated head scanner. There were numerous crossgroup lateral fluctuations that were found in both AOD and rest. During the resting state, within-group results showed the largest functional asymmetries in the inferior parietal lobule for HCs, whereas functional asymmetries were seen in posterior cingulate gyrus for SZ. Comparing asymmetries between groups, in resting state and/or performing AOD, areas showing significant differences between group (HC > SZ) included inferior parietal lobule and posterior cingulate. Our results support the hypothesis that schizophrenia is characterized by abnormal hemispheric asymmetry. Secondly, the number of similarities in crossgroup AOD and rest data suggests that neurological disruptions in SZ that may cause evoked symptoms are also detectable in SZ during resting conditions. Furthermore, the results suggest a reduction in activity in language-related areas for SZ compared to HCs during rest.",
   "abstract_source": "pubmed",
   "cited_by_count": 72,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056084/pdf/HBM-32-654.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21391254/",
   "keywords": [],
   "links": [
@@ -16346,7 +16346,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "claus2011neural",
@@ -16464,7 +16464,7 @@
   "openalex_id": null,
   "abstract": "Diverse structural and functional brain alterations have been identified in both schizophrenia and bipolar disorder, but with variable replicability, significant overlap and often in limited number of subjects. In this paper, we aimed to clarify differences between bipolar disorder and schizophrenia by combining fMRI (collected during an auditory oddball task) and diffusion tensor imaging (DTI) data. We proposed a fusion method, \"multimodal CCA+ joint ICA\", which increases flexibility in statistical assumptions beyond existing approaches and can achieve higher estimation accuracy. The data collected from 164 participants (62 healthy controls, 54 schizophrenia and 48 bipolar) were extracted into \"features\" (contrast maps for fMRI and fractional anisotropy (FA) for DTI) and analyzed in multiple facets to investigate the group differences for each pair-wised groups and each modality. Specifically, both patient groups shared significant dysfunction in dorsolateral prefrontal cortex and thalamus, as well as reduced white matter (WM) integrity in anterior thalamic radiation and uncinate fasciculus. Schizophrenia and bipolar subjects were separated by functional differences in medial frontal and visual cortex, as well as WM tracts associated with occipital and frontal lobes. Both patients and controls showed similar spatial distributions in motor and parietal regions, but exhibited significant variations in temporal lobe. Furthermore, there were different group trends for age effects on loading parameters in motor cortex and multiple WM regions, suggesting that brain dysfunction and WM disruptions occurred in identified regions for both disorders. Most importantly, we can visualize an underlying function-structure network by evaluating the joint components with strong links between DTI and fMRI. Our findings suggest that although the two patient groups showed several distinct brain patterns from each other and healthy controls, they also shared common abnormalities in prefrontal thalamic WM integrity and in frontal brain mechanisms.",
   "abstract_source": "pubmed",
-  "cited_by_count": 279,
+  "cited_by_count": 281,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3129373/pdf/nihms297883.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21640835/",
   "keywords": [],
@@ -16504,7 +16504,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "aharoni2011disparities",
@@ -16615,7 +16615,7 @@
   "openalex_id": null,
   "abstract": "How people judge something to be morally right or wrong is a fundamental question of both the sciences and the humanities. Here we aim to identify the neural processes that underlie the specific conclusion that something is morally wrong. To do this, we introduce a novel distinction between \"moral deliberation,\" or the weighing of moral considerations, and the formation of a \"moral verdict,\" or the commitment to one moral conclusion. We predict and identify hemodynamic activity in the bilateral anterior insula and basal ganglia that correlates with committing to the moral verdict \"this is morally wrong\" as opposed to \"this is morally not-wrong,\" a finding that is consistent with research from economic decision-making. Using comparisons of deliberation-locked vs. verdict-locked analyses, we also demonstrate that hemodynamic activity in high-level cortical regions previously implicated in morality--including the ventromedial prefrontal cortex, posterior cingulate cortex, and temporoparietal junction--correlates primarily with moral deliberation as opposed to moral verdicts. These findings provide new insights into what types of processes comprise the enterprise of moral judgment, and in doing so point to a framework for resolving why some clinical patients, including psychopaths, may have intact moral judgment but impaired moral behavior.",
   "abstract_source": "pubmed",
-  "cited_by_count": 53,
+  "cited_by_count": 56,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3176943/pdf/nihms273803.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21590588/",
   "keywords": [],
@@ -16653,7 +16653,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "shannon2011premotor",
@@ -16705,7 +16705,7 @@
   "openalex_id": null,
   "abstract": "Teenagers are often impulsive. In some cases this is a phase of normal development; in other cases impulsivity contributes to criminal behavior. Using functional magnetic resonance imaging, we examined resting-state functional connectivity among brain systems and behavioral measures of impulsivity in 107 juveniles incarcerated in a high-security facility. In less-impulsive juveniles and normal controls, motor planning regions were correlated with brain networks associated with spatial attention and executive control. In more-impulsive juveniles, these same regions correlated with the default-mode network, a constellation of brain areas associated with spontaneous, unconstrained, self-referential cognition. The strength of these brain-behavior relationships was sufficient to predict impulsivity scores at the individual level. Our data suggest that increased functional connectivity of motor-planning regions with networks subserving unconstrained, self-referential cognition, rather than those subserving executive control, heightens the predisposition to impulsive behavior in juvenile offenders. To further explore the relationship between impulsivity and neural development, we studied functional connectivity in the same motor-planning regions in 95 typically developing individuals across a wide age span. The change in functional connectivity with age mirrored that of impulsivity: younger subjects tended to exhibit functional connectivity similar to the more-impulsive incarcerated juveniles, whereas older subjects exhibited a less-impulsive pattern. This observation suggests that impulsivity in the offender population is a consequence of a delay in typical development, rather than a distinct abnormality.",
   "abstract_source": "pubmed",
-  "cited_by_count": 150,
+  "cited_by_count": 152,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3131347/pdf/pnas.201108241.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21709236/",
   "keywords": [],
@@ -16746,7 +16746,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "harenski2011emotion",
@@ -16953,7 +16953,7 @@
   "openalex_id": null,
   "abstract": "Aberrant topological properties of small-world human brain networks in patients with schizophrenia (SZ) have been documented in previous neuroimaging studies. Aberrant functional network connectivity (FNC, temporal relationships among independent component time courses) has also been found in SZ by a previous resting state functional magnetic resonance imaging (fMRI) study. However, no study has yet determined if topological properties of FNC are also altered in SZ. In this study, small-world network metrics of FNC during the resting state were examined in both healthy controls (HCs) and SZ subjects. FMRI data were obtained from 19 HCs and 19 SZ. Brain images were decomposed into independent components (ICs) by group independent component analysis (ICA). FNC maps were constructed via a partial correlation analysis of ICA time courses. A set of undirected graphs were built by thresholding the FNC maps and the small-world network metrics of these maps were evaluated. Our results demonstrated significantly altered topological properties of FNC in SZ relative to controls. In addition, topological measures of many ICs involving frontal, parietal, occipital and cerebellar areas were altered in SZ relative to controls. Specifically, topological measures of whole network and specific components in SZ were correlated with scores on the negative symptom scale of the Positive and Negative Symptom Scale (PANSS). These findings suggest that aberrant architecture of small-world brain topology in SZ consists of ICA temporally coherent brain networks.",
   "abstract_source": "pubmed",
-  "cited_by_count": 155,
+  "cited_by_count": 156,
   "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0025423&type=printable",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21980454/",
   "keywords": [],
@@ -16991,7 +16991,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "khullar2011ica",
@@ -17247,7 +17247,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "calhoun2011exploring",
@@ -17376,7 +17376,7 @@
   "openalex_id": null,
   "abstract": "Neuroimaging studies have shown that functional brain networks composed from select regions of interest have a modular community structure. However, the organization of functional network connectivity (FNC), comprising a purely data-driven network built from spatially independent brain components, is not yet clear. The aim of this study is to explore the modular organization of FNC in both healthy controls (HCs) and patients with schizophrenia (SZs). Resting state functional magnetic resonance imaging data of HCs and SZs were decomposed into independent components (ICs) by group independent component analysis (ICA). Then weighted brain networks (in which nodes are brain components) were built based on correlations between ICA time courses. Clustering coefficients and connectivity strength of the networks were computed. A dynamic branch cutting algorithm was used to identify modules of the FNC in HCs and SZs. Results show stronger connectivity strength and higher clustering coefficient in HCs with more and smaller modules in SZs. In addition, HCs and SZs had some different hubs. Our findings demonstrate altered modular architecture of the FNC in schizophrenia and provide insights into abnormal topological organization of intrinsic brain networks in this mental illness.",
   "abstract_source": "pubmed",
-  "cited_by_count": 91,
+  "cited_by_count": 92,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnsys.2011.00103/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22275887/",
   "keywords": [
@@ -17421,7 +17421,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "harenski2010reactive",
@@ -18406,7 +18406,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Prior studies have suggested unique patterns of neural activity associated with compulsive hoarding. However, to date no studies have examined the process of making actual decisions about whether to keep or discard possessions in patients with hoarding symptoms. An increasing body of clinical data and experimental psychopathology research suggests that hoarding is associated with impaired decision making; therefore, it is important to understand the neural underpinnings of decision-making abnormalities in hoarding patients. METHOD: Twelve adult patients diagnosed with compulsive hoarding, 17% of whom also met criteria for obsessive-compulsive disorder (OCD), and 12 matched healthy controls underwent functional magnetic resonance imaging (fMRI) while making decisions about whether or not to discard personal paper items (e.g. junk mail) brought to the laboratory as well as control items that did not belong to them. Items were either saved or destroyed following each decision. RESULTS: When deciding about whether to keep or discard personal possessions, compulsive hoarding participants displayed excessive hemodynamic activity in lateral orbitofrontal cortex and parahippocampal gyrus. Among hoarding participants, decisions to keep personal possessions were associated with greater activity in superior temporal gyrus, middle temporal gyrus, medial frontal gyrus, anterior cingulate cortex, precentral gyrus, and cerebellum than were decisions to discard personal possessions. CONCLUSIONS: These results provide partial support for an emerging model of compulsive hoarding based on complications of the decision-making process. They also suggest that compulsive hoarding may be characterized by focal deficits in the processing of reward and changes in reward contingencies, particularly when these are perceived to be punishing.",
   "abstract_source": "pubmed",
-  "cited_by_count": 165,
+  "cited_by_count": 167,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18485263/",
   "keywords": [],
@@ -18440,7 +18440,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "stevens2009brain",
@@ -18476,7 +18476,7 @@
   "openalex_id": null,
   "abstract": "Previous studies suggest that the anterior cingulate and other prefrontal brain regions might form a functionally-integrated error detection network in the human brain. This study examined whole brain functional connectivity to both correct and incorrect button presses using independent component analysis (ICA) of functional magnetic resonance imaging (fMRI) data collected from 25 adolescent and 25 adult healthy participants (ages 11-37) performing a visual Go/No-Go task. Correct responses engaged a network comprising left lateral prefrontal cortex, left postcentral gyrus/inferior parietal lobule, striatum, and left cerebellum. In contrast, a similar network was uniquely engaged during errors, but this network was not integrated with activity in regions believed to be engaged for higher-order cognitive control over behavior. A medial/dorsolateral prefrontal-parietal neural network responded to all No-Go stimuli, but with significantly greater activity to errors. ICA analyses also identified a third error-related circuit comprised of anterior temporal lobe, limbic, and pregenual cingulate cortices, possibly representing an affective response to errors. There were developmental differences in error-processing activity within many of these neural circuits, typically reflecting greater hemodynamic activation in adults. These findings characterize the spatial structure of neural networks underlying error commission and identify neurobiological differences between adolescents and adults.",
   "abstract_source": "pubmed",
-  "cited_by_count": 120,
+  "cited_by_count": 121,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.20478",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/17979124/",
   "keywords": [],
@@ -18514,7 +18514,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "shane2009double",
@@ -18590,7 +18590,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "liu2009genetic",
@@ -18853,7 +18853,7 @@
   "openalex_id": null,
   "abstract": "Recent work suggests that a generalized error monitoring circuit, which shows heightened activation when one commits an error in goal-directed behavior, may exhibit synonymous activity when one watches another person commit a similar goal-directed error. In the present study, fMRI was utilized to compare and contrast those regions that show sensitivity to the performance, and to the observation, of committed errors. Participants performed a speeded go/no-go task and also observed a video of another person performing the same task. Dorsal anterior cingulate, orbitofrontal cortex, and supplementary motor regions were commonly activated to both performed and observed errors, providing evidence for common neural circuitry underlying the processing of one's own and another's mistakes. In addition, several regions, including inferior parietal cortex and anterorostral and ventral cinguli, did not show activation during performed errors, but were instead uniquely activated by the observation of another's mistakes. The unique nature of these 'observer-related' activations suggests that these regions, while of potential import towards recognition of another's errors, are not core to circuitry underlying error monitoring. Rather, we suggest that these regions may represent components of a distributed network important for the representation and interpretation of complex social actions.",
   "abstract_source": "pubmed",
-  "cited_by_count": 84,
+  "cited_by_count": 86,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2593145/pdf/nihms63382.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18534868/",
   "keywords": [],
@@ -18891,7 +18891,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "kim2008hybrid",
@@ -19670,7 +19670,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "shane2007psychopathy2",
@@ -19731,7 +19731,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "reis2007emotional",
@@ -19916,7 +19916,7 @@
   "openalex_id": null,
   "abstract": "This study provides the first description of neural network dynamics associated with response inhibition in healthy adolescents and adults. Functional and effective connectivity analyses of whole brain hemodynamic activity elicited during performance of a Go/No-Go task were used to identify functionally integrated neural networks and characterize their causal interactions. Three response inhibition circuits formed a hierarchical, inter-dependent system wherein thalamic modulation of input to premotor cortex by fronto-striatal regions led to response suppression. Adolescents differed from adults in the degree of network engagement, regional fronto-striatal-thalamic connectivity, and network dynamics. We identify and characterize several age-related differences in the function of neural circuits that are associated with behavioral performance changes across adolescent development.",
   "abstract_source": "pubmed",
-  "cited_by_count": 268,
+  "cited_by_count": 270,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2266817/pdf/nihms25274.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/17467816/",
   "keywords": [],
@@ -19956,7 +19956,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "stevens2007functional",
@@ -19992,7 +19992,7 @@
   "openalex_id": null,
   "abstract": "Theories of mental timekeeping suggest frontostriatal networks may mediate performance of tasks requiring precise timing. We assessed whether frontostriatal networks are functionally integrated during the performance of timing tasks. Functional magnetic resonance imaging (fMRI) data from 31 healthy adults were collected during performance of several different types of discrete interval timing tasks. Independent component analysis (ICA) was used to examine functional connectivity within frontostriatal circuits. ICA identifies groups of spatially discrete brain regions sharing similar patterns of hemodynamic signal change over time. The results confirm the existence of a frontostriatal neural timing circuit that includes anterior cingulate gyrus, supplementary motor area, bilateral anterior insula, bilateral putamen/globus pallidus, bilateral thalamus, and right superior temporal gyrus and supramarginal gyrus. Several other distinct neural circuits were identified that may represent the neurobiological substrates of different information processing stages of mental timekeeping. Small areas of right cerebellum were engaged in several of these circuits, suggesting that cerebellar function may be important in, but not the primary substrate of, the mental timing tasks used in this experiment. These findings are discussed within the context of current biological and information processing models of neural timekeeping.",
   "abstract_source": "pubmed",
-  "cited_by_count": 153,
+  "cited_by_count": 154,
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.20285?download=true",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/16944489/",
   "keywords": [],
@@ -20030,7 +20030,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "hejnar2007interparticipant",
@@ -20170,7 +20170,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "stevens2006hemodynamics",
@@ -20245,7 +20245,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "calhoun2006neuronal",
@@ -21278,8 +21278,8 @@
   "openalex_id": null,
   "abstract": "Evidence from neuroimaging studies suggests that the right hemisphere of the human brain might be more specialized for attention than the left hemisphere. However, differences between right and left hemisphere in the magnitude of hemodynamic activity (i.e., 'functional asymmetry') rarely have been explicitly examined in previous neuroimaging studies of attention. This study used a new voxel-based comparison method to examine hemispheric differences in the amplitude of the hemodynamic response in response to infrequent target, infrequent novel, and frequent standard stimuli during an event-related fMRI auditory oddball task in 100 healthy adult participants. Processing of low probability task-relevant target stimuli, or 'oddballs', and low probability task-irrelevant novel stimuli is believed to engage in orienting and attentional processes. It was hypothesized that greater right-hemisphere activation compared to left would be observed to infrequent target and novel stimuli. Consistent with predictions, greater right hemisphere than left frontal, temporal, and parietal lobe activity was observed for target detection and novelty processing. Moreover, asymmetry effects did not differ with respect to age or gender of the participants. The results (1) support the proposal that the right hemisphere is differentially engaged in processing salient stimuli and (2) demonstrate the successful use of a new voxel-based laterality analysis technique for fMRI data.",
   "abstract_source": "pubmed",
-  "cited_by_count": 123,
-  "oa_url": null,
+  "cited_by_count": 125,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2759643/pdf/nihms-136926.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15955488/",
   "keywords": [],
   "links": [
@@ -21317,7 +21317,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "kiehl2005adaptive",
@@ -21536,7 +21536,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "bates2004state",
@@ -22949,7 +22949,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "kiehl2001limbic",
@@ -23369,7 +23369,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-20"
  },
  {
   "id": "mcdonald1999event",
