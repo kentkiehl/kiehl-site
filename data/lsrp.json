@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "source": "OpenAlex",
  "work": "W4243098981",
  "dedication": {
@@ -104,8 +104,8 @@
   }
  ],
  "stats": {
-  "cited_by": 2230,
-  "citing_with_country": 2084,
+  "cited_by": 2252,
+  "citing_with_country": 2101,
   "n_countries": 77
  },
  "papers": [
@@ -116,7 +116,7 @@
    "journal": "Journal of Personality and Social Psychology",
    "vol": "68(1), 151–158",
    "doi": "10.1037/0022-3514.68.1.151",
-   "cites": 2230,
+   "cites": 2252,
    "note": "The original paper"
   },
   {
@@ -126,7 +126,7 @@
    "journal": "Personality and Individual Differences",
    "vol": "31(7), 1021–1038",
    "doi": "10.1016/s0191-8869(00)00178-1",
-   "cites": 365,
+   "cites": 369,
    "note": ""
   },
   {
@@ -136,7 +136,7 @@
    "journal": "Law and Human Behavior",
    "vol": "35(6), 440–451",
    "doi": "10.1007/s10979-010-9249-x",
-   "cites": 244,
+   "cites": 245,
    "note": ""
   },
   {
@@ -146,7 +146,7 @@
    "journal": "Assessment",
    "vol": "15(4), 450–463",
    "doi": "10.1177/1073191108316888",
-   "cites": 173,
+   "cites": 177,
    "note": ""
   },
   {
@@ -156,7 +156,7 @@
    "journal": "Assessment",
    "vol": "15(4), 464–482",
    "doi": "10.1177/1073191108319043",
-   "cites": 158,
+   "cites": 159,
    "note": ""
   },
   {
@@ -166,7 +166,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "90(5), 491–498",
    "doi": "10.1080/00223890802248828",
-   "cites": 122,
+   "cites": 123,
    "note": ""
   },
   {
@@ -176,7 +176,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "98(2), 155–168",
    "doi": "10.1080/00223891.2015.1068176",
-   "cites": 108,
+   "cites": 109,
    "note": ""
   },
   {
@@ -186,7 +186,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "101(5), 481–492",
    "doi": "10.1080/00223891.2018.1519830",
-   "cites": 71,
+   "cites": 72,
    "note": ""
   },
   {
@@ -206,7 +206,7 @@
    "journal": "Journal of Personality Assessment",
    "vol": "96(4), 459–464",
    "doi": "10.1080/00223891.2013.865196",
-   "cites": 40,
+   "cites": 41,
    "note": ""
   },
   {
@@ -216,7 +216,7 @@
    "journal": "Personality and Individual Differences",
    "vol": "53(8), 1002–1006",
    "doi": "10.1016/j.paid.2012.07.014",
-   "cites": 39,
+   "cites": 40,
    "note": ""
   }
  ],
@@ -381,22 +381,22 @@
   [
    "US",
    "United States",
-   813
+   817
   ],
   [
    "GB",
    "United Kingdom",
-   278
+   281
   ],
   [
    "CA",
    "Canada",
-   231
+   234
   ],
   [
    "AU",
    "Australia",
-   148
+   149
   ],
   [
    "NL",
@@ -529,6 +529,16 @@
    9
   ],
   [
+   "MX",
+   "Mexico",
+   8
+  ],
+  [
+   "PK",
+   "Pakistan",
+   8
+  ],
+  [
    "ZA",
    "South Africa",
    8
@@ -539,18 +549,8 @@
    7
   ],
   [
-   "MX",
-   "Mexico",
-   7
-  ],
-  [
    "NG",
    "Nigeria",
-   7
-  ],
-  [
-   "PK",
-   "Pakistan",
    7
   ],
   [
@@ -654,6 +654,11 @@
    3
   ],
   [
+   "BD",
+   "Bangladesh",
+   2
+  ],
+  [
    "CL",
    "Chile",
    2
@@ -712,11 +717,6 @@
    "YE",
    "Yemen",
    2
-  ],
-  [
-   "BD",
-   "Bangladesh",
-   1
   ],
   [
    "CR",
@@ -815,7 +815,7 @@
   ],
   [
    "2008",
-   40
+   41
   ],
   [
    "2009",
@@ -823,7 +823,7 @@
   ],
   [
    "2010",
-   49
+   50
   ],
   [
    "2011",
@@ -831,7 +831,7 @@
   ],
   [
    "2012",
-   80
+   79
   ],
   [
    "2013",
@@ -839,7 +839,7 @@
   ],
   [
    "2014",
-   111
+   112
   ],
   [
    "2015",
@@ -851,15 +851,15 @@
   ],
   [
    "2017",
-   123
+   124
   ],
   [
    "2018",
-   151
+   152
   ],
   [
    "2019",
-   137
+   138
   ],
   [
    "2020",
@@ -867,7 +867,7 @@
   ],
   [
    "2021",
-   115
+   118
   ],
   [
    "2022",
@@ -875,19 +875,19 @@
   ],
   [
    "2023",
-   120
+   121
   ],
   [
    "2024",
-   120
+   122
   ],
   [
    "2025",
-   96
+   99
   ],
   [
    "2026",
-   95
+   98
   ]
  ],
  "multilingual": {
