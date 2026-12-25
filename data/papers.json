@@ -2748,7 +2748,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "cazala2022hormonal",
@@ -2998,7 +2998,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "cook2022psychopathy",
@@ -3612,7 +3612,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-21"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "allen2022hemodynamic",
@@ -4153,7 +4153,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "yoder2021neural",
@@ -4238,7 +4238,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "kolla2021brain",
@@ -4918,7 +4918,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "reynolds2020relationship",
@@ -5779,7 +5779,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "deming2020psychopathy",
@@ -6196,7 +6196,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "anderson2019machine",
@@ -6356,7 +6356,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "dargis2019development",
@@ -6753,7 +6753,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "caldwell2019structural",
@@ -7200,7 +7200,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "maurer2019adolescent",
@@ -7381,7 +7381,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "harenski2018functional",
@@ -7631,7 +7631,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "deming2018psychopathic",
@@ -7945,7 +7945,7 @@
   "openalex_id": null,
   "abstract": "Mild traumatic brain injury (mTBI) can result in symptoms that affect a person's cognitive and social abilities. Improvements in diagnostic methodologies are necessary given that current clinical techniques have limited accuracy and are solely based on self-reports. Recently, resting state functional network connectivity (FNC) has shown potential as an important imaging modality for the development of mTBI biomarkers. The present work explores the use of dynamic functional network connectivity (dFNC) for mTBI detection. Forty eight mTBI patients (24 males) and age-gender matched healthy controls were recruited. We identified a set of dFNC states and looked at the possibility of using each state to classify subjects in mTBI patients and healthy controls. A linear support vector machine was used for classification and validated using leave-one-out cross validation. One of the dFNC states achieved a high classification performance of 92% using the area under the curve method. A series of t-test analysis revealed significant dFNC increases between cerebellum and sensorimotor networks. This significant increase was detected in the same dFNC state useful for classification. Results suggest that dFNC can be used to identify optimal dFNC states for classification excluding those that does not contain useful features.",
   "abstract_source": "pubmed",
-  "cited_by_count": 107,
+  "cited_by_count": 108,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/30034999/",
   "keywords": [
@@ -7990,7 +7990,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "eisenbarth2018structural",
@@ -8398,7 +8398,7 @@
   "openalex_id": null,
   "abstract": "Adults with psychopathy have a high propensity for substance abuse, generally starting from a young age. This investigation tested hypotheses about differences in the neural responses associated with drug craving among high-risk young offenders with histories of abuse of stimulants and other drugs as a function of psychopathic traits. Fifty-four male adolescents (44 with a history of stimulant abuse and 10 controls) incarcerated at a maximum-security facility (M age = 17.08 years) completed a drug-cue exposure task while brain hemodynamic activity was monitored using functional magnetic resonance imaging (fMRI) with a mobile MRI scanner stationed at the facility. Psychopathic traits were assessed using the Hare Psychopathy Checklist: Youth Version (PCL:YV). In the stimulant abuser group, drug cues elicited activity in classic reward circuitry. Consistent with studies of adult psychopathic traits and substance abuse, there was a negative association between PCL-YV scores and hemodynamic response related to drug craving in the amygdala and ACC in youth with a history of stimulant abuse. However, there were considerably more negative associations between the PCL:YV and hemodynamic response among youth than adults and this was primarily due to callous-unemotional traits rather than interpersonal or behavioral traits. The implications for how personality traits modulate motivations for drug-seeking behavior among adolescent offenders are discussed.",
   "abstract_source": "pubmed",
-  "cited_by_count": 30,
+  "cited_by_count": 31,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5949254/pdf/nihms919876.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/29130147/",
   "keywords": [
@@ -8446,7 +8446,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "abe2018reduced",
@@ -8602,7 +8602,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "weywadt2017neural",
@@ -8675,7 +8675,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "vergara2017detection",
@@ -8758,7 +8758,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "harenski2017socio",
@@ -8979,7 +8979,7 @@
   "openalex_id": null,
   "abstract": "The present study examined the association between psychopathic traits and functional connectivity in 177 incarcerated male adolescents. We hypothesized that psychopathic symptoms would be associated with functional connectivity within networks encompassing limbic and paralimbic regions, such as the default mode (DMN), salience networks (SN), and executive control network (ECN). The present sample was drawn from the Southwest Advanced Neuroimaging Cohort, Youth sample, and from research at a youth detention facility in Wisconsin. All participants were scanned at maximum-security facilities. Psychopathic traits were assessed using Hare's Psychopathy Checklist-Youth Version. Resting-state networks were computed using group Independent Component Analysis. Associations between psychopathic traits and resting-state connectivity were assessed using Mancova analyses. PCL-YV Total score and Factor 1 score (interpersonal and affective traits) were associated with the power spectra of the DMN. Factor 1 score was associated with SN and ECN spatial maps. Factor 2 score (lifestyle and antisocial traits) was associated with spatial map of the ECN. Only the Factor 1 association with DMN power spectrum survived correction for multiple testing. Comparable to adult psychopathy, adolescent psychopathic traits were associated with networks implicated in self-referential thought, moral behavior, cognition, and saliency detection: functions previously reported to be disrupted in adult psychopaths.",
   "abstract_source": "pubmed",
-  "cited_by_count": 42,
+  "cited_by_count": 43,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28521281/",
   "keywords": [
@@ -9026,7 +9026,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "anderson2017differentiating",
@@ -9387,7 +9387,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "calhoun2017impact",
@@ -9805,7 +9805,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "gaudet2016can",
@@ -10054,7 +10054,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "panta2016tool",
@@ -11000,7 +11000,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "stratton2015neurobiology",
@@ -11060,7 +11060,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "reidy2015why",
@@ -11490,7 +11490,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "steele2015multimodal",
@@ -11577,7 +11577,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "yoder2015neural",
@@ -11652,7 +11652,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "walters2015limbic",
@@ -11682,7 +11682,7 @@
   "openalex_id": null,
   "abstract": "The purpose of this study was to determine whether scores on two temperament dimensions (fearlessness and disinhibition) correlated differentially with gray matter volumes in two limbic regions (amygdala and hippocampus). It was predicted that the fearlessness dimension would correlate with low gray matter volumes in the amygdala and the disinhibition dimension would correlate with low gray matter volumes in the hippocampus after controlling for age, IQ, regular substance use, and total brain volume. Participants were 191 male adolescents (age range=13-19 years) incarcerated in a maximum-security juvenile facility. Structural magnetic resonance imaging (MRI) analysis of the limbic and paralimbic regions of the brain was conducted. The temperament dimensions were estimated with items from the Psychopathy Checklist: Youth Version (PCL: YV: Forth et al., 2003). Analyses showed that the fearlessness dimension correlated negatively with gray matter volumes in the amygdala and the disinhibition dimension correlated negatively with gray matter volumes in the hippocampus but not vice versa. These findings provide preliminary support for the construct validity of the fearlessness and disinhibition temperament dimensions and offer confirmatory evidence for involvement of the amygdala and hippocampus in fear conditioning and behavioral inhibition, respectively.",
   "abstract_source": "pubmed",
-  "cited_by_count": 58,
+  "cited_by_count": 59,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4655149/pdf/nihms722575.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26363777/",
   "keywords": [
@@ -11729,7 +11729,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "caldwell2015abnormal",
@@ -12165,7 +12165,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "castro2014multiple",
@@ -13058,7 +13058,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "cope2014paralimbic",
@@ -13754,7 +13754,7 @@
   "openalex_id": null,
   "abstract": "Multimodal fusion is an effective approach to better understand brain diseases. However, most such instances have been limited to pair-wise fusion; because there are often more than two imaging modalities available per subject, there is a need for approaches that can combine multiple datasets optimally. In this paper, we extended our previous two-way fusion model called \"multimodal CCA+joint ICA\", to three or N-way fusion, that enables robust identification of correspondence among N data types and allows one to investigate the important question of whether certain disease risk factors are shared or distinct across multiple modalities. We compared \"mCCA+jICA\" with its alternatives in a 3-way fusion simulation and verified its advantages in both decomposition accuracy and modal linkage detection. We also applied it to real functional Magnetic Resonance Imaging (fMRI)-Diffusion Tensor Imaging (DTI) and structural MRI fusion to elucidate the abnormal architecture underlying schizophrenia (n=97) relative to healthy controls (n=116). Both modality-common and modality-unique abnormal regions were identified in schizophrenia. Specifically, the visual cortex in fMRI, the anterior thalamic radiation (ATR) and forceps minor in DTI, and the parietal lobule, cuneus and thalamus in sMRI were linked and discriminated between patients and controls. One fMRI component with regions of activity in motor cortex and superior temporal gyrus individually discriminated schizophrenia from controls. Finally, three components showed significant correlation with duration of illness (DOI), suggesting that lower gray matter volumes in parietal, frontal, and temporal lobes and cerebellum are associated with increased DOI, along with white matter disruption in ATR and cortico-spinal tracts. Findings suggest that the identified fractional anisotropy changes may relate to the corresponding functional/structural changes in the brain that are thought to play a role in the clinical expression of schizophrenia. The proposed \"mCCA+jICA\" method showed promise for elucidating the joint or coupled neuronal abnormalities underlying mental illnesses and improves our understanding of the disease process.",
   "abstract_source": "pubmed",
-  "cited_by_count": 157,
+  "cited_by_count": 158,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3897558/pdf/nihms-418130.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23108278/",
   "keywords": [
@@ -13801,7 +13801,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "yu2013disrupted",
@@ -13882,7 +13882,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "aharoni2013evading",
@@ -14414,7 +14414,7 @@
   "openalex_id": null,
   "abstract": "We report a functional magnetic resonance imaging (fMRI) study of healthy adult participants who completed a demanding Go/NoGo task. The primary purpose of this study was to delineate the neural systems underlying successful and unsuccessful response inhibition using a large sample (N=102). We identified a number of regions uniquely engaged during successful response inhibition, including a fronto-parietal network involving the anterior cingulate, supplementary motor areas, lateral and inferior prefrontal regions, and the inferior parietal lobule. Unique hemodynamic activity was also noted in the amygdala and in frontostriatal regions including the inferior frontal gyrus and portions of the basal ganglia. Also, contrasts were defined to explore three variants of hemodynamic response allowing for more specificity in identifying the underlying cognitive mechanisms of response inhibition. Addressing issues raised by prior small sample studies, we identified a stable set of regions involved in successful response inhibition. The present results help to incrementally refine the specificity of the neural correlates of response inhibition.",
   "abstract_source": "pubmed",
-  "cited_by_count": 126,
+  "cited_by_count": 127,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4437665/pdf/nihms687425.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23756137/",
   "keywords": [
@@ -14457,7 +14457,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "schaichborg2013subcomponents",
@@ -14537,7 +14537,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "arbabshirani2013classification",
@@ -14879,7 +14879,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "larson2013interplay",
@@ -15575,7 +15575,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "nadelhoffer2012neuroprediction",
@@ -16225,7 +16225,7 @@
   "openalex_id": null,
   "abstract": "As the size of functional and structural MRI datasets expands, it becomes increasingly important to establish a baseline from which diagnostic relevance may be determined, a processing strategy that efficiently prepares data for analysis, and a statistical approach that identifies important effects in a manner that is both robust and reproducible. In this paper, we introduce a multivariate analytic approach that optimizes sensitivity and reduces unnecessary testing. We demonstrate the utility of this mega-analytic approach by identifying the effects of age and gender on the resting-state networks (RSNs) of 603 healthy adolescents and adults (mean age: 23.4 years, range: 12-71 years). Data were collected on the same scanner, preprocessed using an automated analysis pipeline based in SPM, and studied using group independent component analysis. RSNs were identified and evaluated in terms of three primary outcome measures: time course spectral power, spatial map intensity, and functional network connectivity. Results revealed robust effects of age on all three outcome measures, largely indicating decreases in network coherence and connectivity with increasing age. Gender effects were of smaller magnitude but suggested stronger intra-network connectivity in females and more inter-network connectivity in males, particularly with regard to sensorimotor networks. These findings, along with the analysis approach and statistical framework described here, provide a useful baseline for future investigations of brain networks in health and disease.",
   "abstract_source": "pubmed",
-  "cited_by_count": 1417,
+  "cited_by_count": 1419,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnsys.2011.00002/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21442040/",
   "keywords": [
@@ -16269,7 +16269,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-21"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "swanson2011lateral",
@@ -16346,7 +16346,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "claus2011neural",
@@ -16504,7 +16504,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "aharoni2011disparities",
@@ -16653,7 +16653,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "shannon2011premotor",
@@ -16746,7 +16746,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "harenski2011emotion",
@@ -16909,7 +16909,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-21"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "yu2011altered",
@@ -16991,7 +16991,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "khullar2011ica",
@@ -17247,7 +17247,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "calhoun2011exploring",
@@ -17421,7 +17421,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "harenski2010reactive",
@@ -18056,7 +18056,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-21"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "calhoun2010aberrant",
@@ -18406,7 +18406,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Prior studies have suggested unique patterns of neural activity associated with compulsive hoarding. However, to date no studies have examined the process of making actual decisions about whether to keep or discard possessions in patients with hoarding symptoms. An increasing body of clinical data and experimental psychopathology research suggests that hoarding is associated with impaired decision making; therefore, it is important to understand the neural underpinnings of decision-making abnormalities in hoarding patients. METHOD: Twelve adult patients diagnosed with compulsive hoarding, 17% of whom also met criteria for obsessive-compulsive disorder (OCD), and 12 matched healthy controls underwent functional magnetic resonance imaging (fMRI) while making decisions about whether or not to discard personal paper items (e.g. junk mail) brought to the laboratory as well as control items that did not belong to them. Items were either saved or destroyed following each decision. RESULTS: When deciding about whether to keep or discard personal possessions, compulsive hoarding participants displayed excessive hemodynamic activity in lateral orbitofrontal cortex and parahippocampal gyrus. Among hoarding participants, decisions to keep personal possessions were associated with greater activity in superior temporal gyrus, middle temporal gyrus, medial frontal gyrus, anterior cingulate cortex, precentral gyrus, and cerebellum than were decisions to discard personal possessions. CONCLUSIONS: These results provide partial support for an emerging model of compulsive hoarding based on complications of the decision-making process. They also suggest that compulsive hoarding may be characterized by focal deficits in the processing of reward and changes in reward contingencies, particularly when these are perceived to be punishing.",
   "abstract_source": "pubmed",
-  "cited_by_count": 167,
+  "cited_by_count": 166,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/18485263/",
   "keywords": [],
@@ -18440,7 +18440,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "stevens2009brain",
@@ -18514,7 +18514,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "shane2009double",
@@ -18590,7 +18590,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "liu2009genetic",
@@ -18891,7 +18891,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "kim2008hybrid",
@@ -19670,7 +19670,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "shane2007psychopathy2",
@@ -19731,7 +19731,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "reis2007emotional",
@@ -19956,7 +19956,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "stevens2007functional",
@@ -20030,7 +20030,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "hejnar2007interparticipant",
@@ -20170,7 +20170,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "stevens2006hemodynamics",
@@ -20245,7 +20245,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "calhoun2006neuronal",
@@ -21317,7 +21317,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "kiehl2005adaptive",
@@ -21536,7 +21536,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "bates2004state",
@@ -22916,7 +22916,7 @@
   "openalex_id": null,
   "abstract": "The detection of speech in an auditory stream is a requisite first step in processing spoken language. In this study, we used event-related fMRI to investigate the neural substrates mediating detection of speech compared with that of nonspeech auditory stimuli. Unlike previous studies addressing this issue, we contrasted speech with nonspeech analogues that were matched along key temporal and spectral dimensions. In an oddball detection task, listeners heard nonsense speech sounds, matched sine wave analogues (complex nonspeech), or single tones (simple nonspeech). Speech stimuli elicited significantly greater activation than both complex and simple nonspeech stimuli in classic receptive language areas, namely the middle temporal gyri bilaterally and in a locus lateralized to the left posterior superior temporal gyrus. In addition, speech activated a small cluster of the right inferior frontal gyrus. The activation of these areas in a simple detection task, which requires neither identification nor linguistic analysis, suggests they play a fundamental role in speech processing.",
   "abstract_source": "pubmed",
-  "cited_by_count": 287,
+  "cited_by_count": 289,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/11595101/",
   "keywords": [],
@@ -22949,7 +22949,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "kiehl2001limbic",
@@ -23369,7 +23369,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-20"
+  "citations_refreshed": "2026-12-25"
  },
  {
   "id": "mcdonald1999event",
