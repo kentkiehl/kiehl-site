@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "source": "OpenAlex",
  "work": "W4243098981",
  "dedication": {
@@ -104,8 +104,8 @@
   }
  ],
  "stats": {
-  "cited_by": 2252,
-  "citing_with_country": 2101,
+  "cited_by": 2254,
+  "citing_with_country": 2103,
   "n_countries": 77
  },
  "papers": [
@@ -116,7 +116,7 @@
    "journal": "Journal of Personality and Social Psychology",
    "vol": "68(1), 151–158",
    "doi": "10.1037/0022-3514.68.1.151",
-   "cites": 2252,
+   "cites": 2254,
    "note": "The original paper"
   },
   {
@@ -126,7 +126,7 @@
    "journal": "Personality and Individual Differences",
    "vol": "31(7), 1021–1038",
    "doi": "10.1016/s0191-8869(00)00178-1",
-   "cites": 369,
+   "cites": 370,
    "note": ""
   },
   {
@@ -406,7 +406,7 @@
   [
    "DE",
    "Germany",
-   75
+   76
   ],
   [
    "ES",
@@ -843,7 +843,7 @@
   ],
   [
    "2015",
-   109
+   110
   ],
   [
    "2016",
@@ -887,7 +887,7 @@
   ],
   [
    "2026",
-   98
+   99
   ]
  ],
  "multilingual": {
