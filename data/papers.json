@@ -280,7 +280,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "maurer2026source",
@@ -378,7 +378,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "anderson2025striatal",
@@ -555,7 +555,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "millilo2025traumatic",
@@ -633,7 +633,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "bernard2025association",
@@ -813,7 +813,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "rodriguez2025machine",
@@ -903,7 +903,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "cazala2024childhood",
@@ -1131,7 +1131,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "cohen2024clarifying",
@@ -1575,7 +1575,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "ngo2024psychopathic",
@@ -1659,7 +1659,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "rodriguez2024relationship",
@@ -1750,7 +1750,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "greenfield2023emotional",
@@ -1939,7 +1939,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "deming2023examination",
@@ -2176,7 +2176,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "maurer2023machine",
@@ -2285,7 +2285,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "allen2023aberrant",
@@ -2916,7 +2916,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "yoder2022psychopathic",
@@ -3171,7 +3171,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "rodrik2022correlates",
@@ -3247,7 +3247,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "palumbo2022ankk1",
@@ -3340,7 +3340,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "maurer2022reduced",
@@ -3385,7 +3385,7 @@
   "openalex_id": null,
   "abstract": "Both men and women scoring high on psychopathy exhibit similar structural and functional neural abnormalities, including reduced volume of the orbitofrontal cortex (OFC) and reduced hemodynamic activity in the amygdala during affective processing experimental paradigms. The uncinate fasciculus (UF) is a white matter (WM) tract that connects the amygdala to the OFC. Reduced structural integrity of the UF, measured via fractional anisotropy (FA), is commonly associated with men scoring high on psychopathy. However, only one study to date has investigated the relationship between psychopathic traits and UF structural integrity in women, recruiting participants from a community sample. Here, we investigated whether Hare Psychopathy Checklist-Revised (PCL-R) facet scores (measuring interpersonal, affective, lifestyle/behavioral, and antisocial psychopathic traits, respectively) were associated with reduced FA in the left and right UF in a sample of 254 incarcerated women characterized by a wide range of psychopathy scores. We observed that PCL-R Facet 3 scores, assessing lifestyle/behavioral psychopathic traits, were associated with reduced FA in the left and right UF, even when controlling for participant's age and history of previous substance use. The results obtained in the current study help improve our understanding of structural abnormalities associated with women scoring high on psychopathy. Specifically, reduced UF structural integrity may contribute to some of the deficits commonly associated with women scoring high on psychopathy, including emotion dysregulation.",
   "abstract_source": "pubmed",
-  "cited_by_count": 4,
+  "cited_by_count": 5,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11423388/pdf/nihms-2021997.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/35882762/",
   "keywords": [
@@ -3431,7 +3431,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "rodriguez2022quantitative",
@@ -3522,7 +3522,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "allen2022aberrant",
@@ -3612,7 +3612,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-25"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "allen2022hemodynamic",
@@ -4494,7 +4494,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "edwards2021psychopathy2",
@@ -4667,7 +4667,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "klockner2021widespread",
@@ -4833,7 +4833,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "schneider2021prevalence",
@@ -5001,7 +5001,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "hare2020pcl",
@@ -5207,7 +5207,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "harenski2020source",
@@ -5324,7 +5324,7 @@
   "openalex_id": null,
   "abstract": "Youth with elevated psychopathic traits represent a particularly severe subgroup of adolescents characterized by extreme behavioral problems and exhibit comparable neurocognitive deficits as adult offenders with psychopathic traits. A consistent finding among adults with elevated psychopathic traits is reduced white matter structural integrity of the right uncinate fasciculus (UF). The UF is a major white matter tract that connects regions of the anterior temporal lobe (i.e., the amygdala) to higher-order executive control regions, including the ventromedial prefrontal cortex. However, the relationship between youth psychopathic traits and structural integrity of the UF has been mixed, with some studies identifying a negative relationship between adolescent psychopathy scores and FA in the UF, and others identifying a positive relationship. Here, we investigated structural integrity of the left and right UF using fractional anisotropy (FA) in a large sample of n = 254 male adolescent offenders recruited from maximum-security juvenile correctional facilities. Psychopathic traits were assessed using the Hare Psychopathy Checklist: Youth Version (PCL:YV). Consistent with hypotheses, interpersonal and affective traits (i.e., PCL:YV Factor 1 and Facet 1 scores) were associated with reduced FA in the right UF. Additionally, lifestyle traits (i.e., PCL:YV Facet 3 scores) were associated with increased FA in the left UF. Results are consistent with previously published studies reporting reduced FA in the right UF in adult psychopathic offenders and increased left UF FA in youth meeting criteria for certain externalizing disorders.",
   "abstract_source": "pubmed",
-  "cited_by_count": 17,
+  "cited_by_count": 18,
   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2213158220300735/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/32182577/",
   "keywords": [
@@ -5370,7 +5370,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "anderson2020re",
@@ -5609,7 +5609,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "fernandes2020anomalous",
@@ -5963,7 +5963,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "edwards2019emotional",
@@ -7287,7 +7287,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "steele2018machine",
@@ -7560,7 +7560,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "simmonite2018testing",
@@ -8360,7 +8360,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "vincent2018callous",
@@ -9643,7 +9643,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "maurer2016dysfunctional",
@@ -9730,7 +9730,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "steele2016error",
@@ -9958,7 +9958,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "steele2016neuroimaging",
@@ -10153,7 +10153,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "rodman2016selective",
@@ -10241,7 +10241,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "fink2016brain",
@@ -11144,7 +11144,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "decety2015socioemotional",
@@ -11315,7 +11315,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "anderson2015psychopathy",
@@ -11887,7 +11887,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "clark2014reduced",
@@ -12017,7 +12017,7 @@
   "openalex_id": null,
   "abstract": "Psychopathy is a personality disorder associated with callous and impulsive behavior and criminal recidivism. It has long been theorized that psychopaths have deficits in processing reward and punishment. Here, we use structural and functional magnetic resonance imaging to examine the neural correlates of reward and loss sensitivity in a group of criminal psychopaths. Forty-one adult male prison inmates (n = 18 psychopaths and n = 23 non-psychopaths) completed a functional magnetic resonance imaging task involving the gain or loss of money. Across the entire sample of participants, monetary gains elicited robust activation within the ventral striatum (VS). Although psychopaths and non-psychopaths did not significantly differ with respect to overall levels of VS response to reward vs loss, we observed significantly different correlations between VS responses and psychopathy severity within each group. Volumetric analyses of striatal subregions revealed a similar pattern of correlations, specifically for the right accumbens area within VS. In a separate sample of inmates (n = 93 psychopaths and n = 117 non-psychopaths) who completed a self-report measure of appetitive motivation, we again found that the correlation with psychopathy severity differed between groups. These convergent results offer novel insight into the neural substrates of reward and loss processing in psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 91,
+  "cited_by_count": 92,
   "oa_url": "https://academic.oup.com/scan/article-pdf/9/6/794/27108984/nst054.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23552079/",
   "keywords": [
@@ -12063,7 +12063,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "steele2014brain",
@@ -12791,7 +12791,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "cope2014psychopathy",
@@ -15664,7 +15664,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "baskinsommers2012characterizing",
@@ -15908,7 +15908,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "fink2012assessment",
@@ -16225,7 +16225,7 @@
   "openalex_id": null,
   "abstract": "As the size of functional and structural MRI datasets expands, it becomes increasingly important to establish a baseline from which diagnostic relevance may be determined, a processing strategy that efficiently prepares data for analysis, and a statistical approach that identifies important effects in a manner that is both robust and reproducible. In this paper, we introduce a multivariate analytic approach that optimizes sensitivity and reduces unnecessary testing. We demonstrate the utility of this mega-analytic approach by identifying the effects of age and gender on the resting-state networks (RSNs) of 603 healthy adolescents and adults (mean age: 23.4 years, range: 12-71 years). Data were collected on the same scanner, preprocessed using an automated analysis pipeline based in SPM, and studied using group independent component analysis. RSNs were identified and evaluated in terms of three primary outcome measures: time course spectral power, spatial map intensity, and functional network connectivity. Results revealed robust effects of age on all three outcome measures, largely indicating decreases in network coherence and connectivity with increasing age. Gender effects were of smaller magnitude but suggested stronger intra-network connectivity in females and more inter-network connectivity in males, particularly with regard to sensorimotor networks. These findings, along with the analysis approach and statistical framework described here, provide a useful baseline for future investigations of brain networks in health and disease.",
   "abstract_source": "pubmed",
-  "cited_by_count": 1419,
+  "cited_by_count": 1420,
   "oa_url": "https://www.frontiersin.org/articles/10.3389/fnsys.2011.00002/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21442040/",
   "keywords": [
@@ -16269,7 +16269,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-25"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "swanson2011lateral",
@@ -16909,7 +16909,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-25"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "yu2011altered",
@@ -17117,7 +17117,7 @@
   "openalex_id": null,
   "abstract": "Linking psychopathy to a specific brain abnormality could have significant clinical, legal, and scientific implications. Theories on the neurobiological basis of the disorder typically propose dysfunction in a circuit involving ventromedial prefrontal cortex (vmPFC). However, to date there is limited brain imaging data to directly test whether psychopathy may indeed be associated with any structural or functional abnormality within this brain area. In this study, we employ two complementary imaging techniques to assess the structural and functional connectivity of vmPFC in psychopathic and non-psychopathic criminals. Using diffusion tensor imaging, we show that psychopathy is associated with reduced structural integrity in the right uncinate fasciculus, the primary white matter connection between vmPFC and anterior temporal lobe. Using functional magnetic resonance imaging, we show that psychopathy is associated with reduced functional connectivity between vmPFC and amygdala as well as between vmPFC and medial parietal cortex. Together, these data converge to implicate diminished vmPFC connectivity as a characteristic neurobiological feature of psychopathy.",
   "abstract_source": "pubmed",
-  "cited_by_count": 408,
+  "cited_by_count": 412,
   "oa_url": "https://www.jneurosci.org/content/jneuro/31/48/17348.full.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22131397/",
   "keywords": [],
@@ -17155,7 +17155,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "shoemaker2011practical",
@@ -17947,7 +17947,7 @@
   "openalex_id": null,
   "abstract": "OBJECTIVE: In this paper, we develop a dynamic functional network connectivity (FNC) analysis approach using correlations between windowed time-courses of different brain networks (components) estimated via spatial independent component analysis (sICA). We apply the developed method to fMRI data to evaluate it and to study task-modulation of functional connections. MATERIALS AND METHODS: We study the theoretical basis of the approach, perform a simulation analysis and apply it to fMRI data from schizophrenia patients (SP) and healthy controls (HC). Analyses on the fMRI data include: (a) group sICA to determine regions of significant task-related activity, (b) static and dynamic FNC analysis among these networks by using maximal lagged-correlation and time-frequency analysis, and (c) HC-SP group differences in functional network connections and in task-modulation of these connections. RESULTS: This new approach enables an assessment of task-modulation of connectivity and identifies meaningful inter-component linkages and differences between the two study groups during performance of an auditory oddball task (AOT). The static FNC results revealed that connectivities involving medial visual-frontal, medial temporal-medial visual, parietal-medial temporal, parietal-medial visual and medial temporal-anterior temporal were significantly greater in HC, whereas only the right lateral fronto-parietal (RLFP)-orbitofrontal connection was significantly greater in SP. The dynamic FNC revealed that task-modulation of motor-frontal, RLFP-medial temporal and posterior default mode (pDM)-parietal connections were significantly greater in SP, and task modulation of orbitofrontal-pDM and medial temporal-frontal connections were significantly greater in HC (all P < 0.05). CONCLUSION: The task-modulation of dynamic FNC provided findings and differences between the two groups that are consistent with the existing hypothesis that schizophrenia patients show less segregated motor, sensory, cognitive functions and less segregated default mode network activity when engaged with a task. Dynamic FNC, based on sICA, provided additional results which are different than, but complementary to, those of static FNC. For example, it revealed dynamic changes in default mode network connectivities with other regions which were significantly different in schizophrenia in terms of task-modulation, findings which were not possible to discover by static FNC.",
   "abstract_source": "pubmed",
-  "cited_by_count": 667,
+  "cited_by_count": 668,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2891285/pdf/nihms180300.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/20162320/",
   "keywords": [],
@@ -17986,7 +17986,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "aikins2010sex",
@@ -18056,7 +18056,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-25"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "calhoun2010aberrant",
@@ -18669,7 +18669,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "bates2009low",
@@ -19195,7 +19195,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "demirci2008review",
@@ -19351,7 +19351,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "harenski2008gender",
@@ -19806,7 +19806,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "garrity2007aberrant",
@@ -20527,7 +20527,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "johnson2006fmri",
@@ -20672,7 +20672,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "kiehl2006cognitive",
@@ -20997,7 +20997,7 @@
   "openalex_id": null,
   "abstract": "Converging evidence suggests that hyperactivity in frontal-striatal circuits and in action-monitoring processes characterizes obsessive-compulsive disorder (OCD). It remains unclear, however, just how these abnormalities in brain function translate into the cognitive, affective, and behavioral manifestations of OCD. One possibility is that exaggerated or false error signals generated by the anterior cingulate (ACC) underlie compulsive behaviors by triggering the feeling that things are \"not just right\" even when no actual error has been made. Since recurrent compulsive behavior typically follows correct completion of a behavioral task (e.g., hand washing), ACC hyperactivity should be observed during correctly completed, high-conflict trials as well as during error trials. Frontal-striatal regions would also be expected to be activated during both trial types, as these regions are robustly associated with OCD across multiple neuroimaging paradigms. To test this hypothesis, 14 OCD patients and 14 matched controls completed a speeded reaction time task during functional magnetic resonance imaging (fMRI). Only correctly rejected, high-conflict trials produced excessive activation in both action monitoring (rostral and caudal ACC, LPFC) and frontal striatal regions (lateral orbitofrontal cortex (OFC), caudate, and thalamus) among OCD patients when compared to healthy controls. Portions of the posterior cingulate were also hyperactive among OCD patients. These results suggest that correctly rejected, high-conflict trials that require response inhibition may provide a better model than error trials of compulsive behaviors in OCD.",
   "abstract_source": "pubmed",
-  "cited_by_count": 385,
+  "cited_by_count": 386,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15627591/",
   "keywords": [],
@@ -21031,7 +21031,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "laurens2005attention",
@@ -21171,7 +21171,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "calhoun2005semi",
@@ -21988,7 +21988,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "kiehl2003reproducibility",
@@ -22349,7 +22349,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "ngan2002no",
@@ -22414,7 +22414,7 @@
   "date_added": "",
   "source": "cv-2026",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "bates2002error",
@@ -23434,7 +23434,7 @@
   "source": "cv-2026",
   "tag_source": "rules",
   "enriched": true,
-  "citations_refreshed": "2026-12-24"
+  "citations_refreshed": "2026-12-29"
  },
  {
   "id": "kiehl1999semantic",
